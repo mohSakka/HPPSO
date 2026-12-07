@@ -56,8 +56,9 @@ class SHADE:
 
             F_i = np.zeros(self.num_individuals)
             for i in range(self.num_individuals):
+                m_f_val = float(m_f[i]) if np.isfinite(m_f[i]) else 0.5
                 while True:
-                    F_i[i] = np.random.standard_cauchy() * 0.1 + m_f[i]
+                    F_i[i] = np.random.standard_cauchy() * 0.1 + m_f_val
                     if F_i[i] > 0:
                         break
             F_i = np.clip(F_i, 0, 1)
@@ -107,9 +108,16 @@ class SHADE:
                 self.archive = self.archive[-self.num_individuals :]
 
             if len(S_CR) > 0:
-                weights = delta_f / np.sum(delta_f)
-                self.M_CR[r_idx] = np.sum(S_CR * weights)
-                self.M_F[r_idx] = np.sum(S_F * weights)
+                finite_mask = np.isfinite(delta_f) & (delta_f > 0)
+                if np.any(finite_mask):
+                    df_fin = delta_f[finite_mask]
+                    weights = df_fin / np.sum(df_fin)
+                    self.M_CR[r_idx] = float(np.sum(S_CR[finite_mask] * weights))
+                    self.M_F[r_idx] = float(np.sum(S_F[finite_mask] * weights))
+                else:
+                    weights = np.full(len(S_CR), 1.0 / len(S_CR))
+                    self.M_CR[r_idx] = float(np.sum(S_CR * weights))
+                    self.M_F[r_idx] = float(np.sum(S_F * weights))
                 r_idx = (r_idx + 1) % self.H
 
             min_fit = float(np.min(self.fitness))

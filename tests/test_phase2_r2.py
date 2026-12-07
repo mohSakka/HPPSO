@@ -136,6 +136,23 @@ class TestPairedSeedingAndRunners(unittest.TestCase):
             self.assertEqual(r["evaluations"], budget)
             self.assertEqual(r["status"], "budget_reached")
 
+    def test_shade_handles_inf_to_finite_transitions_without_nan(self):
+        from hppso.algorithms.shade import SHADE
+
+        def _obj_with_inf(x):
+            x_arr = np.asarray(x, dtype=np.float64)
+            if x_arr[0] > 0.0:
+                return float("inf")
+            return float(np.sum(x_arr**2))
+
+        np.random.seed(12)
+        opt = SHADE(_obj_with_inf, [(-5.0, 5.0)] * 4, num_individuals=12, max_iterations=20, H=10)
+        _, best, hist = opt.optimize()
+        self.assertEqual(len(hist), 20)
+        self.assertTrue(np.all(np.isfinite(opt.M_CR)))
+        self.assertTrue(np.all(np.isfinite(opt.M_F)))
+        self.assertTrue(np.isfinite(best))
+
 
 if __name__ == "__main__":
     unittest.main()
