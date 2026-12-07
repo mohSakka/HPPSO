@@ -98,14 +98,16 @@ def main() -> None:
     _assert_paired_x0(exp05a, ["dimension", "function", "seed"], "EXP-05a")
     print("[PASS] 4. EXP-05a Math 30D/300D (18,000 rows, 100% shared X0)")
 
-    # 5. EXP-05b (600D & 1000D: 2 * 30 * 10 * 20 = 12,000)
+    # 5. EXP-05b (600D & 1000D)
+    cfg05b = json.loads((ROOT / "configs_r2" / "exp05b_functions.json").read_text(encoding="utf-8"))
+    exp05b_rows = len(cfg05b["dimensions"]) * len(cfg05b["functions"]) * len(cfg05b["algorithms"]) * len(cfg05b["seeds"])
     exp05b = _assert_clean_df(
         P2 / "exp05b_math_600_1000d" / "exp05b_runs.csv",
-        2 * 30 * 10 * 20,
+        exp05b_rows,
         key_cols=["dimension", "function", "algorithm", "seed"],
     )
     _assert_paired_x0(exp05b, ["dimension", "function", "seed"], "EXP-05b")
-    print("[PASS] 5. EXP-05b Math 600D/1000D (12,000 rows, 100% shared X0)")
+    print(f"[PASS] 5. EXP-05b Math 600D/1000D ({exp05b_rows} rows, {len(cfg05b['functions'])} funcs, 100% shared X0)")
 
     # 6. EXP-06a (5 instances x 2 dims x 30 funcs x 10 algos x 10 seeds = 30,000) & EXP-06b (2 * 5 * 7 * 20 = 1,400)
     exp06a = _assert_clean_df(

@@ -32,6 +32,19 @@ from hppso.utils.seeding import algorithm_rng, shared_initial_population
 ROOT = Path(__file__).resolve().parents[1]
 
 EXP05A_SEEDS = list(range(20))
+EXP05B_SEEDS = list(range(15))
+EXP05B_STRATIFIED_10 = (
+    "f1_sphere",
+    "f4_rosenbrock",
+    "f17_bent_cigar",
+    "f6_rastrigin",
+    "f7_ackley",
+    "f10_levy",
+    "f13_michalewicz",
+    "f22_rotated_ellipsoid",
+    "f23_rotated_rastrigin",
+    "f25_composition",
+)
 EXP05B_ALGOS = (
     "HPPSO",
     "PSO",
@@ -160,6 +173,7 @@ def _run_math_block(task: dict) -> str:
             batch_func=batch_fn,
         )
         row["exp"] = exp_name
+        row["function"] = func_name
         row["instance_seed"] = instance_seed
         row["shift_mode"] = shift_mode
         rows.append(row)
@@ -270,11 +284,31 @@ def run_exp05a(workers: int) -> None:
     df.to_csv(out_dir / "exp05a_runs.csv", index=False)
 
 
-def run_exp05b(workers: int) -> None:
+def run_exp05b(workers: int, full_30: bool = False) -> None:
+    funcs = list(BENCHMARK_NAMES) if full_30 else list(EXP05B_STRATIFIED_10)
+    seeds = EXP05A_SEEDS if full_30 else EXP05B_SEEDS
+    cfg_dir = ROOT / "configs_r2"
+    cfg_dir.mkdir(parents=True, exist_ok=True)
+    (cfg_dir / "exp05b_functions.json").write_text(
+        json.dumps(
+            dict(
+                subset="full_30" if full_30 else "stratified_10",
+                functions=funcs,
+                dimensions=[600, 1000],
+                algorithms=list(EXP05B_ALGOS),
+                populations={"600": 180, "1000": 300},
+                budgets={"600": 600_000, "1000": 1_000_000},
+                seeds=seeds,
+            ),
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+
     out_dir = ROOT / "results_r2" / "phase2" / "exp05b_math_600_1000d"
     tasks = []
     for dim, pop, budget in ((600, 180, 600_000), (1000, 300, 1_000_000)):
-        for fn in BENCHMARK_NAMES:
+        for fn in funcs:
             for algo in EXP05B_ALGOS:
                 tasks.append(
                     dict(
@@ -286,7 +320,7 @@ def run_exp05b(workers: int) -> None:
                         population=pop,
                         budget=budget,
                         instance_seed=42,
-                        seeds=EXP05A_SEEDS,
+                        seeds=seeds,
                         checkpoint=str(out_dir / "checkpoints" / f"{dim}d__{fn}__{algo}.csv"),
                     )
                 )
