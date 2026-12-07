@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+venv/
+
+# uv (lockfile IS committed)
+.uv-cache/
+
+# Result pickles and per-run experiment outputs
+results/
+experiments/results/
+_extracted/
+_extract_analysis.py
+_extract_code.py
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pickles and zips are inputs to reproduction (kept out of git)
+*.pkl
+*.zip
+
+# Local environments, experiment archives, and manuscript working files
+/.deps/
+/.pytest_cache/
+/hppso_results_coordinatewise_hppso (2)/
+/hppso_final_results/
+/Springer_Nature_LaTeX_Template (6)/
+/experiments/openness_mechanism/results*/
+/experiments/openness_mechanism/coverage_results*/
+/experiments/openness_mechanism/full_run_coverage_*/
+/output/
+/tmp/
