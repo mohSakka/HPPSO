@@ -61,7 +61,11 @@ class HPPSO:
         else:
             self.X = np.random.uniform(self.lb, self.ub, size=(n_pop, dimensions))
         self.V = np.zeros((n_pop, dimensions))
-        self.fitness = np.array([obj_func(x) for x in self.X])
+        eval_batch = getattr(obj_func, "eval_batch", None)
+        if eval_batch is not None:
+            self.fitness = np.asarray(eval_batch(self.X), dtype=float)
+        else:
+            self.fitness = np.array([obj_func(x) for x in self.X])
 
         self.P = np.copy(self.X)
         self.p_best_fitness = np.copy(self.fitness)
@@ -126,7 +130,11 @@ class HPPSO:
                 new_X[mutation_mask] += noise[mutation_mask]
 
             reflect_bounds(new_X, self.V, self.lb, self.ub)
-            new_fitness = np.array([self.obj_func(x) for x in new_X])
+            eval_batch = getattr(self.obj_func, "eval_batch", None)
+            if eval_batch is not None:
+                new_fitness = np.asarray(eval_batch(new_X), dtype=float)
+            else:
+                new_fitness = np.array([self.obj_func(x) for x in new_X])
             old_p_best = np.copy(self.p_best_fitness)
 
             self.X = new_X

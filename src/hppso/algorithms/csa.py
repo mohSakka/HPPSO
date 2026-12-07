@@ -32,7 +32,11 @@ class CSA:
             self.positions = np.random.uniform(
                 self.lower_bounds, self.upper_bounds, size=(self.num_individuals, self.dimension)
             )
-        self.fitness = np.array([self.objective_function(p) for p in self.positions])
+        eval_batch = getattr(self.objective_function, "eval_batch", None)
+        if eval_batch is not None:
+            self.fitness = np.asarray(eval_batch(self.positions), dtype=float)
+        else:
+            self.fitness = np.array([self.objective_function(p) for p in self.positions])
 
         self.global_best_fitness = float(np.min(self.fitness))
         self.global_best_position = np.copy(self.positions[np.argmin(self.fitness)])
@@ -55,7 +59,11 @@ class CSA:
                 self.positions = self.global_best_position - diff * np.tan(w * p)
 
             self.positions = np.clip(self.positions, self.lower_bounds, self.upper_bounds)
-            self.fitness = np.array([self.objective_function(p) for p in self.positions])
+            eval_batch = getattr(self.objective_function, "eval_batch", None)
+            if eval_batch is not None:
+                self.fitness = np.asarray(eval_batch(self.positions), dtype=float)
+            else:
+                self.fitness = np.array([self.objective_function(p) for p in self.positions])
 
             min_idx = int(np.argmin(self.fitness))
             min_score = self.fitness[min_idx]

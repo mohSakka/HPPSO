@@ -105,7 +105,7 @@ def _run_block_worker(task: dict) -> str:
 
     pnum = int(task["problem_num"])
     pname = f"T{pnum}"
-    obj_fn, dim, lb, ub = load_cec2011_problem_r2(pnum)
+    obj_fn, batch_fn, dim, lb, ub = load_cec2011_problem_r2(pnum, return_batch=True)
 
     rows = []
     for seed in task["seeds"]:
@@ -122,6 +122,8 @@ def _run_block_worker(task: dict) -> str:
             algo_name=task["base_algo"],
             algo_kwargs=task.get("algo_kwargs"),
             algo_seed_label=task.get("seed_label"),
+            allow_nonfinite=True,
+            batch_func=batch_fn,
         )
         row["algorithm"] = task["arm_label"]
         row["problem_num"] = pnum
@@ -219,8 +221,9 @@ def run_exp08(workers: int) -> None:
             for fut in as_completed(futs):
                 done += 1
                 msg = fut.result()
-                if done % 10 == 0 or done == len(pending):
-                    print(f"  [{done}/{len(pending)}] {msg}", flush=True)
+                el = time.perf_counter() - t0
+                eta = el * (len(pending) - done) / done
+                print(f"  [{done}/{len(pending)} | el={el/60:.1f}m | eta={eta/60:.1f}m] {msg}", flush=True)
 
     df = pd.concat([pd.read_csv(t["checkpoint"]) for t in tasks], ignore_index=True)
     df.sort_values(["problem_num", "algorithm", "seed"], inplace=True)
@@ -273,14 +276,16 @@ def run_exp04(workers: int) -> None:
     pending_tune = [t for t in tune_tasks if not Path(t["checkpoint"]).exists()]
     print(f"EXP-04 CEC2011 tuning: {len(tune_tasks)} blocks total, {len(pending_tune)} pending", flush=True)
     if pending_tune:
+        t0_t = time.perf_counter()
         with ProcessPoolExecutor(max_workers=workers) as pool:
             futs = [pool.submit(_run_block_worker, t) for t in pending_tune]
             done = 0
             for fut in as_completed(futs):
                 done += 1
                 msg = fut.result()
-                if done % 16 == 0 or done == len(pending_tune):
-                    print(f"  [tune {done}/{len(pending_tune)}] {msg}", flush=True)
+                el = time.perf_counter() - t0_t
+                eta = el * (len(pending_tune) - done) / done
+                print(f"  [tune {done}/{len(pending_tune)} | el={el/60:.1f}m | eta={eta/60:.1f}m] {msg}", flush=True)
 
     tune_df = pd.concat([pd.read_csv(t["checkpoint"]) for t in tune_tasks], ignore_index=True)
     tune_df.to_csv(out_dir / "exp04_cec2011_tune_runs.csv", index=False)
@@ -340,14 +345,16 @@ def run_exp04(workers: int) -> None:
     pending_eval = [t for t in eval_tasks if not Path(t["checkpoint"]).exists()]
     print(f"EXP-04 CEC2011 out-of-sample eval: {len(eval_tasks)} blocks, {len(pending_eval)} pending", flush=True)
     if pending_eval:
+        t0_e = time.perf_counter()
         with ProcessPoolExecutor(max_workers=workers) as pool:
             futs = [pool.submit(_run_block_worker, t) for t in pending_eval]
             done = 0
             for fut in as_completed(futs):
                 done += 1
                 msg = fut.result()
-                if done % 10 == 0 or done == len(pending_eval):
-                    print(f"  [eval {done}/{len(pending_eval)}] {msg}", flush=True)
+                el = time.perf_counter() - t0_e
+                eta = el * (len(pending_eval) - done) / done
+                print(f"  [eval {done}/{len(pending_eval)} | el={el/60:.1f}m | eta={eta/60:.1f}m] {msg}", flush=True)
 
     eval_df = pd.concat([pd.read_csv(t["checkpoint"]) for t in eval_tasks], ignore_index=True)
     eval_df.sort_values(["problem_num", "algorithm", "seed"], inplace=True)
@@ -357,7 +364,7 @@ def run_exp04(workers: int) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--workers", type=int, default=12)
+    parser.add_argument("--workers", type=int, default=16)
     parser.add_argument("--smoke", action="store_true")
     parser.add_argument("--exp", choices=("exp08", "exp04", "all"), default="all")
     args = parser.parse_args()

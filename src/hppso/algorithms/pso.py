@@ -52,7 +52,11 @@ class PSO:
         self.velocities = np.clip(self.velocities, -self.v_limit, self.v_limit)
 
         self.personal_best_positions = np.copy(self.positions)
-        self.personal_best_scores = np.array([self.objective_function(p) for p in self.positions])
+        eval_batch = getattr(self.objective_function, "eval_batch", None)
+        if eval_batch is not None:
+            self.personal_best_scores = np.asarray(eval_batch(self.positions), dtype=float)
+        else:
+            self.personal_best_scores = np.array([self.objective_function(p) for p in self.positions])
 
         self.global_best_score = float(np.min(self.personal_best_scores))
         self.global_best_position = self.personal_best_positions[np.argmin(self.personal_best_scores)]
@@ -82,7 +86,11 @@ class PSO:
                     self.positions[mutation_mask] = self.positions[mutation_mask] + noise
 
             reflect_bounds(self.positions, self.velocities, self.lower_bounds, self.upper_bounds)
-            current_scores = np.array([self.objective_function(p) for p in self.positions])
+            eval_batch = getattr(self.objective_function, "eval_batch", None)
+            if eval_batch is not None:
+                current_scores = np.asarray(eval_batch(self.positions), dtype=float)
+            else:
+                current_scores = np.array([self.objective_function(p) for p in self.positions])
 
             improved = current_scores < self.personal_best_scores
             self.personal_best_scores[improved] = current_scores[improved]

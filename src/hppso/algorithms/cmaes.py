@@ -91,20 +91,40 @@ class CMAES:
 
             arx = np.zeros((self.N, self.lam))
             arfitness = np.zeros(self.lam)
+            eval_batch = getattr(self.objective_function, "eval_batch", None)
 
-            for k in range(self.lam):
-                if counteval >= self.stopeval:
+            if eval_batch is not None:
+                valid = min(self.lam, self.stopeval - counteval)
+                for k in range(valid):
+                    z = np.random.randn(self.N, 1)
+                    y = self.B @ (self.D * z)
+                    arx[:, k] = np.clip(
+                        (self.xmean + self.sigma * y).flatten(),
+                        self.lower_bounds,
+                        self.upper_bounds,
+                    )
+                if valid <= 0:
+                    counteval = self.stopeval
                     break
-                z = np.random.randn(self.N, 1)
-                y = self.B @ (self.D * z)
-                x_candidate = np.clip(
-                    (self.xmean + self.sigma * y).flatten(),
-                    self.lower_bounds,
-                    self.upper_bounds,
-                )
-                arx[:, k] = x_candidate
-                arfitness[k] = self.objective_function(arx[:, k])
-                counteval += 1
+                arfitness_sub = np.asarray(eval_batch(arx[:, :valid].T), dtype=float)
+                counteval += valid
+                if valid < self.lam:
+                    break
+                arfitness = arfitness_sub
+            else:
+                for k in range(self.lam):
+                    if counteval >= self.stopeval:
+                        break
+                    z = np.random.randn(self.N, 1)
+                    y = self.B @ (self.D * z)
+                    x_candidate = np.clip(
+                        (self.xmean + self.sigma * y).flatten(),
+                        self.lower_bounds,
+                        self.upper_bounds,
+                    )
+                    arx[:, k] = x_candidate
+                    arfitness[k] = self.objective_function(arx[:, k])
+                    counteval += 1
 
             if counteval >= self.stopeval:
                 break

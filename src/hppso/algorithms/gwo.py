@@ -42,7 +42,11 @@ class GWO:
         history = []
 
         for iteration in range(self.max_iterations):
-            current_scores = np.array([self.objective_function(p) for p in self.positions])
+            eval_batch = getattr(self.objective_function, "eval_batch", None)
+            if eval_batch is not None:
+                current_scores = np.asarray(eval_batch(self.positions), dtype=float)
+            else:
+                current_scores = np.array([self.objective_function(p) for p in self.positions])
             sorted_indices = np.argsort(current_scores)
 
             new_alpha_score = current_scores[sorted_indices[0]]

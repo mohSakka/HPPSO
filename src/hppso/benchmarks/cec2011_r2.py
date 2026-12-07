@@ -148,7 +148,58 @@ def evaluate_t20_fixed(x: np.ndarray) -> float:
     return evaluate_hydrothermal_cec2011(x, poz_weight=0.0, include_poz=False, valve_point=True)
 
 
-def load_cec2011_problem_r2(func_num: int) -> tuple[Callable[[np.ndarray], float], int, np.ndarray, np.ndarray]:
+def evaluate_t20_fixed_batch(X: np.ndarray) -> np.ndarray:
+    """Vectorized population-batch evaluator for CEC2011 T20 (shape (k, 96) -> (k,))."""
+    arr = np.asarray(X, dtype=np.float64)
+    if arr.ndim == 1:
+        arr = arr[None, :]
+    k = arr.shape[0]
+    if arr.shape[1] != _HYDRO_UNITS * _HYDRO_HOURS:
+        raise ValueError(f"Expected dim 96, got {arr.shape[1]}")
+
+    # q shape: (k, 4 units, 24 hours)
+    q = np.swapaxes(arr.reshape(k, _HYDRO_HOURS, _HYDRO_UNITS), 1, 2)
+    inflow_eff = np.broadcast_to(_INFLOWS_ARR, (k, _HYDRO_UNITS, _HYDRO_HOURS)).copy()
+    inflow_eff[:, 2, 2:] += q[:, 0, :-2]
+    inflow_eff[:, 2, 3:] += q[:, 1, :-3]
+    inflow_eff[:, 3, 4:] += q[:, 2, :-4]
+
+    vol = _VINIT_ARR[None, :, None] + np.cumsum(inflow_eff - q, axis=2)  # (k, 4, 24)
+    sum_discharge = np.sum(
+        np.maximum(0.0, 2.0 * (_QMIN_ARR[None, :, :] - q)) + np.maximum(0.0, 2.0 * (q - _QMAX_ARR[None, :, :])),
+        axis=(1, 2),
+    )
+    sum_storage = np.sum(
+        np.maximum(0.0, 2.0 * (_VMIN_ARR[None, :, :] - vol)) + np.maximum(0.0, 2.0 * (vol - _VMAX_ARR[None, :, :])),
+        axis=(1, 2),
+    )
+
+    c0 = _COEFFS_ARR[None, :, 0:1]
+    c1 = _COEFFS_ARR[None, :, 1:2]
+    c2 = _COEFFS_ARR[None, :, 2:3]
+    c3 = _COEFFS_ARR[None, :, 3:4]
+    c4 = _COEFFS_ARR[None, :, 4:5]
+    c5 = _COEFFS_ARR[None, :, 5:6]
+    ph = np.maximum(0.0, c0 * (vol * vol) + c1 * (q * q) + c2 * (vol * q) + c3 * vol + c4 * q + c5)
+    sum_hydro_cap = np.sum(np.maximum(0.0, 2.0 * (ph - 500.0)), axis=(1, 2))
+
+    hydro_gen = np.sum(ph, axis=1)  # (k, 24)
+    p_thermal = _DEMAND_ARR[None, :] - hydro_gen
+    hour_cost = (
+        5000.0
+        + 19.2 * p_thermal
+        + 0.002 * (p_thermal * p_thermal)
+        + np.abs(700.0 * np.sin(0.085 * (_PT_MIN - p_thermal)))
+    )
+    total_cost = np.sum(hour_cost, axis=1)
+    reservoir_penalty = np.sum(np.abs(vol[:, :, -1] - _VFINAL_ARR[None, :]), axis=1)
+    total_penalty = 2e4 * sum_hydro_cap + 1e4 * sum_discharge + 1e5 * sum_storage + 1e6 * reservoir_penalty
+    return np.asarray(total_cost + total_penalty, dtype=np.float64)
+
+
+def load_cec2011_problem_r2(
+    func_num: int, *, return_batch: bool = False
+):
     """Load CEC2011 problem T{func_num} with verified T3 bounds and fixed T20 objective."""
     from minionpy import cec
 
@@ -161,12 +212,16 @@ def load_cec2011_problem_r2(func_num: int) -> tuple[Callable[[np.ndarray], float
     ub = bounds[:, 1].copy()
 
     if func_num == 20:
+        if return_batch:
+            return evaluate_t20_fixed, evaluate_t20_fixed_batch, dim, lb, ub
         return evaluate_t20_fixed, dim, lb, ub
 
     def _wrapped(x: np.ndarray) -> float:
         x_arr = np.asarray(x, dtype=np.float64).reshape(1, -1)
         return float(suite.evaluate(x_arr)[0])
 
+    if return_batch:
+        return _wrapped, None, dim, lb, ub
     return _wrapped, dim, lb, ub
 
 

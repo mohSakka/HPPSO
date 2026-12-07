@@ -98,7 +98,11 @@ class APSO:
             )
         self.velocities = np.zeros_like(self.positions)
 
-        self.current_scores = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
+        eval_batch = getattr(self.objective_function, "eval_batch", None)
+        if eval_batch is not None:
+            self.current_scores = np.asarray(eval_batch(self.positions), dtype=np.float64)
+        else:
+            self.current_scores = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
         self.personal_best_positions = self.positions.copy()
         self.personal_best_scores = self.current_scores.copy()
 
@@ -208,7 +212,11 @@ class APSO:
             self.positions = self.positions + self.velocities
             reflect_bounds(self.positions, self.velocities, self.lower_bounds, self.upper_bounds)
 
-            self.current_scores = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
+            eval_batch = getattr(self.objective_function, "eval_batch", None)
+            if eval_batch is not None:
+                self.current_scores = np.asarray(eval_batch(self.positions), dtype=np.float64)
+            else:
+                self.current_scores = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
             improved = self.current_scores < self.personal_best_scores
             self.personal_best_scores[improved] = self.current_scores[improved]
             self.personal_best_positions[improved] = self.positions[improved]

@@ -34,7 +34,11 @@ class SHADE:
             self.population = np.random.uniform(
                 self.lower_bounds, self.upper_bounds, size=(self.num_individuals, self.dimension)
             )
-        self.fitness = np.array([self.objective_function(ind) for ind in self.population])
+        eval_batch = getattr(self.objective_function, "eval_batch", None)
+        if eval_batch is not None:
+            self.fitness = np.asarray(eval_batch(self.population), dtype=float)
+        else:
+            self.fitness = np.array([self.objective_function(ind) for ind in self.population])
 
         self.M_CR = np.full(self.H, 0.5)
         self.M_F = np.full(self.H, 0.5)
@@ -93,7 +97,11 @@ class SHADE:
             trial[crossover_mask] = mutant[crossover_mask]
             trial = np.clip(trial, self.lower_bounds, self.upper_bounds)
 
-            trial_fitness = np.array([self.objective_function(ind) for ind in trial])
+            eval_batch = getattr(self.objective_function, "eval_batch", None)
+            if eval_batch is not None:
+                trial_fitness = np.asarray(eval_batch(trial), dtype=float)
+            else:
+                trial_fitness = np.array([self.objective_function(ind) for ind in trial])
             improved = trial_fitness < self.fitness
 
             S_CR = CR_i[improved]

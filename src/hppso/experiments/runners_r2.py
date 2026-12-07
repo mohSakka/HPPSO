@@ -69,16 +69,62 @@ class BudgetReachedR2(BaseException):
 class PairedObjective:
     """Budget-enforcing objective wrapper that logs initial population and best score."""
 
-    def __init__(self, func, budget: int, pop_size: int):
+    def __init__(self, func, budget: int, pop_size: int, *, allow_nonfinite: bool = False, batch_func=None):
         self.func = func
+        self.batch_func = batch_func
         self.budget = int(budget)
         self.pop_size = int(pop_size)
+        self.allow_nonfinite = bool(allow_nonfinite)
         self.count = 0
+        self.nonfinite_candidates = 0
         self.initial_best = float("inf")
         self.best = float("inf")
 
     def evaluation_progress(self) -> float:
         return self.count / float(self.budget)
+
+    def eval_batch(self, X: np.ndarray) -> np.ndarray:
+        """Evaluate up to remaining budget rows in one batch, updating counters identically to scalar calls."""
+        rem = self.budget - self.count
+        if rem <= 0:
+            raise BudgetReachedR2
+        arr = np.asarray(X, dtype=np.float64)
+        k = len(arr)
+        take = min(k, rem)
+        sub = arr[:take]
+
+        if self.batch_func is not None:
+            raw = np.asarray(self.batch_func(sub), dtype=np.float64).ravel()
+        else:
+            raw = np.array([float(self.func(row)) for row in sub], dtype=np.float64)
+
+        bad_mask = ~np.isfinite(raw)
+        if np.any(bad_mask):
+            if not self.allow_nonfinite:
+                first_bad = int(np.flatnonzero(bad_mask)[0])
+                raise FloatingPointError(f"Non-finite objective value {raw[first_bad]} at eval {self.count + first_bad + 1}")
+            self.nonfinite_candidates += int(np.sum(bad_mask))
+            raw = np.where(bad_mask, np.inf, raw)
+
+        prev_count = self.count
+        self.count += take
+        fin = raw[np.isfinite(raw)]
+        if fin.size > 0:
+            b = float(np.min(fin))
+            if b < self.best:
+                self.best = b
+            if prev_count < self.pop_size:
+                init_take = min(take, self.pop_size - prev_count)
+                init_fin = raw[:init_take]
+                init_fin = init_fin[np.isfinite(init_fin)]
+                if init_fin.size > 0:
+                    ib = float(np.min(init_fin))
+                    if ib < self.initial_best:
+                        self.initial_best = ib
+
+        if self.count == self.budget or take < k:
+            raise BudgetReachedR2
+        return raw
 
     def __call__(self, x) -> float:
         if self.count >= self.budget:
@@ -86,11 +132,15 @@ class PairedObjective:
         self.count += 1
         val = float(self.func(x))
         if not np.isfinite(val):
-            raise FloatingPointError(f"Non-finite objective value {val} at eval {self.count}")
-        if val < self.best:
-            self.best = val
-        if self.count <= self.pop_size and val < self.initial_best:
-            self.initial_best = val
+            if not self.allow_nonfinite:
+                raise FloatingPointError(f"Non-finite objective value {val} at eval {self.count}")
+            self.nonfinite_candidates += 1
+            val = float("inf")
+        if np.isfinite(val):
+            if val < self.best:
+                self.best = val
+            if self.count <= self.pop_size and val < self.initial_best:
+                self.initial_best = val
         if self.count == self.budget:
             raise BudgetReachedR2
         return val
@@ -115,6 +165,8 @@ def run_paired_trial(
     algo_kwargs: dict[str, Any] | None = None,
     x0_override: tuple[np.ndarray, str] | None = None,
     algo_seed_label: str | None = None,
+    allow_nonfinite: bool = False,
+    batch_func=None,
 ) -> dict[str, Any]:
     """Execute one algorithm trial with strictly shared X^(0) and orthogonal RNG stream."""
     lb_arr = np.full(dim, float(lb), dtype=np.float64) if np.isscalar(lb) else np.asarray(lb, dtype=np.float64)
@@ -130,7 +182,9 @@ def run_paired_trial(
     rng = algorithm_rng(suite_tag, problem_name, seed, rng_label)
     legacy_seed = int(rng.integers(0, 2**31 - 1))
 
-    obj = PairedObjective(obj_func, budget=budget, pop_size=pop_size)
+    obj = PairedObjective(
+        obj_func, budget=budget, pop_size=pop_size, allow_nonfinite=allow_nonfinite, batch_func=batch_func
+    )
     kwargs = dict(algo_kwargs or {})
 
     np_state = np.random.get_state()
@@ -265,6 +319,7 @@ def run_paired_trial(
         "population": int(pop_size),
         "budget": int(budget),
         "evaluations": int(obj.count),
+        "nonfinite_candidates": int(obj.nonfinite_candidates),
         "x0_sha256": x0_sha,
         "initial_best": float(obj.initial_best),
         "best_score": float(obj.best),

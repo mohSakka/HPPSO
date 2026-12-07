@@ -8,7 +8,7 @@ from ._pso_bounds import reflect_bounds, velocity_limit
 
 
 class RCI_PSO:
-    """RCI-PSO following Yang et al. (2023/2024) IEEE TEVC 28(4) [50].
+    """Vectorized RCI-PSO following Yang et al. (2023/2024) IEEE TEVC 28(4) [50].
 
     Uses dynamic random interaction topologies and pairwise contrastive
     dominators (best vs. worst better-performing peer in the sampled neighborhood)
@@ -55,7 +55,11 @@ class RCI_PSO:
             self.positions = self.rng.uniform(self.lower_bounds, self.upper_bounds, size=(n, self.dimension))
         self.velocities = np.zeros_like(self.positions)
 
-        self.fitness = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
+        eval_batch = getattr(self.objective_function, "eval_batch", None)
+        if eval_batch is not None:
+            self.fitness = np.asarray(eval_batch(self.positions), dtype=np.float64)
+        else:
+            self.fitness = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
         best_idx = int(np.argmin(self.fitness))
         self.global_best_score = float(self.fitness[best_idx])
         self.global_best_position = self.positions[best_idx].copy()
@@ -63,82 +67,76 @@ class RCI_PSO:
     def optimize(self):
         history = []
         n = self.num_particles
+        d = self.dimension
         progress_fn = getattr(self.objective_function, "evaluation_progress", None)
+        eval_batch = getattr(self.objective_function, "eval_batch", None)
+        self_idx = np.arange(n)[:, None]
 
         for iteration in range(self.max_iterations):
             frac = float(progress_fn()) if progress_fn is not None else (iteration / max(1, self.max_iterations))
             frac = min(max(frac, 0.0), 1.0)
             ts = int(np.clip(round(self.ts_min + (self.ts_max - self.ts_min) * frac), 2, max(2, n - 1)))
 
-            updated_indices: list[int] = []
-            new_positions = self.positions.copy()
-            new_velocities = self.velocities.copy()
-
             if n >= 3:
-                for i in range(n):
-                    pool = np.delete(np.arange(n), i)
-                    sample_sz = min(ts, pool.size)
-                    neighbors = self.rng.choice(pool, size=sample_sz, replace=False)
-                    # Dominators: peers strictly better than particle i
-                    doms = neighbors[self.fitness[neighbors] < self.fitness[i]]
-                    if doms.size < 2:
-                        continue
-                    dom_fits = self.fitness[doms]
-                    # Contrastive pair: best dominator (x_d1) and worst dominator (x_d2, max contrast)
-                    idx_best = int(doms[int(np.argmin(dom_fits))])
-                    idx_worst = int(doms[int(np.argmax(dom_fits))])
-                    r1 = self.rng.random(self.dimension)
-                    r2 = self.rng.random(self.dimension)
-                    r3 = self.rng.random(self.dimension)
-                    v_new = (
-                        r1 * self.velocities[i]
-                        + r2 * (self.positions[idx_best] - self.positions[i])
-                        + self.phi * r3 * (self.positions[idx_worst] - self.positions[i])
+                # Sample ts distinct peers != i for all n particles in one vectorized pass
+                keys = self.rng.random((n, n - 1))
+                if ts < n - 1:
+                    nb = np.argpartition(keys, ts - 1, axis=1)[:, :ts]
+                else:
+                    nb = np.broadcast_to(np.arange(n - 1), (n, n - 1)).copy()
+                nb += nb >= self_idx  # shape (n, ts), guaranteed != i
+
+                nb_fit = self.fitness[nb]  # (n, ts)
+                dom_mask = nb_fit < self.fitness[:, None]
+                dom_count = np.sum(dom_mask, axis=1)
+                active = np.flatnonzero(dom_count >= 2)
+
+                if active.size > 0:
+                    act_nb = nb[active]
+                    act_fit = nb_fit[active]
+                    act_mask = dom_mask[active]
+                    best_col = np.argmin(np.where(act_mask, act_fit, np.inf), axis=1)
+                    worst_col = np.argmax(np.where(act_mask, act_fit, -np.inf), axis=1)
+                    rows = np.arange(active.size)
+                    idx_best = act_nb[rows, best_col]
+                    idx_worst = act_nb[rows, worst_col]
+                else:
+                    # Plateau guard: pick 2 random peers for all non-best particles
+                    best_idx = int(np.argmin(self.fitness))
+                    active = np.delete(np.arange(n), best_idx)
+                    idx_best = nb[active, 0]
+                    idx_worst = nb[active, 1]
+                    swap = self.fitness[idx_worst] < self.fitness[idx_best]
+                    if np.any(swap):
+                        tmp = idx_best[swap].copy()
+                        idx_best[swap] = idx_worst[swap]
+                        idx_worst[swap] = tmp
+
+                m = active.size
+                if m > 0:
+                    r1 = self.rng.random((m, d))
+                    r2 = self.rng.random((m, d))
+                    r3 = self.rng.random((m, d))
+                    v_sub = (
+                        r1 * self.velocities[active]
+                        + r2 * (self.positions[idx_best] - self.positions[active])
+                        + self.phi * r3 * (self.positions[idx_worst] - self.positions[active])
                     )
-                    v_new = np.clip(v_new, -self.v_limit, self.v_limit)
-                    new_velocities[i] = v_new
-                    new_positions[i] = self.positions[i] + v_new
-                    updated_indices.append(i)
+                    v_sub = np.clip(v_sub, -self.v_limit, self.v_limit)
+                    p_sub = self.positions[active] + v_sub
+                    reflect_bounds(p_sub, v_sub, self.lower_bounds, self.upper_bounds)
+                    self.velocities[active] = v_sub
+                    self.positions[active] = p_sub
 
-            # Plateau guard: if all fitness values are tied (zero strictly better pairs), perturb peers
-            if not updated_indices and n >= 3:
-                best_idx = int(np.argmin(self.fitness))
-                for i in range(n):
-                    if i == best_idx:
-                        continue
-                    pool = np.delete(np.arange(n), i)
-                    pair = self.rng.choice(pool, size=2, replace=False)
-                    if self.fitness[pair[1]] < self.fitness[pair[0]]:
-                        pair = pair[::-1]
-                    r1 = self.rng.random(self.dimension)
-                    r2 = self.rng.random(self.dimension)
-                    r3 = self.rng.random(self.dimension)
-                    v_new = (
-                        r1 * self.velocities[i]
-                        + r2 * (self.positions[pair[0]] - self.positions[i])
-                        + self.phi * r3 * (self.positions[pair[1]] - self.positions[i])
-                    )
-                    v_new = np.clip(v_new, -self.v_limit, self.v_limit)
-                    new_velocities[i] = v_new
-                    new_positions[i] = self.positions[i] + v_new
-                    updated_indices.append(i)
+                    if eval_batch is not None:
+                        self.fitness[active] = eval_batch(p_sub)
+                    else:
+                        self.fitness[active] = np.array([self.objective_function(p) for p in p_sub], dtype=np.float64)
 
-            if updated_indices:
-                idx_arr = np.asarray(updated_indices, dtype=int)
-                sub_pos = new_positions[idx_arr]
-                sub_vel = new_velocities[idx_arr]
-                reflect_bounds(sub_pos, sub_vel, self.lower_bounds, self.upper_bounds)
-                new_positions[idx_arr] = sub_pos
-                new_velocities[idx_arr] = sub_vel
-                self.positions = new_positions
-                self.velocities = new_velocities
-                for i in updated_indices:
-                    self.fitness[i] = float(self.objective_function(self.positions[i]))
-
-                min_idx = int(np.argmin(self.fitness))
-                if self.fitness[min_idx] < self.global_best_score:
-                    self.global_best_score = float(self.fitness[min_idx])
-                    self.global_best_position = self.positions[min_idx].copy()
+                    min_idx = int(np.argmin(self.fitness))
+                    if self.fitness[min_idx] < self.global_best_score:
+                        self.global_best_score = float(self.fitness[min_idx])
+                        self.global_best_position = self.positions[min_idx].copy()
 
             history.append(self.global_best_score)
 

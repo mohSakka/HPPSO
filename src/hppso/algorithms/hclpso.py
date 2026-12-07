@@ -54,7 +54,11 @@ class HCLPSO:
         self.velocities = np.zeros_like(self.positions)
 
         self.personal_best_positions = self.positions.copy()
-        self.personal_best_scores = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
+        eval_batch = getattr(self.objective_function, "eval_batch", None)
+        if eval_batch is not None:
+            self.personal_best_scores = np.asarray(eval_batch(self.positions), dtype=np.float64)
+        else:
+            self.personal_best_scores = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
 
         best_idx = int(np.argmin(self.personal_best_scores))
         self.global_best_score = float(self.personal_best_scores[best_idx])
@@ -148,7 +152,11 @@ class HCLPSO:
             self.positions = self.positions + self.velocities
             reflect_bounds(self.positions, self.velocities, self.lower_bounds, self.upper_bounds)
 
-            current_scores = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
+            eval_batch = getattr(self.objective_function, "eval_batch", None)
+            if eval_batch is not None:
+                current_scores = np.asarray(eval_batch(self.positions), dtype=np.float64)
+            else:
+                current_scores = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
             improved = current_scores < self.personal_best_scores
             self.personal_best_scores[improved] = current_scores[improved]
             self.personal_best_positions[improved] = self.positions[improved]

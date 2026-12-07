@@ -65,13 +65,17 @@ class SepCMAES:
 
             z = np.random.randn(self.N, self.lam)
             y = np.sqrt(self.C_diag) * z
-            arx = self.xmean + self.sigma * y
+            arx = np.clip(self.xmean + self.sigma * y, self.lower_bounds[:, None], self.upper_bounds[:, None])
 
-            arfitness = np.zeros(self.lam)
-            for k in range(self.lam):
-                arx[:, k] = np.clip(arx[:, k], self.lower_bounds, self.upper_bounds)
-                arfitness[k] = self.objective_function(arx[:, k])
-                counteval += 1
+            eval_batch = getattr(self.objective_function, "eval_batch", None)
+            if eval_batch is not None:
+                arfitness = np.asarray(eval_batch(arx.T), dtype=float)
+                counteval += self.lam
+            else:
+                arfitness = np.zeros(self.lam)
+                for k in range(self.lam):
+                    arfitness[k] = self.objective_function(arx[:, k])
+                    counteval += 1
 
             arindex = np.argsort(arfitness)
             xold = self.xmean

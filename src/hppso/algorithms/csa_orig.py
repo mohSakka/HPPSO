@@ -51,7 +51,11 @@ class CSAOrig:
             self.positions = self.rng.uniform(
                 self.lower_bounds, self.upper_bounds, size=(self.num_individuals, self.dimension)
             )
-        self.fitness = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
+        eval_batch = getattr(self.objective_function, "eval_batch", None)
+        if eval_batch is not None:
+            self.fitness = np.asarray(eval_batch(self.positions), dtype=np.float64)
+        else:
+            self.fitness = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
 
         best_idx = int(np.argmin(self.fitness))
         self.global_best_fitness = float(self.fitness[best_idx])
@@ -82,7 +86,11 @@ class CSAOrig:
                 raw = np.where(non_finite, fill, raw)
 
             self.positions = np.clip(raw, self.lower_bounds, self.upper_bounds)
-            self.fitness = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
+            eval_batch = getattr(self.objective_function, "eval_batch", None)
+            if eval_batch is not None:
+                self.fitness = np.asarray(eval_batch(self.positions), dtype=np.float64)
+            else:
+                self.fitness = np.array([self.objective_function(p) for p in self.positions], dtype=np.float64)
 
             min_idx = int(np.argmin(self.fitness))
             min_score = float(self.fitness[min_idx])

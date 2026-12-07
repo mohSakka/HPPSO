@@ -153,6 +153,49 @@ class TestPairedSeedingAndRunners(unittest.TestCase):
         self.assertTrue(np.all(np.isfinite(opt.M_F)))
         self.assertTrue(np.isfinite(best))
 
+    def test_batch_evaluator_30_math_and_t20_parity_plus_partial_budget(self):
+        from hppso.benchmarks.batch_eval_r2 import make_batch_evaluator
+        from hppso.benchmarks.cec2011_r2 import evaluate_t20_fixed, evaluate_t20_fixed_batch
+        from hppso.benchmarks.suite import build_benchmark_suite
+
+        rng = np.random.default_rng(2026)
+        probs = build_benchmark_suite(12, michalewicz_dimension=None, additional_seed=42)
+        for p in probs:
+            lb, ub = p["bounds"]
+            X = rng.uniform(lb, ub, size=(8, p["dimension"]))
+            y_scalar = np.array([p["function"](row) for row in X], dtype=np.float64)
+            bf = make_batch_evaluator(p)
+            y_batch = bf(X)
+            rel = float(np.max(np.abs(y_scalar - y_batch) / np.maximum(1.0, np.abs(y_scalar))))
+            self.assertLess(rel, 1e-11, f"Batch mismatch on {p['name']}: rel={rel}")
+
+        X20 = rng.uniform(5.0, 20.0, size=(10, 96))
+        y20_s = np.array([evaluate_t20_fixed(r) for r in X20], dtype=np.float64)
+        y20_b = evaluate_t20_fixed_batch(X20)
+        rel20 = float(np.max(np.abs(y20_s - y20_b) / np.maximum(1.0, np.abs(y20_s))))
+        self.assertLess(rel20, 1e-12)
+
+        # Verify batch evaluation produces identical final results to scalar evaluation on partial final batch
+        p0 = probs[0]
+        r_scalar = run_paired_trial(
+            "batch_eq", p0["name"], p0["function"], 12, *p0["bounds"], 20, 213, 1, "HPPSO", batch_func=None
+        )
+        r_batch = run_paired_trial(
+            "batch_eq",
+            p0["name"],
+            p0["function"],
+            12,
+            *p0["bounds"],
+            20,
+            213,
+            1,
+            "HPPSO",
+            batch_func=make_batch_evaluator(p0),
+        )
+        self.assertEqual(r_scalar["evaluations"], 213)
+        self.assertEqual(r_batch["evaluations"], 213)
+        self.assertAlmostEqual(r_scalar["best_score"], r_batch["best_score"], places=10)
+
 
 if __name__ == "__main__":
     unittest.main()
