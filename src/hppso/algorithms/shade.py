@@ -13,21 +13,27 @@ class SHADE:
         num_individuals: int,
         max_iterations: int,
         H: int = 100,
+        p_best_frac: float = 0.05,
+        initial_positions: np.ndarray | None = None,
     ):
         self.objective_function = objective_function
         self.bounds = bounds
         self.num_individuals = num_individuals
         self.max_iterations = max_iterations
         self.H = H
+        self.p_best_frac = float(p_best_frac)
         self.dimension = len(bounds)
 
         bounds_array = np.array(bounds)
         self.lower_bounds = bounds_array[:, 0]
         self.upper_bounds = bounds_array[:, 1]
 
-        self.population = np.random.uniform(
-            self.lower_bounds, self.upper_bounds, size=(self.num_individuals, self.dimension)
-        )
+        if initial_positions is not None:
+            self.population = np.asarray(initial_positions, dtype=float).copy()
+        else:
+            self.population = np.random.uniform(
+                self.lower_bounds, self.upper_bounds, size=(self.num_individuals, self.dimension)
+            )
         self.fitness = np.array([self.objective_function(ind) for ind in self.population])
 
         self.M_CR = np.full(self.H, 0.5)
@@ -56,7 +62,7 @@ class SHADE:
                         break
             F_i = np.clip(F_i, 0, 1)
 
-            p_best_size = max(2, int(0.05 * self.num_individuals))
+            p_best_size = max(2, int(self.p_best_frac * self.num_individuals))
             sorted_indices = np.argsort(self.fitness)
             p_best_indices = np.random.choice(sorted_indices[:p_best_size], self.num_individuals, replace=True)
             p_best_positions = self.population[p_best_indices]

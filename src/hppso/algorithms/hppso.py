@@ -35,6 +35,7 @@ class HPPSO:
         stagnation_threshold: int = 10,
         alpha_curio: float = 0.05,
         v_max: float | np.ndarray | None = None,
+        initial_positions: np.ndarray | None = None,
     ):
         self.obj_func = obj_func
         self.n_pop = n_pop
@@ -55,7 +56,10 @@ class HPPSO:
         self.v_limit = velocity_limit(self.lb, self.ub, v_max)
         self.stagnation_threshold = stagnation_threshold
 
-        self.X = np.random.uniform(self.lb, self.ub, size=(n_pop, dimensions))
+        if initial_positions is not None:
+            self.X = np.asarray(initial_positions, dtype=float).copy()
+        else:
+            self.X = np.random.uniform(self.lb, self.ub, size=(n_pop, dimensions))
         self.V = np.zeros((n_pop, dimensions))
         self.fitness = np.array([obj_func(x) for x in self.X])
 

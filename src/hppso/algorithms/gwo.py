@@ -6,7 +6,14 @@ import numpy as np
 
 
 class GWO:
-    def __init__(self, objective_function, bounds, num_wolves: int, max_iterations: int):
+    def __init__(
+        self,
+        objective_function,
+        bounds,
+        num_wolves: int,
+        max_iterations: int,
+        initial_positions: np.ndarray | None = None,
+    ):
         self.objective_function = objective_function
         self.bounds = bounds
         self.num_wolves = num_wolves
@@ -17,9 +24,12 @@ class GWO:
         self.lower_bounds = bounds_array[:, 0]
         self.upper_bounds = bounds_array[:, 1]
 
-        self.positions = np.random.uniform(
-            self.lower_bounds, self.upper_bounds, size=(self.num_wolves, self.dimension)
-        )
+        if initial_positions is not None:
+            self.positions = np.asarray(initial_positions, dtype=float).copy()
+        else:
+            self.positions = np.random.uniform(
+                self.lower_bounds, self.upper_bounds, size=(self.num_wolves, self.dimension)
+            )
 
         self.alpha_pos = np.zeros(self.dimension)
         self.alpha_score = float("inf")

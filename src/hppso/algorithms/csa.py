@@ -6,7 +6,15 @@ import numpy as np
 
 
 class CSA:
-    def __init__(self, objective_function, bounds, num_individuals: int, max_iterations: int, c: float = 0.8):
+    def __init__(
+        self,
+        objective_function,
+        bounds,
+        num_individuals: int,
+        max_iterations: int,
+        c: float = 0.8,
+        initial_positions: np.ndarray | None = None,
+    ):
         self.objective_function = objective_function
         self.bounds = bounds
         self.num_individuals = num_individuals
@@ -18,9 +26,12 @@ class CSA:
         self.lower_bounds = bounds_array[:, 0]
         self.upper_bounds = bounds_array[:, 1]
 
-        self.positions = np.random.uniform(
-            self.lower_bounds, self.upper_bounds, size=(self.num_individuals, self.dimension)
-        )
+        if initial_positions is not None:
+            self.positions = np.asarray(initial_positions, dtype=float).copy()
+        else:
+            self.positions = np.random.uniform(
+                self.lower_bounds, self.upper_bounds, size=(self.num_individuals, self.dimension)
+            )
         self.fitness = np.array([self.objective_function(p) for p in self.positions])
 
         self.global_best_fitness = float(np.min(self.fitness))

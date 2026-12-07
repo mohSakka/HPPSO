@@ -23,6 +23,7 @@ class PSO:
         gaussian_mutation_strength: float = 0.01,
         w_random_range: tuple[float, float] | None = None,
         v_max: float | np.ndarray | None = None,
+        initial_positions: np.ndarray | None = None,
     ):
         self.objective_function = objective_function
         self.bounds = bounds
@@ -41,9 +42,12 @@ class PSO:
         self.upper_bounds = bounds_array[:, 1]
         self.v_limit = velocity_limit(self.lower_bounds, self.upper_bounds, v_max)
 
-        self.positions = np.random.uniform(
-            self.lower_bounds, self.upper_bounds, size=(self.num_particles, self.dimension)
-        )
+        if initial_positions is not None:
+            self.positions = np.asarray(initial_positions, dtype=float).copy()
+        else:
+            self.positions = np.random.uniform(
+                self.lower_bounds, self.upper_bounds, size=(self.num_particles, self.dimension)
+            )
         self.velocities = np.zeros_like(self.positions)
         self.velocities = np.clip(self.velocities, -self.v_limit, self.v_limit)
 

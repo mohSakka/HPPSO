@@ -48,6 +48,6 @@ Thumbs.db
 /experiments/openness_mechanism/full_run_coverage_*/
 /output/
 /tmp/
-results_r2/**/checkpoints/
-results_r2/**/_smoke/
+results_r2/**/checkpoints*/
+results_r2/**/_smoke*/
 results_r2/phase1/exp10_diversity_trajectories.csv

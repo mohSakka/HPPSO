@@ -18,10 +18,14 @@ class SepCMAES:
         max_iterations: int,
         pop_size: int,
         max_total_evaluations: int,
+        initial_mean: np.ndarray | None = None,
     ):
         self.objective_function = objective_function
         self.N = N
-        self.xmean = np.random.uniform(lower_bounds, upper_bounds, N).astype(float).reshape(-1, 1)
+        if initial_mean is not None:
+            self.xmean = np.asarray(initial_mean, dtype=float).reshape(-1, 1).copy()
+        else:
+            self.xmean = np.random.uniform(lower_bounds, upper_bounds, N).astype(float).reshape(-1, 1)
         self.sigma = initial_sigma
         self.stopfitness = 1e-10
         self.max_iterations = max_iterations

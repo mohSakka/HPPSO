@@ -21,6 +21,7 @@ def run_ga_mpc(
     sigma: float = 0.1,
     archive_ratio: float = 0.5,
     tc_options=None,
+    initial_positions: np.ndarray | None = None,
 ):
     """Run GA-MPC and return (best_solution, best_fitness, history)."""
     if tc_options is None:
@@ -66,7 +67,11 @@ def run_ga_mpc(
             pop[dup_mask] = np.clip(pop[dup_mask], lb, ub)
         return pop
 
-    population = np.random.uniform(lb, ub, (ps, dim))
+    population = (
+        np.asarray(initial_positions, dtype=float).copy()
+        if initial_positions is not None
+        else np.random.uniform(lb, ub, (ps, dim))
+    )
     history = []
     global_best = float("inf")
     best_solution = None
