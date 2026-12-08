@@ -1,0 +1,48 @@
+\begin{table}[htbp]
+\centering
+\caption{High-dimensional 1000D comparison across 4 stratified landscape classes (EXP-05b, $n=300, B=10^6$ FE, $N=12$ paired seeds, $K=8$). Overall Friedman mean ranks: Sep-CMA-ES (1.50), HPPSO (2.00), SHADE (3.25), RCI-PSO (4.25), HCLPSO (4.50), APSO (5.50), PSO (7.00), PSO-Acc2 (8.00).}
+\label{tab:r2_07_math_1000d}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+Function & Algorithm & Median Score & HL Diff vs. HPPSO & 95\% CI & $\hat{A}_{12}$ & $p_{\text{Holm}}$ \\
+\midrule
+f17\_bent\_cigar & Sep-CMA-ES & $7.47\times 10^{-17}$ & $-6.59\times 10^{5}$ & [$-7.33\times 10^{5}$, $-5.98\times 10^{5}$] & 1.000 & 0.00 \\
+f17\_bent\_cigar & HPPSO & $6.33\times 10^{5}$ & 0 & [0, 0] & 0.500 & 1 \\
+f17\_bent\_cigar & SHADE & $3.97\times 10^{8}$ & $3.96\times 10^{8}$ & [$3.18\times 10^{8}$, $4.71\times 10^{8}$] & 0.000 & 0.00 \\
+f17\_bent\_cigar & HCLPSO & $4.83\times 10^{9}$ & $4.91\times 10^{9}$ & [$4.61\times 10^{9}$, $5.12\times 10^{9}$] & 0.000 & 0.00 \\
+f17\_bent\_cigar & RCI-PSO & $1.20\times 10^{10}$ & $1.20\times 10^{10}$ & [$1.11\times 10^{10}$, $1.28\times 10^{10}$] & 0.000 & 0.00 \\
+f17\_bent\_cigar & APSO & $2.09\times 10^{10}$ & $2.13\times 10^{10}$ & [$2.02\times 10^{10}$, $2.21\times 10^{10}$] & 0.000 & 0.00 \\
+f17\_bent\_cigar & PSO & $2.62\times 10^{11}$ & $2.62\times 10^{11}$ & [$2.56\times 10^{11}$, $2.71\times 10^{11}$] & 0.000 & 0.00 \\
+f17\_bent\_cigar & PSO-Acc2 & $6.76\times 10^{11}$ & $6.76\times 10^{11}$ & [$6.59\times 10^{11}$, $6.92\times 10^{11}$] & 0.000 & 0.00 \\
+\midrule
+f1\_sphere & Sep-CMA-ES & $7.48\times 10^{-23}$ & -0.64 & [-0.68, -0.60] & 1.000 & 0.00 \\
+f1\_sphere & HPPSO & 0.638 & 0 & [0, 0] & 0.500 & 1 \\
+f1\_sphere & SHADE & 351 & 3.6e+02 & [2.8e+02, 4.5e+02] & 0.000 & 0.00 \\
+f1\_sphere & HCLPSO & 4.69e+03 & 4.7e+03 & [4.4e+03, 4.9e+03] & 0.000 & 0.00 \\
+f1\_sphere & RCI-PSO & $1.22\times 10^{4}$ & $1.20\times 10^{4}$ & [$1.12\times 10^{4}$, $1.26\times 10^{4}$] & 0.000 & 0.00 \\
+f1\_sphere & APSO & $2.22\times 10^{4}$ & $2.18\times 10^{4}$ & [$2.03\times 10^{4}$, $2.28\times 10^{4}$] & 0.000 & 0.00 \\
+f1\_sphere & PSO & $2.65\times 10^{5}$ & $2.64\times 10^{5}$ & [$2.53\times 10^{5}$, $2.76\times 10^{5}$] & 0.000 & 0.00 \\
+f1\_sphere & PSO-Acc2 & $6.65\times 10^{5}$ & $6.67\times 10^{5}$ & [$6.54\times 10^{5}$, $6.82\times 10^{5}$] & 0.000 & 0.00 \\
+\midrule
+f25\_composition & SHADE & $9.48\times 10^{4}$ & $-1.82\times 10^{4}$ & [$-3.52\times 10^{4}$, -2.4e+03] & 0.750 & 0.13 \\
+f25\_composition & HPPSO & $1.22\times 10^{5}$ & 0 & [0, 0] & 0.500 & 1 \\
+f25\_composition & Sep-CMA-ES & $1.42\times 10^{5}$ & $2.61\times 10^{4}$ & [-7.9e+02, $4.02\times 10^{4}$] & 0.292 & 0.13 \\
+f25\_composition & RCI-PSO & $9.82\times 10^{5}$ & $8.70\times 10^{5}$ & [$7.77\times 10^{5}$, $9.37\times 10^{5}$] & 0.000 & 0.00 \\
+f25\_composition & APSO & $3.04\times 10^{6}$ & $2.95\times 10^{6}$ & [$2.86\times 10^{6}$, $3.12\times 10^{6}$] & 0.000 & 0.00 \\
+f25\_composition & HCLPSO & $3.36\times 10^{6}$ & $3.22\times 10^{6}$ & [$3.07\times 10^{6}$, $3.37\times 10^{6}$] & 0.000 & 0.00 \\
+f25\_composition & PSO & $1.45\times 10^{7}$ & $1.42\times 10^{7}$ & [$1.37\times 10^{7}$, $1.49\times 10^{7}$] & 0.000 & 0.00 \\
+f25\_composition & PSO-Acc2 & $4.28\times 10^{7}$ & $4.19\times 10^{7}$ & [$4.01\times 10^{7}$, $4.32\times 10^{7}$] & 0.000 & 0.00 \\
+\midrule
+f6\_rastrigin & Sep-CMA-ES & 576 & -6.2e+02 & [-6.9e+02, -5.6e+02] & 1.000 & 0.00 \\
+f6\_rastrigin & HPPSO & 1.23e+03 & 0 & [0, 0] & 0.500 & 1 \\
+f6\_rastrigin & RCI-PSO & 2.01e+03 & 7.8e+02 & [7.2e+02, 8.9e+02] & 0.000 & 0.00 \\
+f6\_rastrigin & HCLPSO & 2.26e+03 & 1e+03 & [9.5e+02, 1.2e+03] & 0.000 & 0.00 \\
+f6\_rastrigin & APSO & 3.59e+03 & 2.5e+03 & [2.3e+03, 3.1e+03] & 0.000 & 0.00 \\
+f6\_rastrigin & SHADE & 3.94e+03 & 2.7e+03 & [1e+03, 3e+03] & 0.250 & 0.01 \\
+f6\_rastrigin & PSO & 8.28e+03 & 7e+03 & [6.8e+03, 7.2e+03] & 0.000 & 0.00 \\
+f6\_rastrigin & PSO-Acc2 & 9.48e+03 & 8.3e+03 & [8.1e+03, 8.5e+03] & 0.000 & 0.00 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\caption{CEC2011 real-world engineering benchmark across all 22 problems after fixing the \texttt{T20} valve-point loading bug (EXP-08, $K=16$, $N=30$ paired seeds, Nemenyi $\text{CD}_{0.05}=4.92$).}
+\label{tab:r2_10_cec2011_fixed_t20}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Algorithm & Rank (Med.) & Rank (Mean) & W/T/L vs. HPPSO & W/T/L vs. Default & Med. $\hat{A}_{12}$ & Med. $r_{\text{rb}}$ \\
+\midrule
+SHADE & 3.07 & 2.64 & 17/4/1 & 17/3/2 & 0.981 & -1.000 \\
+CMA-ES & 4.98 & 4.82 & 16/2/4 & 12/6/4 & 0.892 & -0.955 \\
+HCLPSO & 5.25 & 4.55 & 14/8/0 & 11/11/0 & 0.797 & -0.811 \\
+APSO & 5.98 & 6.18 & 8/14/0 & 4/18/0 & 0.628 & -0.376 \\
+RCI-PSO & 6.34 & 7.39 & 8/11/3 & 7/13/2 & 0.539 & -0.135 \\
+GA-MPC & 7.34 & 7.43 & 11/5/6 & 7/7/8 & 0.642 & -0.508 \\
+PSO & 7.75 & 7.75 & 1/18/3 & 2/14/6 & 0.492 & 0.003 \\
+HPPSO-Default & 7.75 & 7.80 & 5/17/0 & 0/22/0 & 0.549 & -0.133 \\
+PSO-RIW & 7.75 & 7.93 & 2/16/4 & 2/14/6 & 0.497 & -0.001 \\
+HPPSO & 8.30 & 8.14 & 0/22/0 & 0/17/5 & 0.500 & 0.000 \\
+CLPSO & 9.93 & 9.55 & 4/7/11 & 5/6/11 & 0.318 & 0.454 \\
+PSO-m & 10.52 & 9.91 & 0/12/10 & 0/13/9 & 0.349 & 0.434 \\
+GWO & 10.75 & 10.93 & 2/10/10 & 0/10/12 & 0.373 & 0.600 \\
+PSO-Acc2 & 11.25 & 11.57 & 2/8/12 & 1/9/12 & 0.295 & 0.690 \\
+CSA-Orig & 13.80 & 14.11 & 0/5/17 & 0/5/17 & 0.018 & 1.000 \\
+CSA-Mod & 15.25 & 15.32 & 0/1/21 & 0/1/21 & 0.070 & 0.991 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

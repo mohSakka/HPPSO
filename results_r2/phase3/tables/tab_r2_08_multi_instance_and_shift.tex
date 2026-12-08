@@ -1,0 +1,49 @@
+\begin{table}[htbp]
+\centering
+\caption{Multi-instance robustness across 5 independent shifted/rotated benchmark suites (EXP-06a, $N=10$ per instance) and 100D Fixed-Box vs. Joint-Shift invariance diagnostic (EXP-06b, $N=20$).}
+\label{tab:r2_08_multi_instance_and_shift}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccc}
+\toprule
+Experiment & Algorithm & Rank Mean $\pm$ SD & Rank Range & Med. (5 Fns) & W/T/L vs. HPPSO \\
+\midrule
+Multi-Inst 30D & CMA-ES & 2.19 $\pm$ 0.04 & [2.17, 2.27] & -- & -- \\
+Multi-Inst 30D & SHADE & 2.41 $\pm$ 0.16 & [2.27, 2.63] & -- & -- \\
+Multi-Inst 30D & APSO & 3.32 $\pm$ 0.04 & [3.27, 3.37] & -- & -- \\
+Multi-Inst 30D & HCLPSO & 4.07 $\pm$ 0.12 & [3.87, 4.17] & -- & -- \\
+Multi-Inst 30D & HPPSO & 5.20 $\pm$ 0.18 & [5.07, 5.47] & -- & -- \\
+Multi-Inst 30D & PSO & 5.41 $\pm$ 0.10 & [5.30, 5.53] & -- & -- \\
+Multi-Inst 30D & PSO-RIW & 6.03 $\pm$ 0.22 & [5.73, 6.30] & -- & -- \\
+Multi-Inst 30D & PSO-m & 7.89 $\pm$ 0.06 & [7.83, 7.97] & -- & -- \\
+Multi-Inst 30D & PSO-Acc2 & 8.81 $\pm$ 0.10 & [8.67, 8.90] & -- & -- \\
+Multi-Inst 30D & GWO & 9.67 $\pm$ 0.07 & [9.60, 9.77] & -- & -- \\
+\midrule
+Multi-Inst 300D & Sep-CMA-ES & 2.21 $\pm$ 0.04 & [2.17, 2.27] & -- & -- \\
+Multi-Inst 300D & SHADE & 3.11 $\pm$ 0.11 & [2.93, 3.23] & -- & -- \\
+Multi-Inst 300D & HCLPSO & 3.45 $\pm$ 0.06 & [3.37, 3.53] & -- & -- \\
+Multi-Inst 300D & HPPSO & 3.46 $\pm$ 0.06 & [3.40, 3.57] & -- & -- \\
+Multi-Inst 300D & APSO & 3.72 $\pm$ 0.08 & [3.60, 3.80] & -- & -- \\
+Multi-Inst 300D & PSO & 6.29 $\pm$ 0.08 & [6.17, 6.37] & -- & -- \\
+Multi-Inst 300D & PSO-RIW & 7.02 $\pm$ 0.04 & [6.97, 7.07] & -- & -- \\
+Multi-Inst 300D & PSO-Acc2 & 8.16 $\pm$ 0.08 & [8.03, 8.23] & -- & -- \\
+Multi-Inst 300D & PSO-m & 8.25 $\pm$ 0.05 & [8.20, 8.33] & -- & -- \\
+Multi-Inst 300D & GWO & 9.33 $\pm$ 0.08 & [9.23, 9.43] & -- & -- \\
+\midrule
+100D FixedBoxShift & Sep-CMA-ES & -- & -- & 0.090 & 5/0/0 \\
+100D FixedBoxShift & SHADE & -- & -- & 13.8 & 4/0/1 \\
+100D FixedBoxShift & HCLPSO & -- & -- & 29.8 & 3/0/2 \\
+100D FixedBoxShift & HPPSO & -- & -- & 44.7 & 0/5/0 \\
+100D FixedBoxShift & GWO & -- & -- & 356 & 0/2/3 \\
+100D FixedBoxShift & PSO & -- & -- & 402 & 1/1/3 \\
+100D FixedBoxShift & PSO-Acc2 & -- & -- & 484 & 0/0/5 \\
+100D JointShift & Sep-CMA-ES & -- & -- & $2.89\times 10^{-14}$ & 5/0/0 \\
+100D JointShift & SHADE & -- & -- & 9.01 & 4/0/1 \\
+100D JointShift & HPPSO & -- & -- & 22.9 & 0/5/0 \\
+100D JointShift & HCLPSO & -- & -- & 34.8 & 3/0/2 \\
+100D JointShift & PSO & -- & -- & 362 & 1/0/4 \\
+100D JointShift & GWO & -- & -- & 363 & 0/0/5 \\
+100D JointShift & PSO-Acc2 & -- & -- & 412 & 0/0/5 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

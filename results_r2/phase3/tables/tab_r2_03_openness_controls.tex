@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\caption{Openness peer-selection rule and realized firing-rate matching controls across 10 100D ablation functions (EXP-03, $N=30$ paired seeds, Holm $\alpha=0.05$). Reference in each block is \texttt{WorsePbest}.}
+\label{tab:r2_03_openness_controls}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccc}
+\toprule
+Backbone & Peer Rule & Mean Rate & W/T/L & Med. HL Diff & Med. 95\% CI & Med. $r_{\text{rb}}$ & Med. $\hat{A}_{12}$ \\
+\midrule
+openness\_PSOAcc2 & PSOAcc2\_NoOpen & 0.0000 & 0/0/10 & 5.3e+03 & [4.2e+03, 6.3e+03] & 0.987 & 0.058 \\
+openness\_PSOAcc2 & PSOAcc2\_WorsePbest & 0.3723 & 0/10/0 & 0 & [0, 0] & 0.000 & 0.500 \\
+openness\_PSOAcc2 & PSOAcc2\_BetterPbest & 0.4285 & 6/3/1 & -5e+02 & [-1.5e+03, -1.4] & -0.514 & 0.663 \\
+openness\_PSOAcc2 & PSOAcc2\_AnyPbest & 1.0000 & 9/1/0 & -1.7e+03 & [-2.3e+03, -1.2e+03] & -0.845 & 0.820 \\
+openness\_PSOAcc2 & PSOAcc2\_RandomHalfPbest & 0.5000 & 3/7/0 & -3.9e+02 & [-1.4e+03, 0.19] & -0.363 & 0.614 \\
+openness\_PSOAcc2 & PSOAcc2\_RandomMatchedPbest & 0.3725 & 4/6/0 & -5.7e+02 & [-1.7e+03, 0.70] & -0.333 & 0.637 \\
+openness\_PSOAcc2 & PSOAcc2\_WorseCurrent & 0.3640 & 0/6/4 & 1.6e+03 & [-1.4, 2.3e+03] & 0.335 & 0.380 \\
+\midrule
+openness\_HPPSO & HPPSO\_NoOpen & 0.0000 & 2/1/7 & 13 & [10, 16] & 0.923 & 0.068 \\
+openness\_HPPSO & HPPSO\_WorsePbest & 0.4223 & 0/10/0 & 0 & [0, 0] & 0.000 & 0.500 \\
+openness\_HPPSO & HPPSO\_BetterPbest & 0.4934 & 2/7/1 & 1.6 & [-1.2, 3.8] & 0.155 & 0.433 \\
+openness\_HPPSO & HPPSO\_AnyPbest & 1.0000 & 4/6/0 & -2 & [-5.7, -0.21] & -0.439 & 0.657 \\
+openness\_HPPSO & HPPSO\_RandomHalfPbest & 0.5002 & 1/9/0 & 0.07 & [-1.6, 3.7] & 0.022 & 0.513 \\
+openness\_HPPSO & HPPSO\_RandomMatchedPbest & 0.4177 & 1/9/0 & 0.50 & [-1, 4.5] & 0.101 & 0.468 \\
+openness\_HPPSO & HPPSO\_WorseCurrent & 0.3714 & 0/6/4 & 2.2 & [0.00, 5.1] & 0.456 & 0.352 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

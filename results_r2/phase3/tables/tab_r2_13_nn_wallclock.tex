@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Sequential single-threaded wall-clock-matched gradient descent vs. \texttt{HPPSO} and \texttt{PSO} across 20 NN datasets (EXP-12, $\text{OMP\_NUM\_THREADS}=1$, max median wall-clock deviation $0.099\%$, $\text{CD}_{0.05}=1.36$).}
+\label{tab:r2_13_nn_wallclock}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Algorithm & Rank (All) & Rank (Clf) & Rank (Reg) & W/T/L vs. HPPSO & Med. $\hat{A}_{12}$ & Med. Wall (s) & Med. Grad Evals \\
+\midrule
+Adam-Tuned-WallMatched & 2.00 & 1.60 & 2.40 & 0/20/0 & 0.840 & 1.139 & 2013 \\
+MAGD-WallMatched & 2.08 & 2.25 & 1.90 & 0/20/0 & 0.880 & 1.139 & 1942 \\
+Adam-Default-WallMatched & 3.23 & 2.65 & 3.80 & 0/20/0 & 0.670 & 1.139 & 2039 \\
+HPPSO & 3.62 & 4.15 & 3.10 & 0/20/0 & 0.500 & 1.119 & 0 \\
+PSO-WallMatched & 4.08 & 4.35 & 3.80 & 0/20/0 & 0.320 & 1.139 & 0 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

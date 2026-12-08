@@ -1,0 +1,3902 @@
+{
+  "30d": {
+    "median_based": {
+      "n_blocks": 30,
+      "k_algos": 15,
+      "alpha": 0.05,
+      "friedman_chi2": 340.9033333333334,
+      "friedman_p": 3.322955878391176e-64,
+      "nemenyi_q_alpha": 3.3912302837652555,
+      "se_rank": 1.1547005383792515,
+      "cd": 3.915855434431762,
+      "mean_ranks": {
+        "CMA-ES": 2.533333333333333,
+        "SHADE": 2.533333333333333,
+        "APSO": 3.6666666666666665,
+        "HCLPSO": 4.2,
+        "RCI-PSO": 6.166666666666667,
+        "HPPSO": 6.366666666666666,
+        "PSO": 6.5,
+        "PSO-RIW": 7.133333333333334,
+        "GA-MPC": 8.0,
+        "CLPSO": 9.433333333333334,
+        "PSO-m": 10.3,
+        "PSO-Acc2": 11.533333333333333,
+        "GWO": 12.866666666666667,
+        "CSA-Mod": 14.033333333333333,
+        "CSA-Orig": 14.733333333333333
+      },
+      "pairwise": [
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "SHADE",
+          "rank_a": 2.533333333333333,
+          "rank_b": 2.533333333333333,
+          "abs_rank_diff": 0.0,
+          "significant": false,
+          "p_nemenyi": 1.0
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "APSO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 3.6666666666666665,
+          "abs_rank_diff": 1.1333333333333333,
+          "significant": false,
+          "p_nemenyi": 0.9997129067033752
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "HCLPSO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 4.2,
+          "abs_rank_diff": 1.666666666666667,
+          "significant": false,
+          "p_nemenyi": 0.9833914731619708
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 6.166666666666667,
+          "abs_rank_diff": 3.6333333333333337,
+          "significant": false,
+          "p_nemenyi": 0.10359936641882406
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "HPPSO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 6.366666666666666,
+          "abs_rank_diff": 3.833333333333333,
+          "significant": false,
+          "p_nemenyi": 0.0624427567842778
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "PSO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 6.5,
+          "abs_rank_diff": 3.966666666666667,
+          "significant": true,
+          "p_nemenyi": 0.04344226853999211
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 2.533333333333333,
+          "rank_b": 7.133333333333334,
+          "abs_rank_diff": 4.6000000000000005,
+          "significant": true,
+          "p_nemenyi": 0.006011116800913263
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 2.533333333333333,
+          "rank_b": 8.0,
+          "abs_rank_diff": 5.466666666666667,
+          "significant": true,
+          "p_nemenyi": 0.00021887296935263478
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "CLPSO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 9.433333333333334,
+          "abs_rank_diff": 6.9,
+          "significant": true,
+          "p_nemenyi": 2.395003063648815e-07
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "PSO-m",
+          "rank_a": 2.533333333333333,
+          "rank_b": 10.3,
+          "abs_rank_diff": 7.7666666666666675,
+          "significant": true,
+          "p_nemenyi": 1.8276726798660548e-09
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 2.533333333333333,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 9.0,
+          "significant": true,
+          "p_nemenyi": 6.803446694902959e-13
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "GWO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 12.866666666666667,
+          "abs_rank_diff": 10.333333333333334,
+          "significant": true,
+          "p_nemenyi": 2.220446049250313e-16
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 2.533333333333333,
+          "rank_b": 14.033333333333333,
+          "abs_rank_diff": 11.5,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 2.533333333333333,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 12.2,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "APSO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 3.6666666666666665,
+          "abs_rank_diff": 1.1333333333333333,
+          "significant": false,
+          "p_nemenyi": 0.9997129067033752
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "HCLPSO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 4.2,
+          "abs_rank_diff": 1.666666666666667,
+          "significant": false,
+          "p_nemenyi": 0.9833914731619708
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 6.166666666666667,
+          "abs_rank_diff": 3.6333333333333337,
+          "significant": false,
+          "p_nemenyi": 0.10359936641882406
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "HPPSO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 6.366666666666666,
+          "abs_rank_diff": 3.833333333333333,
+          "significant": false,
+          "p_nemenyi": 0.0624427567842778
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 6.5,
+          "abs_rank_diff": 3.966666666666667,
+          "significant": true,
+          "p_nemenyi": 0.04344226853999211
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 2.533333333333333,
+          "rank_b": 7.133333333333334,
+          "abs_rank_diff": 4.6000000000000005,
+          "significant": true,
+          "p_nemenyi": 0.006011116800913263
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 2.533333333333333,
+          "rank_b": 8.0,
+          "abs_rank_diff": 5.466666666666667,
+          "significant": true,
+          "p_nemenyi": 0.00021887296935263478
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "CLPSO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 9.433333333333334,
+          "abs_rank_diff": 6.9,
+          "significant": true,
+          "p_nemenyi": 2.395003063648815e-07
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO-m",
+          "rank_a": 2.533333333333333,
+          "rank_b": 10.3,
+          "abs_rank_diff": 7.7666666666666675,
+          "significant": true,
+          "p_nemenyi": 1.8276726798660548e-09
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 2.533333333333333,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 9.0,
+          "significant": true,
+          "p_nemenyi": 6.803446694902959e-13
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "GWO",
+          "rank_a": 2.533333333333333,
+          "rank_b": 12.866666666666667,
+          "abs_rank_diff": 10.333333333333334,
+          "significant": true,
+          "p_nemenyi": 2.220446049250313e-16
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 2.533333333333333,
+          "rank_b": 14.033333333333333,
+          "abs_rank_diff": 11.5,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 2.533333333333333,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 12.2,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "HCLPSO",
+          "rank_a": 3.6666666666666665,
+          "rank_b": 4.2,
+          "abs_rank_diff": 0.5333333333333337,
+          "significant": false,
+          "p_nemenyi": 0.9999999805134875
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 3.6666666666666665,
+          "rank_b": 6.166666666666667,
+          "abs_rank_diff": 2.5000000000000004,
+          "significant": false,
+          "p_nemenyi": 0.6901583537700947
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "HPPSO",
+          "rank_a": 3.6666666666666665,
+          "rank_b": 6.366666666666666,
+          "abs_rank_diff": 2.6999999999999997,
+          "significant": false,
+          "p_nemenyi": 0.561505573367506
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO",
+          "rank_a": 3.6666666666666665,
+          "rank_b": 6.5,
+          "abs_rank_diff": 2.8333333333333335,
+          "significant": false,
+          "p_nemenyi": 0.47434262817135064
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 3.6666666666666665,
+          "rank_b": 7.133333333333334,
+          "abs_rank_diff": 3.4666666666666672,
+          "significant": false,
+          "p_nemenyi": 0.15232604213055112
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 3.6666666666666665,
+          "rank_b": 8.0,
+          "abs_rank_diff": 4.333333333333334,
+          "significant": true,
+          "p_nemenyi": 0.014520382626191375
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 3.6666666666666665,
+          "rank_b": 9.433333333333334,
+          "abs_rank_diff": 5.7666666666666675,
+          "significant": true,
+          "p_nemenyi": 5.99893992750955e-05
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 3.6666666666666665,
+          "rank_b": 10.3,
+          "abs_rank_diff": 6.633333333333335,
+          "significant": true,
+          "p_nemenyi": 9.592417928860897e-07
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 3.6666666666666665,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 7.866666666666667,
+          "significant": true,
+          "p_nemenyi": 1.004697658402165e-09
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "GWO",
+          "rank_a": 3.6666666666666665,
+          "rank_b": 12.866666666666667,
+          "abs_rank_diff": 9.200000000000001,
+          "significant": true,
+          "p_nemenyi": 1.701971896750365e-13
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 3.6666666666666665,
+          "rank_b": 14.033333333333333,
+          "abs_rank_diff": 10.366666666666667,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 3.6666666666666665,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 11.066666666666666,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 4.2,
+          "rank_b": 6.166666666666667,
+          "abs_rank_diff": 1.9666666666666668,
+          "significant": false,
+          "p_nemenyi": 0.9326586782315375
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "HPPSO",
+          "rank_a": 4.2,
+          "rank_b": 6.366666666666666,
+          "abs_rank_diff": 2.166666666666666,
+          "significant": false,
+          "p_nemenyi": 0.8652455654268348
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO",
+          "rank_a": 4.2,
+          "rank_b": 6.5,
+          "abs_rank_diff": 2.3,
+          "significant": false,
+          "p_nemenyi": 0.803659522168372
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 4.2,
+          "rank_b": 7.133333333333334,
+          "abs_rank_diff": 2.9333333333333336,
+          "significant": false,
+          "p_nemenyi": 0.411154921788927
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 4.2,
+          "rank_b": 8.0,
+          "abs_rank_diff": 3.8,
+          "significant": false,
+          "p_nemenyi": 0.06815880447474687
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 4.2,
+          "rank_b": 9.433333333333334,
+          "abs_rank_diff": 5.233333333333333,
+          "significant": true,
+          "p_nemenyi": 0.0005691983214972662
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 4.2,
+          "rank_b": 10.3,
+          "abs_rank_diff": 6.1000000000000005,
+          "significant": true,
+          "p_nemenyi": 1.3093363768645894e-05
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 4.2,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 7.333333333333333,
+          "significant": true,
+          "p_nemenyi": 2.2431312030057882e-08
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "GWO",
+          "rank_a": 4.2,
+          "rank_b": 12.866666666666667,
+          "abs_rank_diff": 8.666666666666668,
+          "significant": true,
+          "p_nemenyi": 6.422085085944218e-12
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 4.2,
+          "rank_b": 14.033333333333333,
+          "abs_rank_diff": 9.833333333333332,
+          "significant": true,
+          "p_nemenyi": 1.7763568394002505e-15
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 4.2,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 10.533333333333331,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "HPPSO",
+          "rank_a": 6.166666666666667,
+          "rank_b": 6.366666666666666,
+          "abs_rank_diff": 0.1999999999999993,
+          "significant": false,
+          "p_nemenyi": 0.999999999999973
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO",
+          "rank_a": 6.166666666666667,
+          "rank_b": 6.5,
+          "abs_rank_diff": 0.33333333333333304,
+          "significant": false,
+          "p_nemenyi": 0.9999999999679372
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 6.166666666666667,
+          "rank_b": 7.133333333333334,
+          "abs_rank_diff": 0.9666666666666668,
+          "significant": false,
+          "p_nemenyi": 0.9999569710184569
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 6.166666666666667,
+          "rank_b": 8.0,
+          "abs_rank_diff": 1.833333333333333,
+          "significant": false,
+          "p_nemenyi": 0.961641234120972
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 6.166666666666667,
+          "rank_b": 9.433333333333334,
+          "abs_rank_diff": 3.2666666666666666,
+          "significant": false,
+          "p_nemenyi": 0.23104929440616084
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 6.166666666666667,
+          "rank_b": 10.3,
+          "abs_rank_diff": 4.133333333333334,
+          "significant": true,
+          "p_nemenyi": 0.02686153419762738
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 6.166666666666667,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 5.366666666666666,
+          "significant": true,
+          "p_nemenyi": 0.0003315038152479355
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "GWO",
+          "rank_a": 6.166666666666667,
+          "rank_b": 12.866666666666667,
+          "abs_rank_diff": 6.7,
+          "significant": true,
+          "p_nemenyi": 6.814698276791376e-07
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 6.166666666666667,
+          "rank_b": 14.033333333333333,
+          "abs_rank_diff": 7.866666666666666,
+          "significant": true,
+          "p_nemenyi": 1.004697658402165e-09
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 6.166666666666667,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 8.566666666666666,
+          "significant": true,
+          "p_nemenyi": 1.2393197579285697e-11
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO",
+          "rank_a": 6.366666666666666,
+          "rank_b": 6.5,
+          "abs_rank_diff": 0.13333333333333375,
+          "significant": false,
+          "p_nemenyi": 0.9999999999999999
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 6.366666666666666,
+          "rank_b": 7.133333333333334,
+          "abs_rank_diff": 0.7666666666666675,
+          "significant": false,
+          "p_nemenyi": 0.9999976648768866
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 6.366666666666666,
+          "rank_b": 8.0,
+          "abs_rank_diff": 1.6333333333333337,
+          "significant": false,
+          "p_nemenyi": 0.9862297832602174
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 6.366666666666666,
+          "rank_b": 9.433333333333334,
+          "abs_rank_diff": 3.0666666666666673,
+          "significant": false,
+          "p_nemenyi": 0.33250002264779743
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 6.366666666666666,
+          "rank_b": 10.3,
+          "abs_rank_diff": 3.9333333333333345,
+          "significant": true,
+          "p_nemenyi": 0.0476548096020013
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 6.366666666666666,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 5.166666666666667,
+          "significant": true,
+          "p_nemenyi": 0.0007416699786589875
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "GWO",
+          "rank_a": 6.366666666666666,
+          "rank_b": 12.866666666666667,
+          "abs_rank_diff": 6.500000000000001,
+          "significant": true,
+          "p_nemenyi": 1.881581233265095e-06
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 6.366666666666666,
+          "rank_b": 14.033333333333333,
+          "abs_rank_diff": 7.666666666666667,
+          "significant": true,
+          "p_nemenyi": 3.30028637751667e-09
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 6.366666666666666,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 8.366666666666667,
+          "significant": true,
+          "p_nemenyi": 4.514455476112289e-11
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 6.5,
+          "rank_b": 7.133333333333334,
+          "abs_rank_diff": 0.6333333333333337,
+          "significant": false,
+          "p_nemenyi": 0.9999998071685391
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 6.5,
+          "rank_b": 8.0,
+          "abs_rank_diff": 1.5,
+          "significant": false,
+          "p_nemenyi": 0.993964928081478
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 6.5,
+          "rank_b": 9.433333333333334,
+          "abs_rank_diff": 2.9333333333333336,
+          "significant": false,
+          "p_nemenyi": 0.411154921788927
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 6.5,
+          "rank_b": 10.3,
+          "abs_rank_diff": 3.8000000000000007,
+          "significant": false,
+          "p_nemenyi": 0.06815880447474654
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 6.5,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 5.033333333333333,
+          "significant": true,
+          "p_nemenyi": 0.0012449350636852818
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "GWO",
+          "rank_a": 6.5,
+          "rank_b": 12.866666666666667,
+          "abs_rank_diff": 6.366666666666667,
+          "significant": true,
+          "p_nemenyi": 3.6413913746535798e-06
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 6.5,
+          "rank_b": 14.033333333333333,
+          "abs_rank_diff": 7.533333333333333,
+          "significant": true,
+          "p_nemenyi": 7.1739740814535935e-09
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 6.5,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 8.233333333333333,
+          "significant": true,
+          "p_nemenyi": 1.051378983873974e-10
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 7.133333333333334,
+          "rank_b": 8.0,
+          "abs_rank_diff": 0.8666666666666663,
+          "significant": false,
+          "p_nemenyi": 0.999988892107445
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "CLPSO",
+          "rank_a": 7.133333333333334,
+          "rank_b": 9.433333333333334,
+          "abs_rank_diff": 2.3,
+          "significant": false,
+          "p_nemenyi": 0.803659522168372
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "PSO-m",
+          "rank_a": 7.133333333333334,
+          "rank_b": 10.3,
+          "abs_rank_diff": 3.166666666666667,
+          "significant": false,
+          "p_nemenyi": 0.27904194853218023
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 7.133333333333334,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 4.3999999999999995,
+          "significant": true,
+          "p_nemenyi": 0.011722983427607137
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "GWO",
+          "rank_a": 7.133333333333334,
+          "rank_b": 12.866666666666667,
+          "abs_rank_diff": 5.733333333333333,
+          "significant": true,
+          "p_nemenyi": 6.951587781367508e-05
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 7.133333333333334,
+          "rank_b": 14.033333333333333,
+          "abs_rank_diff": 6.8999999999999995,
+          "significant": true,
+          "p_nemenyi": 2.395003063648815e-07
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 7.133333333333334,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 7.599999999999999,
+          "significant": true,
+          "p_nemenyi": 4.8738220126409715e-09
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "CLPSO",
+          "rank_a": 8.0,
+          "rank_b": 9.433333333333334,
+          "abs_rank_diff": 1.4333333333333336,
+          "significant": false,
+          "p_nemenyi": 0.9961973644132265
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "PSO-m",
+          "rank_a": 8.0,
+          "rank_b": 10.3,
+          "abs_rank_diff": 2.3000000000000007,
+          "significant": false,
+          "p_nemenyi": 0.8036595221683717
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 8.0,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 3.533333333333333,
+          "significant": false,
+          "p_nemenyi": 0.1310931368128173
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "GWO",
+          "rank_a": 8.0,
+          "rank_b": 12.866666666666667,
+          "abs_rank_diff": 4.866666666666667,
+          "significant": true,
+          "p_nemenyi": 0.002327255112186899
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 8.0,
+          "rank_b": 14.033333333333333,
+          "abs_rank_diff": 6.033333333333333,
+          "significant": true,
+          "p_nemenyi": 1.7876205708144965e-05
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 8.0,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 6.7333333333333325,
+          "significant": true,
+          "p_nemenyi": 5.73669067915894e-07
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 9.433333333333334,
+          "rank_b": 10.3,
+          "abs_rank_diff": 0.8666666666666671,
+          "significant": false,
+          "p_nemenyi": 0.999988892107445
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 9.433333333333334,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 2.0999999999999996,
+          "significant": false,
+          "p_nemenyi": 0.8910840970022869
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "GWO",
+          "rank_a": 9.433333333333334,
+          "rank_b": 12.866666666666667,
+          "abs_rank_diff": 3.4333333333333336,
+          "significant": false,
+          "p_nemenyi": 0.1638584484707002
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 9.433333333333334,
+          "rank_b": 14.033333333333333,
+          "abs_rank_diff": 4.6,
+          "significant": true,
+          "p_nemenyi": 0.006011116800913263
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 9.433333333333334,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 5.299999999999999,
+          "significant": true,
+          "p_nemenyi": 0.00043519578105677414
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 10.3,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 1.2333333333333325,
+          "significant": false,
+          "p_nemenyi": 0.9992467938239838
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "GWO",
+          "rank_a": 10.3,
+          "rank_b": 12.866666666666667,
+          "abs_rank_diff": 2.5666666666666664,
+          "significant": false,
+          "p_nemenyi": 0.6482766896884544
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 10.3,
+          "rank_b": 14.033333333333333,
+          "abs_rank_diff": 3.7333333333333325,
+          "significant": false,
+          "p_nemenyi": 0.08089919577499738
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 10.3,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 4.433333333333332,
+          "significant": true,
+          "p_nemenyi": 0.010516123842806424
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "GWO",
+          "rank_a": 11.533333333333333,
+          "rank_b": 12.866666666666667,
+          "abs_rank_diff": 1.333333333333334,
+          "significant": false,
+          "p_nemenyi": 0.9982262129926286
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 11.533333333333333,
+          "rank_b": 14.033333333333333,
+          "abs_rank_diff": 2.5,
+          "significant": false,
+          "p_nemenyi": 0.690158353770095
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 11.533333333333333,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 3.1999999999999993,
+          "significant": false,
+          "p_nemenyi": 0.26241637335113377
+        },
+        {
+          "algorithm_a": "GWO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 12.866666666666667,
+          "rank_b": 14.033333333333333,
+          "abs_rank_diff": 1.166666666666666,
+          "significant": false,
+          "p_nemenyi": 0.99959885553984
+        },
+        {
+          "algorithm_a": "GWO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 12.866666666666667,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 1.8666666666666654,
+          "significant": false,
+          "p_nemenyi": 0.9554780707941543
+        },
+        {
+          "algorithm_a": "CSA-Mod",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 14.033333333333333,
+          "rank_b": 14.733333333333333,
+          "abs_rank_diff": 0.6999999999999993,
+          "significant": false,
+          "p_nemenyi": 0.999999281833841
+        }
+      ]
+    },
+    "mean_based": {
+      "n_blocks": 30,
+      "k_algos": 15,
+      "alpha": 0.05,
+      "friedman_chi2": 339.2500000000002,
+      "friedman_p": 7.378180382782448e-64,
+      "nemenyi_q_alpha": 3.3912302837652555,
+      "se_rank": 1.1547005383792515,
+      "cd": 3.915855434431762,
+      "mean_ranks": {
+        "CMA-ES": 2.466666666666667,
+        "SHADE": 2.5,
+        "APSO": 3.7333333333333334,
+        "HCLPSO": 4.366666666666666,
+        "RCI-PSO": 6.233333333333333,
+        "HPPSO": 6.333333333333333,
+        "PSO": 6.333333333333333,
+        "PSO-RIW": 7.0,
+        "GA-MPC": 8.633333333333333,
+        "CLPSO": 9.033333333333333,
+        "PSO-m": 10.2,
+        "PSO-Acc2": 11.533333333333333,
+        "GWO": 12.833333333333334,
+        "CSA-Mod": 14.133333333333333,
+        "CSA-Orig": 14.666666666666666
+      },
+      "pairwise": [
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "SHADE",
+          "rank_a": 2.466666666666667,
+          "rank_b": 2.5,
+          "abs_rank_diff": 0.033333333333333215,
+          "significant": false,
+          "p_nemenyi": 1.0
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "APSO",
+          "rank_a": 2.466666666666667,
+          "rank_b": 3.7333333333333334,
+          "abs_rank_diff": 1.2666666666666666,
+          "significant": false,
+          "p_nemenyi": 0.9989865737071443
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "HCLPSO",
+          "rank_a": 2.466666666666667,
+          "rank_b": 4.366666666666666,
+          "abs_rank_diff": 1.8999999999999995,
+          "significant": false,
+          "p_nemenyi": 0.9486162277604547
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 2.466666666666667,
+          "rank_b": 6.233333333333333,
+          "abs_rank_diff": 3.7666666666666666,
+          "significant": false,
+          "p_nemenyi": 0.074303799842657
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "HPPSO",
+          "rank_a": 2.466666666666667,
+          "rank_b": 6.333333333333333,
+          "abs_rank_diff": 3.8666666666666663,
+          "significant": false,
+          "p_nemenyi": 0.057134221065290314
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "PSO",
+          "rank_a": 2.466666666666667,
+          "rank_b": 6.333333333333333,
+          "abs_rank_diff": 3.8666666666666663,
+          "significant": false,
+          "p_nemenyi": 0.057134221065290314
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 2.466666666666667,
+          "rank_b": 7.0,
+          "abs_rank_diff": 4.533333333333333,
+          "significant": true,
+          "p_nemenyi": 0.007542230780409165
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 2.466666666666667,
+          "rank_b": 8.633333333333333,
+          "abs_rank_diff": 6.166666666666666,
+          "significant": true,
+          "p_nemenyi": 9.557231740231487e-06
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "CLPSO",
+          "rank_a": 2.466666666666667,
+          "rank_b": 9.033333333333333,
+          "abs_rank_diff": 6.566666666666666,
+          "significant": true,
+          "p_nemenyi": 1.3457202143740687e-06
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "PSO-m",
+          "rank_a": 2.466666666666667,
+          "rank_b": 10.2,
+          "abs_rank_diff": 7.7333333333333325,
+          "significant": true,
+          "p_nemenyi": 2.2274408983946614e-09
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 2.466666666666667,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 9.066666666666666,
+          "significant": true,
+          "p_nemenyi": 4.3010039973978564e-13
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "GWO",
+          "rank_a": 2.466666666666667,
+          "rank_b": 12.833333333333334,
+          "abs_rank_diff": 10.366666666666667,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 2.466666666666667,
+          "rank_b": 14.133333333333333,
+          "abs_rank_diff": 11.666666666666666,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "CMA-ES",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 2.466666666666667,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 12.2,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "APSO",
+          "rank_a": 2.5,
+          "rank_b": 3.7333333333333334,
+          "abs_rank_diff": 1.2333333333333334,
+          "significant": false,
+          "p_nemenyi": 0.9992467938239838
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "HCLPSO",
+          "rank_a": 2.5,
+          "rank_b": 4.366666666666666,
+          "abs_rank_diff": 1.8666666666666663,
+          "significant": false,
+          "p_nemenyi": 0.955478070794154
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 2.5,
+          "rank_b": 6.233333333333333,
+          "abs_rank_diff": 3.7333333333333334,
+          "significant": false,
+          "p_nemenyi": 0.08089919577499727
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "HPPSO",
+          "rank_a": 2.5,
+          "rank_b": 6.333333333333333,
+          "abs_rank_diff": 3.833333333333333,
+          "significant": false,
+          "p_nemenyi": 0.0624427567842778
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO",
+          "rank_a": 2.5,
+          "rank_b": 6.333333333333333,
+          "abs_rank_diff": 3.833333333333333,
+          "significant": false,
+          "p_nemenyi": 0.0624427567842778
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 2.5,
+          "rank_b": 7.0,
+          "abs_rank_diff": 4.5,
+          "significant": true,
+          "p_nemenyi": 0.008434962670424873
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 2.5,
+          "rank_b": 8.633333333333333,
+          "abs_rank_diff": 6.133333333333333,
+          "significant": true,
+          "p_nemenyi": 1.1191238068142262e-05
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "CLPSO",
+          "rank_a": 2.5,
+          "rank_b": 9.033333333333333,
+          "abs_rank_diff": 6.533333333333333,
+          "significant": true,
+          "p_nemenyi": 1.5919207010384184e-06
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO-m",
+          "rank_a": 2.5,
+          "rank_b": 10.2,
+          "abs_rank_diff": 7.699999999999999,
+          "significant": true,
+          "p_nemenyi": 2.7124225088215326e-09
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 2.5,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 9.033333333333333,
+          "significant": true,
+          "p_nemenyi": 5.411227022023013e-13
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "GWO",
+          "rank_a": 2.5,
+          "rank_b": 12.833333333333334,
+          "abs_rank_diff": 10.333333333333334,
+          "significant": true,
+          "p_nemenyi": 2.220446049250313e-16
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 2.5,
+          "rank_b": 14.133333333333333,
+          "abs_rank_diff": 11.633333333333333,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 2.5,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 12.166666666666666,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "HCLPSO",
+          "rank_a": 3.7333333333333334,
+          "rank_b": 4.366666666666666,
+          "abs_rank_diff": 0.6333333333333329,
+          "significant": false,
+          "p_nemenyi": 0.9999998071685391
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 3.7333333333333334,
+          "rank_b": 6.233333333333333,
+          "abs_rank_diff": 2.5,
+          "significant": false,
+          "p_nemenyi": 0.690158353770095
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "HPPSO",
+          "rank_a": 3.7333333333333334,
+          "rank_b": 6.333333333333333,
+          "abs_rank_diff": 2.5999999999999996,
+          "significant": false,
+          "p_nemenyi": 0.6268576097546397
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO",
+          "rank_a": 3.7333333333333334,
+          "rank_b": 6.333333333333333,
+          "abs_rank_diff": 2.5999999999999996,
+          "significant": false,
+          "p_nemenyi": 0.6268576097546397
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 3.7333333333333334,
+          "rank_b": 7.0,
+          "abs_rank_diff": 3.2666666666666666,
+          "significant": false,
+          "p_nemenyi": 0.23104929440616084
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 3.7333333333333334,
+          "rank_b": 8.633333333333333,
+          "abs_rank_diff": 4.8999999999999995,
+          "significant": true,
+          "p_nemenyi": 0.0020575893329340955
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 3.7333333333333334,
+          "rank_b": 9.033333333333333,
+          "abs_rank_diff": 5.3,
+          "significant": true,
+          "p_nemenyi": 0.00043519578105677414
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 3.7333333333333334,
+          "rank_b": 10.2,
+          "abs_rank_diff": 6.466666666666666,
+          "significant": true,
+          "p_nemenyi": 2.222075890068176e-06
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 3.7333333333333334,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 7.8,
+          "significant": true,
+          "p_nemenyi": 1.498421497991842e-09
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "GWO",
+          "rank_a": 3.7333333333333334,
+          "rank_b": 12.833333333333334,
+          "abs_rank_diff": 9.100000000000001,
+          "significant": true,
+          "p_nemenyi": 3.4161562467716067e-13
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 3.7333333333333334,
+          "rank_b": 14.133333333333333,
+          "abs_rank_diff": 10.399999999999999,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 3.7333333333333334,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 10.933333333333334,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 4.366666666666666,
+          "rank_b": 6.233333333333333,
+          "abs_rank_diff": 1.8666666666666671,
+          "significant": false,
+          "p_nemenyi": 0.9554780707941539
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "HPPSO",
+          "rank_a": 4.366666666666666,
+          "rank_b": 6.333333333333333,
+          "abs_rank_diff": 1.9666666666666668,
+          "significant": false,
+          "p_nemenyi": 0.9326586782315375
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO",
+          "rank_a": 4.366666666666666,
+          "rank_b": 6.333333333333333,
+          "abs_rank_diff": 1.9666666666666668,
+          "significant": false,
+          "p_nemenyi": 0.9326586782315375
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 4.366666666666666,
+          "rank_b": 7.0,
+          "abs_rank_diff": 2.6333333333333337,
+          "significant": false,
+          "p_nemenyi": 0.605210222782639
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 4.366666666666666,
+          "rank_b": 8.633333333333333,
+          "abs_rank_diff": 4.266666666666667,
+          "significant": true,
+          "p_nemenyi": 0.01790580309373524
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 4.366666666666666,
+          "rank_b": 9.033333333333333,
+          "abs_rank_diff": 4.666666666666667,
+          "significant": true,
+          "p_nemenyi": 0.004770830384046132
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 4.366666666666666,
+          "rank_b": 10.2,
+          "abs_rank_diff": 5.833333333333333,
+          "significant": true,
+          "p_nemenyi": 4.455591203378351e-05
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 4.366666666666666,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 7.166666666666667,
+          "significant": true,
+          "p_nemenyi": 5.6701244921519844e-08
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "GWO",
+          "rank_a": 4.366666666666666,
+          "rank_b": 12.833333333333334,
+          "abs_rank_diff": 8.466666666666669,
+          "significant": true,
+          "p_nemenyi": 2.3741009158584347e-11
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 4.366666666666666,
+          "rank_b": 14.133333333333333,
+          "abs_rank_diff": 9.766666666666666,
+          "significant": true,
+          "p_nemenyi": 2.886579864025407e-15
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 4.366666666666666,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 10.3,
+          "significant": true,
+          "p_nemenyi": 2.220446049250313e-16
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "HPPSO",
+          "rank_a": 6.233333333333333,
+          "rank_b": 6.333333333333333,
+          "abs_rank_diff": 0.09999999999999964,
+          "significant": false,
+          "p_nemenyi": 1.0
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO",
+          "rank_a": 6.233333333333333,
+          "rank_b": 6.333333333333333,
+          "abs_rank_diff": 0.09999999999999964,
+          "significant": false,
+          "p_nemenyi": 1.0
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 6.233333333333333,
+          "rank_b": 7.0,
+          "abs_rank_diff": 0.7666666666666666,
+          "significant": false,
+          "p_nemenyi": 0.9999976648768866
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 6.233333333333333,
+          "rank_b": 8.633333333333333,
+          "abs_rank_diff": 2.3999999999999995,
+          "significant": false,
+          "p_nemenyi": 0.74961852745402
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 6.233333333333333,
+          "rank_b": 9.033333333333333,
+          "abs_rank_diff": 2.8,
+          "significant": false,
+          "p_nemenyi": 0.4959399382108983
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 6.233333333333333,
+          "rank_b": 10.2,
+          "abs_rank_diff": 3.966666666666666,
+          "significant": true,
+          "p_nemenyi": 0.04344226853999211
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 6.233333333333333,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 5.3,
+          "significant": true,
+          "p_nemenyi": 0.00043519578105677414
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "GWO",
+          "rank_a": 6.233333333333333,
+          "rank_b": 12.833333333333334,
+          "abs_rank_diff": 6.6000000000000005,
+          "significant": true,
+          "p_nemenyi": 1.136641491705781e-06
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 6.233333333333333,
+          "rank_b": 14.133333333333333,
+          "abs_rank_diff": 7.8999999999999995,
+          "significant": true,
+          "p_nemenyi": 8.216772817704054e-10
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 6.233333333333333,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 8.433333333333334,
+          "significant": true,
+          "p_nemenyi": 2.943689736412125e-11
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO",
+          "rank_a": 6.333333333333333,
+          "rank_b": 6.333333333333333,
+          "abs_rank_diff": 0.0,
+          "significant": false,
+          "p_nemenyi": 1.0
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 6.333333333333333,
+          "rank_b": 7.0,
+          "abs_rank_diff": 0.666666666666667,
+          "significant": false,
+          "p_nemenyi": 0.9999996208950676
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 6.333333333333333,
+          "rank_b": 8.633333333333333,
+          "abs_rank_diff": 2.3,
+          "significant": false,
+          "p_nemenyi": 0.803659522168372
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 6.333333333333333,
+          "rank_b": 9.033333333333333,
+          "abs_rank_diff": 2.7,
+          "significant": false,
+          "p_nemenyi": 0.5615055733675054
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 6.333333333333333,
+          "rank_b": 10.2,
+          "abs_rank_diff": 3.8666666666666663,
+          "significant": false,
+          "p_nemenyi": 0.057134221065290314
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 6.333333333333333,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 5.2,
+          "significant": true,
+          "p_nemenyi": 0.00065004299419269
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "GWO",
+          "rank_a": 6.333333333333333,
+          "rank_b": 12.833333333333334,
+          "abs_rank_diff": 6.500000000000001,
+          "significant": true,
+          "p_nemenyi": 1.881581233265095e-06
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 6.333333333333333,
+          "rank_b": 14.133333333333333,
+          "abs_rank_diff": 7.8,
+          "significant": true,
+          "p_nemenyi": 1.498421497991842e-09
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 6.333333333333333,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 8.333333333333332,
+          "significant": true,
+          "p_nemenyi": 5.583777884510255e-11
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 6.333333333333333,
+          "rank_b": 7.0,
+          "abs_rank_diff": 0.666666666666667,
+          "significant": false,
+          "p_nemenyi": 0.9999996208950676
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 6.333333333333333,
+          "rank_b": 8.633333333333333,
+          "abs_rank_diff": 2.3,
+          "significant": false,
+          "p_nemenyi": 0.803659522168372
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 6.333333333333333,
+          "rank_b": 9.033333333333333,
+          "abs_rank_diff": 2.7,
+          "significant": false,
+          "p_nemenyi": 0.5615055733675054
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 6.333333333333333,
+          "rank_b": 10.2,
+          "abs_rank_diff": 3.8666666666666663,
+          "significant": false,
+          "p_nemenyi": 0.057134221065290314
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 6.333333333333333,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 5.2,
+          "significant": true,
+          "p_nemenyi": 0.00065004299419269
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "GWO",
+          "rank_a": 6.333333333333333,
+          "rank_b": 12.833333333333334,
+          "abs_rank_diff": 6.500000000000001,
+          "significant": true,
+          "p_nemenyi": 1.881581233265095e-06
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 6.333333333333333,
+          "rank_b": 14.133333333333333,
+          "abs_rank_diff": 7.8,
+          "significant": true,
+          "p_nemenyi": 1.498421497991842e-09
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 6.333333333333333,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 8.333333333333332,
+          "significant": true,
+          "p_nemenyi": 5.583777884510255e-11
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 7.0,
+          "rank_b": 8.633333333333333,
+          "abs_rank_diff": 1.6333333333333329,
+          "significant": false,
+          "p_nemenyi": 0.9862297832602175
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "CLPSO",
+          "rank_a": 7.0,
+          "rank_b": 9.033333333333333,
+          "abs_rank_diff": 2.033333333333333,
+          "significant": false,
+          "p_nemenyi": 0.9135336688858823
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "PSO-m",
+          "rank_a": 7.0,
+          "rank_b": 10.2,
+          "abs_rank_diff": 3.1999999999999993,
+          "significant": false,
+          "p_nemenyi": 0.26241637335113377
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 7.0,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 4.533333333333333,
+          "significant": true,
+          "p_nemenyi": 0.007542230780409165
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "GWO",
+          "rank_a": 7.0,
+          "rank_b": 12.833333333333334,
+          "abs_rank_diff": 5.833333333333334,
+          "significant": true,
+          "p_nemenyi": 4.455591203378351e-05
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 7.0,
+          "rank_b": 14.133333333333333,
+          "abs_rank_diff": 7.133333333333333,
+          "significant": true,
+          "p_nemenyi": 6.808707808669823e-08
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 7.0,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 7.666666666666666,
+          "significant": true,
+          "p_nemenyi": 3.30028637751667e-09
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "CLPSO",
+          "rank_a": 8.633333333333333,
+          "rank_b": 9.033333333333333,
+          "abs_rank_diff": 0.40000000000000036,
+          "significant": false,
+          "p_nemenyi": 0.9999999996076985
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "PSO-m",
+          "rank_a": 8.633333333333333,
+          "rank_b": 10.2,
+          "abs_rank_diff": 1.5666666666666664,
+          "significant": false,
+          "p_nemenyi": 0.9907402244910014
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 8.633333333333333,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 2.9000000000000004,
+          "significant": false,
+          "p_nemenyi": 0.43189564259511815
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "GWO",
+          "rank_a": 8.633333333333333,
+          "rank_b": 12.833333333333334,
+          "abs_rank_diff": 4.200000000000001,
+          "significant": true,
+          "p_nemenyi": 0.02198139381642661
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 8.633333333333333,
+          "rank_b": 14.133333333333333,
+          "abs_rank_diff": 5.5,
+          "significant": true,
+          "p_nemenyi": 0.00019023886607605345
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 8.633333333333333,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 6.033333333333333,
+          "significant": true,
+          "p_nemenyi": 1.7876205708144965e-05
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 9.033333333333333,
+          "rank_b": 10.2,
+          "abs_rank_diff": 1.166666666666666,
+          "significant": false,
+          "p_nemenyi": 0.99959885553984
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 9.033333333333333,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 2.5,
+          "significant": false,
+          "p_nemenyi": 0.690158353770095
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "GWO",
+          "rank_a": 9.033333333333333,
+          "rank_b": 12.833333333333334,
+          "abs_rank_diff": 3.8000000000000007,
+          "significant": false,
+          "p_nemenyi": 0.06815880447474654
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 9.033333333333333,
+          "rank_b": 14.133333333333333,
+          "abs_rank_diff": 5.1,
+          "significant": true,
+          "p_nemenyi": 0.0009627432782356449
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 9.033333333333333,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 5.633333333333333,
+          "significant": true,
+          "p_nemenyi": 0.00010759638256341297
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 10.2,
+          "rank_b": 11.533333333333333,
+          "abs_rank_diff": 1.333333333333334,
+          "significant": false,
+          "p_nemenyi": 0.9982262129926286
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "GWO",
+          "rank_a": 10.2,
+          "rank_b": 12.833333333333334,
+          "abs_rank_diff": 2.6333333333333346,
+          "significant": false,
+          "p_nemenyi": 0.6052102227826383
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 10.2,
+          "rank_b": 14.133333333333333,
+          "abs_rank_diff": 3.9333333333333336,
+          "significant": true,
+          "p_nemenyi": 0.0476548096020013
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 10.2,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 4.466666666666667,
+          "significant": true,
+          "p_nemenyi": 0.009423297378565287
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "GWO",
+          "rank_a": 11.533333333333333,
+          "rank_b": 12.833333333333334,
+          "abs_rank_diff": 1.3000000000000007,
+          "significant": false,
+          "p_nemenyi": 0.9986519272844993
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 11.533333333333333,
+          "rank_b": 14.133333333333333,
+          "abs_rank_diff": 2.5999999999999996,
+          "significant": false,
+          "p_nemenyi": 0.6268576097546397
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 11.533333333333333,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 3.133333333333333,
+          "significant": false,
+          "p_nemenyi": 0.29627755474883843
+        },
+        {
+          "algorithm_a": "GWO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 12.833333333333334,
+          "rank_b": 14.133333333333333,
+          "abs_rank_diff": 1.299999999999999,
+          "significant": false,
+          "p_nemenyi": 0.9986519272844993
+        },
+        {
+          "algorithm_a": "GWO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 12.833333333333334,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 1.8333333333333321,
+          "significant": false,
+          "p_nemenyi": 0.9616412341209721
+        },
+        {
+          "algorithm_a": "CSA-Mod",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 14.133333333333333,
+          "rank_b": 14.666666666666666,
+          "abs_rank_diff": 0.5333333333333332,
+          "significant": false,
+          "p_nemenyi": 0.9999999805134875
+        }
+      ]
+    }
+  },
+  "300d": {
+    "median_based": {
+      "n_blocks": 30,
+      "k_algos": 15,
+      "alpha": 0.05,
+      "friedman_chi2": 315.63181709930956,
+      "friedman_p": 6.452320227881392e-59,
+      "nemenyi_q_alpha": 3.3912302837652555,
+      "se_rank": 1.1547005383792515,
+      "cd": 3.915855434431762,
+      "mean_ranks": {
+        "Sep-CMA-ES": 2.7,
+        "SHADE": 3.6,
+        "HCLPSO": 4.066666666666666,
+        "APSO": 4.366666666666666,
+        "HPPSO": 4.4,
+        "GA-MPC": 5.766666666666667,
+        "RCI-PSO": 6.033333333333333,
+        "CLPSO": 7.733333333333333,
+        "PSO": 8.9,
+        "PSO-RIW": 9.9,
+        "PSO-Acc2": 11.233333333333333,
+        "PSO-m": 11.466666666666667,
+        "CSA-Mod": 12.233333333333333,
+        "GWO": 13.433333333333334,
+        "CSA-Orig": 14.166666666666666
+      },
+      "pairwise": [
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "SHADE",
+          "rank_a": 2.7,
+          "rank_b": 3.6,
+          "abs_rank_diff": 0.8999999999999999,
+          "significant": false,
+          "p_nemenyi": 0.9999821897135714
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "HCLPSO",
+          "rank_a": 2.7,
+          "rank_b": 4.066666666666666,
+          "abs_rank_diff": 1.3666666666666663,
+          "significant": false,
+          "p_nemenyi": 0.9976902488561139
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "APSO",
+          "rank_a": 2.7,
+          "rank_b": 4.366666666666666,
+          "abs_rank_diff": 1.666666666666666,
+          "significant": false,
+          "p_nemenyi": 0.983391473161971
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "HPPSO",
+          "rank_a": 2.7,
+          "rank_b": 4.4,
+          "abs_rank_diff": 1.7000000000000002,
+          "significant": false,
+          "p_nemenyi": 0.9801075517115294
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 2.7,
+          "rank_b": 5.766666666666667,
+          "abs_rank_diff": 3.0666666666666664,
+          "significant": false,
+          "p_nemenyi": 0.33250002264779843
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 2.7,
+          "rank_b": 6.033333333333333,
+          "abs_rank_diff": 3.333333333333333,
+          "significant": false,
+          "p_nemenyi": 0.20224553910112464
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "CLPSO",
+          "rank_a": 2.7,
+          "rank_b": 7.733333333333333,
+          "abs_rank_diff": 5.033333333333333,
+          "significant": true,
+          "p_nemenyi": 0.0012449350636852818
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "PSO",
+          "rank_a": 2.7,
+          "rank_b": 8.9,
+          "abs_rank_diff": 6.2,
+          "significant": true,
+          "p_nemenyi": 8.154812451310889e-06
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 2.7,
+          "rank_b": 9.9,
+          "abs_rank_diff": 7.2,
+          "significant": true,
+          "p_nemenyi": 4.7180414686209815e-08
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 2.7,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 8.533333333333331,
+          "significant": true,
+          "p_nemenyi": 1.5404566511278972e-11
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "PSO-m",
+          "rank_a": 2.7,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 8.766666666666666,
+          "significant": true,
+          "p_nemenyi": 3.3031355428647657e-12
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 2.7,
+          "rank_b": 12.233333333333333,
+          "abs_rank_diff": 9.533333333333331,
+          "significant": true,
+          "p_nemenyi": 1.5987211554602254e-14
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "GWO",
+          "rank_a": 2.7,
+          "rank_b": 13.433333333333334,
+          "abs_rank_diff": 10.733333333333334,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 2.7,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 11.466666666666665,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "HCLPSO",
+          "rank_a": 3.6,
+          "rank_b": 4.066666666666666,
+          "abs_rank_diff": 0.46666666666666634,
+          "significant": false,
+          "p_nemenyi": 0.9999999967921396
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "APSO",
+          "rank_a": 3.6,
+          "rank_b": 4.366666666666666,
+          "abs_rank_diff": 0.7666666666666662,
+          "significant": false,
+          "p_nemenyi": 0.9999976648768866
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "HPPSO",
+          "rank_a": 3.6,
+          "rank_b": 4.4,
+          "abs_rank_diff": 0.8000000000000003,
+          "significant": false,
+          "p_nemenyi": 0.9999959705989279
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 3.6,
+          "rank_b": 5.766666666666667,
+          "abs_rank_diff": 2.1666666666666665,
+          "significant": false,
+          "p_nemenyi": 0.8652455654268345
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 3.6,
+          "rank_b": 6.033333333333333,
+          "abs_rank_diff": 2.433333333333333,
+          "significant": false,
+          "p_nemenyi": 0.7303287330953756
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "CLPSO",
+          "rank_a": 3.6,
+          "rank_b": 7.733333333333333,
+          "abs_rank_diff": 4.133333333333333,
+          "significant": true,
+          "p_nemenyi": 0.02686153419762749
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO",
+          "rank_a": 3.6,
+          "rank_b": 8.9,
+          "abs_rank_diff": 5.300000000000001,
+          "significant": true,
+          "p_nemenyi": 0.00043519578105677414
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 3.6,
+          "rank_b": 9.9,
+          "abs_rank_diff": 6.300000000000001,
+          "significant": true,
+          "p_nemenyi": 5.040044457560455e-06
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 3.6,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 7.633333333333333,
+          "significant": true,
+          "p_nemenyi": 4.012260301777815e-09
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO-m",
+          "rank_a": 3.6,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 7.866666666666667,
+          "significant": true,
+          "p_nemenyi": 1.004697658402165e-09
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 3.6,
+          "rank_b": 12.233333333333333,
+          "abs_rank_diff": 8.633333333333333,
+          "significant": true,
+          "p_nemenyi": 8.002043472288278e-12
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "GWO",
+          "rank_a": 3.6,
+          "rank_b": 13.433333333333334,
+          "abs_rank_diff": 9.833333333333334,
+          "significant": true,
+          "p_nemenyi": 1.7763568394002505e-15
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 3.6,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 10.566666666666666,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "APSO",
+          "rank_a": 4.066666666666666,
+          "rank_b": 4.366666666666666,
+          "abs_rank_diff": 0.2999999999999998,
+          "significant": false,
+          "p_nemenyi": 0.9999999999925107
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "HPPSO",
+          "rank_a": 4.066666666666666,
+          "rank_b": 4.4,
+          "abs_rank_diff": 0.3333333333333339,
+          "significant": false,
+          "p_nemenyi": 0.9999999999679372
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 4.066666666666666,
+          "rank_b": 5.766666666666667,
+          "abs_rank_diff": 1.7000000000000002,
+          "significant": false,
+          "p_nemenyi": 0.9801075517115294
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 4.066666666666666,
+          "rank_b": 6.033333333333333,
+          "abs_rank_diff": 1.9666666666666668,
+          "significant": false,
+          "p_nemenyi": 0.9326586782315375
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 4.066666666666666,
+          "rank_b": 7.733333333333333,
+          "abs_rank_diff": 3.666666666666667,
+          "significant": false,
+          "p_nemenyi": 0.09552618558612203
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO",
+          "rank_a": 4.066666666666666,
+          "rank_b": 8.9,
+          "abs_rank_diff": 4.833333333333334,
+          "significant": true,
+          "p_nemenyi": 0.002629646365187477
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 4.066666666666666,
+          "rank_b": 9.9,
+          "abs_rank_diff": 5.833333333333334,
+          "significant": true,
+          "p_nemenyi": 4.455591203378351e-05
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 4.066666666666666,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 7.166666666666666,
+          "significant": true,
+          "p_nemenyi": 5.6701244921519844e-08
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 4.066666666666666,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 7.4,
+          "significant": true,
+          "p_nemenyi": 1.539051619481313e-08
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 4.066666666666666,
+          "rank_b": 12.233333333333333,
+          "abs_rank_diff": 8.166666666666666,
+          "significant": true,
+          "p_nemenyi": 1.596607290821339e-10
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "GWO",
+          "rank_a": 4.066666666666666,
+          "rank_b": 13.433333333333334,
+          "abs_rank_diff": 9.366666666666667,
+          "significant": true,
+          "p_nemenyi": 5.240252676230739e-14
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 4.066666666666666,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 10.1,
+          "significant": true,
+          "p_nemenyi": 4.440892098500626e-16
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "HPPSO",
+          "rank_a": 4.366666666666666,
+          "rank_b": 4.4,
+          "abs_rank_diff": 0.0333333333333341,
+          "significant": false,
+          "p_nemenyi": 1.0
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 4.366666666666666,
+          "rank_b": 5.766666666666667,
+          "abs_rank_diff": 1.4000000000000004,
+          "significant": false,
+          "p_nemenyi": 0.997022176165345
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 4.366666666666666,
+          "rank_b": 6.033333333333333,
+          "abs_rank_diff": 1.666666666666667,
+          "significant": false,
+          "p_nemenyi": 0.9833914731619708
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 4.366666666666666,
+          "rank_b": 7.733333333333333,
+          "abs_rank_diff": 3.366666666666667,
+          "significant": false,
+          "p_nemenyi": 0.18881067842127808
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO",
+          "rank_a": 4.366666666666666,
+          "rank_b": 8.9,
+          "abs_rank_diff": 4.533333333333334,
+          "significant": true,
+          "p_nemenyi": 0.007542230780409165
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 4.366666666666666,
+          "rank_b": 9.9,
+          "abs_rank_diff": 5.533333333333334,
+          "significant": true,
+          "p_nemenyi": 0.00016520070775072337
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 4.366666666666666,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 6.866666666666666,
+          "significant": true,
+          "p_nemenyi": 2.856931891059844e-07
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 4.366666666666666,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 7.1000000000000005,
+          "significant": true,
+          "p_nemenyi": 8.169168519422954e-08
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 4.366666666666666,
+          "rank_b": 12.233333333333333,
+          "abs_rank_diff": 7.866666666666666,
+          "significant": true,
+          "p_nemenyi": 1.004697658402165e-09
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "GWO",
+          "rank_a": 4.366666666666666,
+          "rank_b": 13.433333333333334,
+          "abs_rank_diff": 9.066666666666666,
+          "significant": true,
+          "p_nemenyi": 4.3010039973978564e-13
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 4.366666666666666,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 9.8,
+          "significant": true,
+          "p_nemenyi": 2.3314683517128287e-15
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 4.4,
+          "rank_b": 5.766666666666667,
+          "abs_rank_diff": 1.3666666666666663,
+          "significant": false,
+          "p_nemenyi": 0.9976902488561139
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 4.4,
+          "rank_b": 6.033333333333333,
+          "abs_rank_diff": 1.6333333333333329,
+          "significant": false,
+          "p_nemenyi": 0.9862297832602175
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 4.4,
+          "rank_b": 7.733333333333333,
+          "abs_rank_diff": 3.333333333333333,
+          "significant": false,
+          "p_nemenyi": 0.20224553910112464
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO",
+          "rank_a": 4.4,
+          "rank_b": 8.9,
+          "abs_rank_diff": 4.5,
+          "significant": true,
+          "p_nemenyi": 0.008434962670424873
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 4.4,
+          "rank_b": 9.9,
+          "abs_rank_diff": 5.5,
+          "significant": true,
+          "p_nemenyi": 0.00019023886607605345
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 4.4,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 6.833333333333332,
+          "significant": true,
+          "p_nemenyi": 3.405121913324649e-07
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 4.4,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 7.066666666666666,
+          "significant": true,
+          "p_nemenyi": 9.793363098253849e-08
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 4.4,
+          "rank_b": 12.233333333333333,
+          "abs_rank_diff": 7.833333333333332,
+          "significant": true,
+          "p_nemenyi": 1.2274757876795661e-09
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "GWO",
+          "rank_a": 4.4,
+          "rank_b": 13.433333333333334,
+          "abs_rank_diff": 9.033333333333333,
+          "significant": true,
+          "p_nemenyi": 5.411227022023013e-13
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 4.4,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 9.766666666666666,
+          "significant": true,
+          "p_nemenyi": 2.886579864025407e-15
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 5.766666666666667,
+          "rank_b": 6.033333333333333,
+          "abs_rank_diff": 0.2666666666666666,
+          "significant": false,
+          "p_nemenyi": 0.9999999999985331
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "CLPSO",
+          "rank_a": 5.766666666666667,
+          "rank_b": 7.733333333333333,
+          "abs_rank_diff": 1.9666666666666668,
+          "significant": false,
+          "p_nemenyi": 0.9326586782315375
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "PSO",
+          "rank_a": 5.766666666666667,
+          "rank_b": 8.9,
+          "abs_rank_diff": 3.1333333333333337,
+          "significant": false,
+          "p_nemenyi": 0.2962775547488383
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 5.766666666666667,
+          "rank_b": 9.9,
+          "abs_rank_diff": 4.133333333333334,
+          "significant": true,
+          "p_nemenyi": 0.02686153419762738
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 5.766666666666667,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 5.466666666666666,
+          "significant": true,
+          "p_nemenyi": 0.00021887296935263478
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "PSO-m",
+          "rank_a": 5.766666666666667,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 5.7,
+          "significant": true,
+          "p_nemenyi": 8.04838111286843e-05
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 5.766666666666667,
+          "rank_b": 12.233333333333333,
+          "abs_rank_diff": 6.466666666666666,
+          "significant": true,
+          "p_nemenyi": 2.222075890068176e-06
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "GWO",
+          "rank_a": 5.766666666666667,
+          "rank_b": 13.433333333333334,
+          "abs_rank_diff": 7.666666666666667,
+          "significant": true,
+          "p_nemenyi": 3.30028637751667e-09
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 5.766666666666667,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 8.399999999999999,
+          "significant": true,
+          "p_nemenyi": 3.6469161024399455e-11
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 6.033333333333333,
+          "rank_b": 7.733333333333333,
+          "abs_rank_diff": 1.7000000000000002,
+          "significant": false,
+          "p_nemenyi": 0.9801075517115294
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO",
+          "rank_a": 6.033333333333333,
+          "rank_b": 8.9,
+          "abs_rank_diff": 2.866666666666667,
+          "significant": false,
+          "p_nemenyi": 0.4529757720403407
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 6.033333333333333,
+          "rank_b": 9.9,
+          "abs_rank_diff": 3.866666666666667,
+          "significant": false,
+          "p_nemenyi": 0.05713422106529009
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 6.033333333333333,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 5.199999999999999,
+          "significant": true,
+          "p_nemenyi": 0.00065004299419269
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 6.033333333333333,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 5.433333333333334,
+          "significant": true,
+          "p_nemenyi": 0.0002515874791269024
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 6.033333333333333,
+          "rank_b": 12.233333333333333,
+          "abs_rank_diff": 6.199999999999999,
+          "significant": true,
+          "p_nemenyi": 8.154812451310889e-06
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "GWO",
+          "rank_a": 6.033333333333333,
+          "rank_b": 13.433333333333334,
+          "abs_rank_diff": 7.4,
+          "significant": true,
+          "p_nemenyi": 1.539051619481313e-08
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 6.033333333333333,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 8.133333333333333,
+          "significant": true,
+          "p_nemenyi": 1.965094753586527e-10
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "PSO",
+          "rank_a": 7.733333333333333,
+          "rank_b": 8.9,
+          "abs_rank_diff": 1.166666666666667,
+          "significant": false,
+          "p_nemenyi": 0.99959885553984
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 7.733333333333333,
+          "rank_b": 9.9,
+          "abs_rank_diff": 2.166666666666667,
+          "significant": false,
+          "p_nemenyi": 0.8652455654268344
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 7.733333333333333,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 3.499999999999999,
+          "significant": false,
+          "p_nemenyi": 0.14140868117536387
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 7.733333333333333,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 3.7333333333333334,
+          "significant": false,
+          "p_nemenyi": 0.08089919577499727
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 7.733333333333333,
+          "rank_b": 12.233333333333333,
+          "abs_rank_diff": 4.499999999999999,
+          "significant": true,
+          "p_nemenyi": 0.008434962670424873
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "GWO",
+          "rank_a": 7.733333333333333,
+          "rank_b": 13.433333333333334,
+          "abs_rank_diff": 5.7,
+          "significant": true,
+          "p_nemenyi": 8.04838111286843e-05
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 7.733333333333333,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 6.433333333333333,
+          "significant": true,
+          "p_nemenyi": 2.6219755328016348e-06
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 8.9,
+          "rank_b": 9.9,
+          "abs_rank_diff": 1.0,
+          "significant": false,
+          "p_nemenyi": 0.9999349959320737
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 8.9,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 2.333333333333332,
+          "significant": false,
+          "p_nemenyi": 0.7863320462586771
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 8.9,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 2.5666666666666664,
+          "significant": false,
+          "p_nemenyi": 0.6482766896884544
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 8.9,
+          "rank_b": 12.233333333333333,
+          "abs_rank_diff": 3.333333333333332,
+          "significant": false,
+          "p_nemenyi": 0.2022455391011253
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "GWO",
+          "rank_a": 8.9,
+          "rank_b": 13.433333333333334,
+          "abs_rank_diff": 4.533333333333333,
+          "significant": true,
+          "p_nemenyi": 0.007542230780409165
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 8.9,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 5.266666666666666,
+          "significant": true,
+          "p_nemenyi": 0.0004979402016982437
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 9.9,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 1.3333333333333321,
+          "significant": false,
+          "p_nemenyi": 0.9982262129926287
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "PSO-m",
+          "rank_a": 9.9,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 1.5666666666666664,
+          "significant": false,
+          "p_nemenyi": 0.9907402244910014
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 9.9,
+          "rank_b": 12.233333333333333,
+          "abs_rank_diff": 2.333333333333332,
+          "significant": false,
+          "p_nemenyi": 0.7863320462586771
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "GWO",
+          "rank_a": 9.9,
+          "rank_b": 13.433333333333334,
+          "abs_rank_diff": 3.533333333333333,
+          "significant": false,
+          "p_nemenyi": 0.1310931368128173
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 9.9,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 4.266666666666666,
+          "significant": true,
+          "p_nemenyi": 0.017905803093735462
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "PSO-m",
+          "rank_a": 11.233333333333333,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 0.23333333333333428,
+          "significant": false,
+          "p_nemenyi": 0.9999999999997701
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 11.233333333333333,
+          "rank_b": 12.233333333333333,
+          "abs_rank_diff": 1.0,
+          "significant": false,
+          "p_nemenyi": 0.9999349959320737
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "GWO",
+          "rank_a": 11.233333333333333,
+          "rank_b": 13.433333333333334,
+          "abs_rank_diff": 2.200000000000001,
+          "significant": false,
+          "p_nemenyi": 0.8510631671320246
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 11.233333333333333,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 2.9333333333333336,
+          "significant": false,
+          "p_nemenyi": 0.411154921788927
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 11.466666666666667,
+          "rank_b": 12.233333333333333,
+          "abs_rank_diff": 0.7666666666666657,
+          "significant": false,
+          "p_nemenyi": 0.9999976648768866
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "GWO",
+          "rank_a": 11.466666666666667,
+          "rank_b": 13.433333333333334,
+          "abs_rank_diff": 1.9666666666666668,
+          "significant": false,
+          "p_nemenyi": 0.9326586782315375
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 11.466666666666667,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 2.6999999999999993,
+          "significant": false,
+          "p_nemenyi": 0.561505573367506
+        },
+        {
+          "algorithm_a": "CSA-Mod",
+          "algorithm_b": "GWO",
+          "rank_a": 12.233333333333333,
+          "rank_b": 13.433333333333334,
+          "abs_rank_diff": 1.200000000000001,
+          "significant": false,
+          "p_nemenyi": 0.9994468575502362
+        },
+        {
+          "algorithm_a": "CSA-Mod",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 12.233333333333333,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 1.9333333333333336,
+          "significant": false,
+          "p_nemenyi": 0.9410203220635114
+        },
+        {
+          "algorithm_a": "GWO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 13.433333333333334,
+          "rank_b": 14.166666666666666,
+          "abs_rank_diff": 0.7333333333333325,
+          "significant": false,
+          "p_nemenyi": 0.9999986847840424
+        }
+      ]
+    },
+    "mean_based": {
+      "n_blocks": 30,
+      "k_algos": 15,
+      "alpha": 0.05,
+      "friedman_chi2": 315.7651821862349,
+      "friedman_p": 6.051314049123664e-59,
+      "nemenyi_q_alpha": 3.3912302837652555,
+      "se_rank": 1.1547005383792515,
+      "cd": 3.915855434431762,
+      "mean_ranks": {
+        "Sep-CMA-ES": 2.7333333333333334,
+        "SHADE": 3.6,
+        "HCLPSO": 4.0,
+        "HPPSO": 4.2,
+        "APSO": 4.6,
+        "GA-MPC": 5.8,
+        "RCI-PSO": 5.966666666666667,
+        "CLPSO": 7.7,
+        "PSO": 8.833333333333334,
+        "PSO-RIW": 10.066666666666666,
+        "PSO-Acc2": 11.233333333333333,
+        "PSO-m": 11.466666666666667,
+        "CSA-Mod": 12.3,
+        "GWO": 13.4,
+        "CSA-Orig": 14.1
+      },
+      "pairwise": [
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "SHADE",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 3.6,
+          "abs_rank_diff": 0.8666666666666667,
+          "significant": false,
+          "p_nemenyi": 0.999988892107445
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "HCLPSO",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 4.0,
+          "abs_rank_diff": 1.2666666666666666,
+          "significant": false,
+          "p_nemenyi": 0.9989865737071443
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "HPPSO",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 4.2,
+          "abs_rank_diff": 1.4666666666666668,
+          "significant": false,
+          "p_nemenyi": 0.9951883659494872
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "APSO",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 4.6,
+          "abs_rank_diff": 1.8666666666666663,
+          "significant": false,
+          "p_nemenyi": 0.955478070794154
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 5.8,
+          "abs_rank_diff": 3.0666666666666664,
+          "significant": false,
+          "p_nemenyi": 0.33250002264779843
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 5.966666666666667,
+          "abs_rank_diff": 3.2333333333333334,
+          "significant": false,
+          "p_nemenyi": 0.24641532098146424
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "CLPSO",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 7.7,
+          "abs_rank_diff": 4.966666666666667,
+          "significant": true,
+          "p_nemenyi": 0.0016036224693480872
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "PSO",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 8.833333333333334,
+          "abs_rank_diff": 6.1000000000000005,
+          "significant": true,
+          "p_nemenyi": 1.3093363768645894e-05
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 10.066666666666666,
+          "abs_rank_diff": 7.333333333333333,
+          "significant": true,
+          "p_nemenyi": 2.2431312030057882e-08
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 8.5,
+          "significant": true,
+          "p_nemenyi": 1.9131585204945623e-11
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "PSO-m",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 8.733333333333334,
+          "significant": true,
+          "p_nemenyi": 4.126254893321857e-12
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 12.3,
+          "abs_rank_diff": 9.566666666666666,
+          "significant": true,
+          "p_nemenyi": 1.2545520178264269e-14
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "GWO",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 13.4,
+          "abs_rank_diff": 10.666666666666668,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "Sep-CMA-ES",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 2.7333333333333334,
+          "rank_b": 14.1,
+          "abs_rank_diff": 11.366666666666667,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "HCLPSO",
+          "rank_a": 3.6,
+          "rank_b": 4.0,
+          "abs_rank_diff": 0.3999999999999999,
+          "significant": false,
+          "p_nemenyi": 0.9999999996076985
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "HPPSO",
+          "rank_a": 3.6,
+          "rank_b": 4.2,
+          "abs_rank_diff": 0.6000000000000001,
+          "significant": false,
+          "p_nemenyi": 0.9999999058483359
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "APSO",
+          "rank_a": 3.6,
+          "rank_b": 4.6,
+          "abs_rank_diff": 0.9999999999999996,
+          "significant": false,
+          "p_nemenyi": 0.9999349959320737
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 3.6,
+          "rank_b": 5.8,
+          "abs_rank_diff": 2.1999999999999997,
+          "significant": false,
+          "p_nemenyi": 0.8510631671320252
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 3.6,
+          "rank_b": 5.966666666666667,
+          "abs_rank_diff": 2.3666666666666667,
+          "significant": false,
+          "p_nemenyi": 0.7683031836466188
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "CLPSO",
+          "rank_a": 3.6,
+          "rank_b": 7.7,
+          "abs_rank_diff": 4.1,
+          "significant": true,
+          "p_nemenyi": 0.029642422556028225
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO",
+          "rank_a": 3.6,
+          "rank_b": 8.833333333333334,
+          "abs_rank_diff": 5.233333333333334,
+          "significant": true,
+          "p_nemenyi": 0.0005691983214972662
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 3.6,
+          "rank_b": 10.066666666666666,
+          "abs_rank_diff": 6.466666666666667,
+          "significant": true,
+          "p_nemenyi": 2.222075890068176e-06
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 3.6,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 7.633333333333333,
+          "significant": true,
+          "p_nemenyi": 4.012260301777815e-09
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "PSO-m",
+          "rank_a": 3.6,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 7.866666666666667,
+          "significant": true,
+          "p_nemenyi": 1.004697658402165e-09
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 3.6,
+          "rank_b": 12.3,
+          "abs_rank_diff": 8.700000000000001,
+          "significant": true,
+          "p_nemenyi": 5.149658477421326e-12
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "GWO",
+          "rank_a": 3.6,
+          "rank_b": 13.4,
+          "abs_rank_diff": 9.8,
+          "significant": true,
+          "p_nemenyi": 2.3314683517128287e-15
+        },
+        {
+          "algorithm_a": "SHADE",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 3.6,
+          "rank_b": 14.1,
+          "abs_rank_diff": 10.5,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-16
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "HPPSO",
+          "rank_a": 4.0,
+          "rank_b": 4.2,
+          "abs_rank_diff": 0.20000000000000018,
+          "significant": false,
+          "p_nemenyi": 0.999999999999973
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "APSO",
+          "rank_a": 4.0,
+          "rank_b": 4.6,
+          "abs_rank_diff": 0.5999999999999996,
+          "significant": false,
+          "p_nemenyi": 0.9999999058483359
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 4.0,
+          "rank_b": 5.8,
+          "abs_rank_diff": 1.7999999999999998,
+          "significant": false,
+          "p_nemenyi": 0.967144155976849
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 4.0,
+          "rank_b": 5.966666666666667,
+          "abs_rank_diff": 1.9666666666666668,
+          "significant": false,
+          "p_nemenyi": 0.9326586782315375
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 4.0,
+          "rank_b": 7.7,
+          "abs_rank_diff": 3.7,
+          "significant": false,
+          "p_nemenyi": 0.08796631466488447
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO",
+          "rank_a": 4.0,
+          "rank_b": 8.833333333333334,
+          "abs_rank_diff": 4.833333333333334,
+          "significant": true,
+          "p_nemenyi": 0.002629646365187477
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 4.0,
+          "rank_b": 10.066666666666666,
+          "abs_rank_diff": 6.066666666666666,
+          "significant": true,
+          "p_nemenyi": 1.530560809992476e-05
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 4.0,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 7.2333333333333325,
+          "significant": true,
+          "p_nemenyi": 3.9225850123614237e-08
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 4.0,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 7.466666666666667,
+          "significant": true,
+          "p_nemenyi": 1.0524978888426517e-08
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 4.0,
+          "rank_b": 12.3,
+          "abs_rank_diff": 8.3,
+          "significant": true,
+          "p_nemenyi": 6.900713334090369e-11
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "GWO",
+          "rank_a": 4.0,
+          "rank_b": 13.4,
+          "abs_rank_diff": 9.4,
+          "significant": true,
+          "p_nemenyi": 4.141131881851834e-14
+        },
+        {
+          "algorithm_a": "HCLPSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 4.0,
+          "rank_b": 14.1,
+          "abs_rank_diff": 10.1,
+          "significant": true,
+          "p_nemenyi": 4.440892098500626e-16
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "APSO",
+          "rank_a": 4.2,
+          "rank_b": 4.6,
+          "abs_rank_diff": 0.39999999999999947,
+          "significant": false,
+          "p_nemenyi": 0.9999999996076985
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 4.2,
+          "rank_b": 5.8,
+          "abs_rank_diff": 1.5999999999999996,
+          "significant": false,
+          "p_nemenyi": 0.988665463558472
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 4.2,
+          "rank_b": 5.966666666666667,
+          "abs_rank_diff": 1.7666666666666666,
+          "significant": false,
+          "p_nemenyi": 0.9720276578349096
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 4.2,
+          "rank_b": 7.7,
+          "abs_rank_diff": 3.5,
+          "significant": false,
+          "p_nemenyi": 0.14140868117536365
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO",
+          "rank_a": 4.2,
+          "rank_b": 8.833333333333334,
+          "abs_rank_diff": 4.633333333333334,
+          "significant": true,
+          "p_nemenyi": 0.005357968072780106
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 4.2,
+          "rank_b": 10.066666666666666,
+          "abs_rank_diff": 5.866666666666666,
+          "significant": true,
+          "p_nemenyi": 3.8348461322668115e-05
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 4.2,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 7.033333333333332,
+          "significant": true,
+          "p_nemenyi": 1.1730768645357159e-07
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 4.2,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 7.266666666666667,
+          "significant": true,
+          "p_nemenyi": 3.258551661833309e-08
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 4.2,
+          "rank_b": 12.3,
+          "abs_rank_diff": 8.100000000000001,
+          "significant": true,
+          "p_nemenyi": 2.416640221269972e-10
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "GWO",
+          "rank_a": 4.2,
+          "rank_b": 13.4,
+          "abs_rank_diff": 9.2,
+          "significant": true,
+          "p_nemenyi": 1.701971896750365e-13
+        },
+        {
+          "algorithm_a": "HPPSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 4.2,
+          "rank_b": 14.1,
+          "abs_rank_diff": 9.899999999999999,
+          "significant": true,
+          "p_nemenyi": 1.1102230246251565e-15
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "GA-MPC",
+          "rank_a": 4.6,
+          "rank_b": 5.8,
+          "abs_rank_diff": 1.2000000000000002,
+          "significant": false,
+          "p_nemenyi": 0.9994468575502362
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 4.6,
+          "rank_b": 5.966666666666667,
+          "abs_rank_diff": 1.3666666666666671,
+          "significant": false,
+          "p_nemenyi": 0.9976902488561139
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 4.6,
+          "rank_b": 7.7,
+          "abs_rank_diff": 3.1000000000000005,
+          "significant": false,
+          "p_nemenyi": 0.31410455149096717
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO",
+          "rank_a": 4.6,
+          "rank_b": 8.833333333333334,
+          "abs_rank_diff": 4.233333333333334,
+          "significant": true,
+          "p_nemenyi": 0.019850467687066442
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 4.6,
+          "rank_b": 10.066666666666666,
+          "abs_rank_diff": 5.466666666666667,
+          "significant": true,
+          "p_nemenyi": 0.00021887296935263478
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 4.6,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 6.633333333333333,
+          "significant": true,
+          "p_nemenyi": 9.592417928860897e-07
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 4.6,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 6.866666666666667,
+          "significant": true,
+          "p_nemenyi": 2.856931891059844e-07
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 4.6,
+          "rank_b": 12.3,
+          "abs_rank_diff": 7.700000000000001,
+          "significant": true,
+          "p_nemenyi": 2.7124225088215326e-09
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "GWO",
+          "rank_a": 4.6,
+          "rank_b": 13.4,
+          "abs_rank_diff": 8.8,
+          "significant": true,
+          "p_nemenyi": 2.6423307986078726e-12
+        },
+        {
+          "algorithm_a": "APSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 4.6,
+          "rank_b": 14.1,
+          "abs_rank_diff": 9.5,
+          "significant": true,
+          "p_nemenyi": 2.020605904817785e-14
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "RCI-PSO",
+          "rank_a": 5.8,
+          "rank_b": 5.966666666666667,
+          "abs_rank_diff": 0.16666666666666696,
+          "significant": false,
+          "p_nemenyi": 0.9999999999999979
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "CLPSO",
+          "rank_a": 5.8,
+          "rank_b": 7.7,
+          "abs_rank_diff": 1.9000000000000004,
+          "significant": false,
+          "p_nemenyi": 0.9486162277604546
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "PSO",
+          "rank_a": 5.8,
+          "rank_b": 8.833333333333334,
+          "abs_rank_diff": 3.033333333333334,
+          "significant": false,
+          "p_nemenyi": 0.3514366874949252
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 5.8,
+          "rank_b": 10.066666666666666,
+          "abs_rank_diff": 4.266666666666667,
+          "significant": true,
+          "p_nemenyi": 0.01790580309373524
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 5.8,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 5.433333333333333,
+          "significant": true,
+          "p_nemenyi": 0.0002515874791269024
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "PSO-m",
+          "rank_a": 5.8,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 5.666666666666667,
+          "significant": true,
+          "p_nemenyi": 9.309939188217875e-05
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 5.8,
+          "rank_b": 12.3,
+          "abs_rank_diff": 6.500000000000001,
+          "significant": true,
+          "p_nemenyi": 1.881581233265095e-06
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "GWO",
+          "rank_a": 5.8,
+          "rank_b": 13.4,
+          "abs_rank_diff": 7.6000000000000005,
+          "significant": true,
+          "p_nemenyi": 4.8738220126409715e-09
+        },
+        {
+          "algorithm_a": "GA-MPC",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 5.8,
+          "rank_b": 14.1,
+          "abs_rank_diff": 8.3,
+          "significant": true,
+          "p_nemenyi": 6.900713334090369e-11
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "CLPSO",
+          "rank_a": 5.966666666666667,
+          "rank_b": 7.7,
+          "abs_rank_diff": 1.7333333333333334,
+          "significant": false,
+          "p_nemenyi": 0.9763342674560072
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO",
+          "rank_a": 5.966666666666667,
+          "rank_b": 8.833333333333334,
+          "abs_rank_diff": 2.866666666666667,
+          "significant": false,
+          "p_nemenyi": 0.4529757720403407
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 5.966666666666667,
+          "rank_b": 10.066666666666666,
+          "abs_rank_diff": 4.1,
+          "significant": true,
+          "p_nemenyi": 0.029642422556028225
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 5.966666666666667,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 5.266666666666666,
+          "significant": true,
+          "p_nemenyi": 0.0004979402016982437
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 5.966666666666667,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 5.5,
+          "significant": true,
+          "p_nemenyi": 0.00019023886607605345
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 5.966666666666667,
+          "rank_b": 12.3,
+          "abs_rank_diff": 6.333333333333334,
+          "significant": true,
+          "p_nemenyi": 4.285831985528787e-06
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "GWO",
+          "rank_a": 5.966666666666667,
+          "rank_b": 13.4,
+          "abs_rank_diff": 7.433333333333334,
+          "significant": true,
+          "p_nemenyi": 1.2732566445627924e-08
+        },
+        {
+          "algorithm_a": "RCI-PSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 5.966666666666667,
+          "rank_b": 14.1,
+          "abs_rank_diff": 8.133333333333333,
+          "significant": true,
+          "p_nemenyi": 1.965094753586527e-10
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "PSO",
+          "rank_a": 7.7,
+          "rank_b": 8.833333333333334,
+          "abs_rank_diff": 1.1333333333333337,
+          "significant": false,
+          "p_nemenyi": 0.9997129067033752
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 7.7,
+          "rank_b": 10.066666666666666,
+          "abs_rank_diff": 2.3666666666666663,
+          "significant": false,
+          "p_nemenyi": 0.7683031836466188
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 7.7,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 3.5333333333333323,
+          "significant": false,
+          "p_nemenyi": 0.13109313681281776
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 7.7,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 3.7666666666666666,
+          "significant": false,
+          "p_nemenyi": 0.074303799842657
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 7.7,
+          "rank_b": 12.3,
+          "abs_rank_diff": 4.6000000000000005,
+          "significant": true,
+          "p_nemenyi": 0.006011116800913263
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "GWO",
+          "rank_a": 7.7,
+          "rank_b": 13.4,
+          "abs_rank_diff": 5.7,
+          "significant": true,
+          "p_nemenyi": 8.04838111286843e-05
+        },
+        {
+          "algorithm_a": "CLPSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 7.7,
+          "rank_b": 14.1,
+          "abs_rank_diff": 6.3999999999999995,
+          "significant": true,
+          "p_nemenyi": 3.0912323787379847e-06
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "PSO-RIW",
+          "rank_a": 8.833333333333334,
+          "rank_b": 10.066666666666666,
+          "abs_rank_diff": 1.2333333333333325,
+          "significant": false,
+          "p_nemenyi": 0.9992467938239838
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 8.833333333333334,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 2.3999999999999986,
+          "significant": false,
+          "p_nemenyi": 0.7496185274540208
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "PSO-m",
+          "rank_a": 8.833333333333334,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 2.633333333333333,
+          "significant": false,
+          "p_nemenyi": 0.6052102227826398
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 8.833333333333334,
+          "rank_b": 12.3,
+          "abs_rank_diff": 3.466666666666667,
+          "significant": false,
+          "p_nemenyi": 0.15232604213055112
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "GWO",
+          "rank_a": 8.833333333333334,
+          "rank_b": 13.4,
+          "abs_rank_diff": 4.566666666666666,
+          "significant": true,
+          "p_nemenyi": 0.00673683786858803
+        },
+        {
+          "algorithm_a": "PSO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 8.833333333333334,
+          "rank_b": 14.1,
+          "abs_rank_diff": 5.266666666666666,
+          "significant": true,
+          "p_nemenyi": 0.0004979402016982437
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "PSO-Acc2",
+          "rank_a": 10.066666666666666,
+          "rank_b": 11.233333333333333,
+          "abs_rank_diff": 1.166666666666666,
+          "significant": false,
+          "p_nemenyi": 0.99959885553984
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "PSO-m",
+          "rank_a": 10.066666666666666,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 1.4000000000000004,
+          "significant": false,
+          "p_nemenyi": 0.997022176165345
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 10.066666666666666,
+          "rank_b": 12.3,
+          "abs_rank_diff": 2.2333333333333343,
+          "significant": false,
+          "p_nemenyi": 0.8360560533935266
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "GWO",
+          "rank_a": 10.066666666666666,
+          "rank_b": 13.4,
+          "abs_rank_diff": 3.333333333333334,
+          "significant": false,
+          "p_nemenyi": 0.20224553910112464
+        },
+        {
+          "algorithm_a": "PSO-RIW",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 10.066666666666666,
+          "rank_b": 14.1,
+          "abs_rank_diff": 4.033333333333333,
+          "significant": true,
+          "p_nemenyi": 0.0359706612995081
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "PSO-m",
+          "rank_a": 11.233333333333333,
+          "rank_b": 11.466666666666667,
+          "abs_rank_diff": 0.23333333333333428,
+          "significant": false,
+          "p_nemenyi": 0.9999999999997701
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 11.233333333333333,
+          "rank_b": 12.3,
+          "abs_rank_diff": 1.0666666666666682,
+          "significant": false,
+          "p_nemenyi": 0.9998590742885565
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "GWO",
+          "rank_a": 11.233333333333333,
+          "rank_b": 13.4,
+          "abs_rank_diff": 2.166666666666668,
+          "significant": false,
+          "p_nemenyi": 0.8652455654268341
+        },
+        {
+          "algorithm_a": "PSO-Acc2",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 11.233333333333333,
+          "rank_b": 14.1,
+          "abs_rank_diff": 2.866666666666667,
+          "significant": false,
+          "p_nemenyi": 0.4529757720403407
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "CSA-Mod",
+          "rank_a": 11.466666666666667,
+          "rank_b": 12.3,
+          "abs_rank_diff": 0.8333333333333339,
+          "significant": false,
+          "p_nemenyi": 0.9999932277071736
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "GWO",
+          "rank_a": 11.466666666666667,
+          "rank_b": 13.4,
+          "abs_rank_diff": 1.9333333333333336,
+          "significant": false,
+          "p_nemenyi": 0.9410203220635114
+        },
+        {
+          "algorithm_a": "PSO-m",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 11.466666666666667,
+          "rank_b": 14.1,
+          "abs_rank_diff": 2.633333333333333,
+          "significant": false,
+          "p_nemenyi": 0.6052102227826398
+        },
+        {
+          "algorithm_a": "CSA-Mod",
+          "algorithm_b": "GWO",
+          "rank_a": 12.3,
+          "rank_b": 13.4,
+          "abs_rank_diff": 1.0999999999999996,
+          "significant": false,
+          "p_nemenyi": 0.9997973729752184
+        },
+        {
+          "algorithm_a": "CSA-Mod",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 12.3,
+          "rank_b": 14.1,
+          "abs_rank_diff": 1.799999999999999,
+          "significant": false,
+          "p_nemenyi": 0.9671441559768491
+        },
+        {
+          "algorithm_a": "GWO",
+          "algorithm_b": "CSA-Orig",
+          "rank_a": 13.4,
+          "rank_b": 14.1,
+          "abs_rank_diff": 0.6999999999999993,
+          "significant": false,
+          "p_nemenyi": 0.999999281833841
+        }
+      ]
+    }
+  }
+}

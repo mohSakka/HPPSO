@@ -1,0 +1,63 @@
+\begin{table}[htbp]
+\centering
+\caption{Factorial main-effect sensitivity across legacy scale-distorted normalization vs. shift-invariant normalizations (EXP-09). Negative contrast indicates error reduction from enabling the mechanism.}
+\label{tab:r2_04_factorial_shift_invariant}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllccc}
+\toprule
+Study & Mechanism & Normalization & Pooled Contrast & 95\% Bootstrap CI & Beneficial Fns \\
+\midrule
+exp01\_decoupled\_T2 & aggressiveness & exact\_opt\_ratio & -0.0017 & [-0.0034, 0.0000] & 8/10 \\
+exp01\_decoupled\_T2 & aggressiveness & legacy\_div\_initial & 0.0034 & [-0.0028, 0.0093] & 8/10 \\
+exp01\_decoupled\_T2 & aggressiveness & minmax\_01 & -0.0686 & [-0.0761, -0.0615] & 8/10 \\
+exp01\_decoupled\_T2 & aggressiveness & rank\_01 & -0.0443 & [-0.0532, -0.0358] & 6/10 \\
+exp01\_decoupled\_T2 & conformity & exact\_opt\_ratio & -0.0226 & [-0.0242, -0.0209] & 10/10 \\
+exp01\_decoupled\_T2 & conformity & legacy\_div\_initial & -0.0349 & [-0.0418, -0.0279] & 10/10 \\
+exp01\_decoupled\_T2 & conformity & minmax\_01 & -0.1831 & [-0.1896, -0.1769] & 10/10 \\
+exp01\_decoupled\_T2 & conformity & rank\_01 & -0.1540 & [-0.1611, -0.1466] & 10/10 \\
+exp01\_decoupled\_T2 & curiosity & exact\_opt\_ratio & -0.0322 & [-0.0338, -0.0306] & 10/10 \\
+exp01\_decoupled\_T2 & curiosity & legacy\_div\_initial & -0.0964 & [-0.1031, -0.0903] & 10/10 \\
+exp01\_decoupled\_T2 & curiosity & minmax\_01 & -0.2942 & [-0.3026, -0.2858] & 10/10 \\
+exp01\_decoupled\_T2 & curiosity & rank\_01 & -0.4092 & [-0.4159, -0.4030] & 10/10 \\
+exp01\_decoupled\_T2 & openness & exact\_opt\_ratio & -0.0298 & [-0.0313, -0.0285] & 10/10 \\
+exp01\_decoupled\_T2 & openness & legacy\_div\_initial & -0.0371 & [-0.0422, -0.0326] & 10/10 \\
+exp01\_decoupled\_T2 & openness & minmax\_01 & -0.2056 & [-0.2156, -0.1966] & 10/10 \\
+exp01\_decoupled\_T2 & openness & rank\_01 & -0.2085 & [-0.2182, -0.2005] & 10/10 \\
+\midrule
+exp01\_decoupled\_T4 & aggressiveness & exact\_opt\_ratio & -0.0324 & [-0.0342, -0.0308] & 10/10 \\
+exp01\_decoupled\_T4 & aggressiveness & legacy\_div\_initial & -0.0697 & [-0.0763, -0.0635] & 10/10 \\
+exp01\_decoupled\_T4 & aggressiveness & minmax\_01 & -0.3223 & [-0.3337, -0.3104] & 10/10 \\
+exp01\_decoupled\_T4 & aggressiveness & rank\_01 & -0.3701 & [-0.3808, -0.3592] & 10/10 \\
+exp01\_decoupled\_T4 & conformity & exact\_opt\_ratio & 0.0225 & [0.0210, 0.0239] & 1/10 \\
+exp01\_decoupled\_T4 & conformity & legacy\_div\_initial & 0.0707 & [0.0645, 0.0775] & 1/10 \\
+exp01\_decoupled\_T4 & conformity & minmax\_01 & 0.1225 & [0.1139, 0.1308] & 1/10 \\
+exp01\_decoupled\_T4 & conformity & rank\_01 & 0.1101 & [0.0993, 0.1202] & 1/10 \\
+exp01\_decoupled\_T4 & curiosity & exact\_opt\_ratio & 0.0029 & [0.0014, 0.0044] & 8/10 \\
+exp01\_decoupled\_T4 & curiosity & legacy\_div\_initial & 0.0238 & [0.0182, 0.0299] & 8/10 \\
+exp01\_decoupled\_T4 & curiosity & minmax\_01 & -0.0600 & [-0.0693, -0.0509] & 8/10 \\
+exp01\_decoupled\_T4 & curiosity & rank\_01 & -0.0674 & [-0.0795, -0.0549] & 8/10 \\
+exp01\_decoupled\_T4 & openness & exact\_opt\_ratio & 0.0281 & [0.0267, 0.0294] & 2/10 \\
+exp01\_decoupled\_T4 & openness & legacy\_div\_initial & 0.1215 & [0.1164, 0.1264] & 2/10 \\
+exp01\_decoupled\_T4 & openness & minmax\_01 & 0.1333 & [0.1233, 0.1429] & 2/10 \\
+exp01\_decoupled\_T4 & openness & rank\_01 & 0.1388 & [0.1269, 0.1512] & 2/10 \\
+\midrule
+archive\_08\_full\_factorial & aggressiveness & exact\_opt\_ratio & -0.0155 & [-0.0175, -0.0133] & 9/10 \\
+archive\_08\_full\_factorial & aggressiveness & legacy\_div\_initial & -0.0378 & [-0.0436, -0.0309] & 9/10 \\
+archive\_08\_full\_factorial & aggressiveness & minmax\_01 & -0.1447 & [-0.1509, -0.1378] & 9/10 \\
+archive\_08\_full\_factorial & aggressiveness & rank\_01 & -0.1392 & [-0.1503, -0.1282] & 10/10 \\
+archive\_08\_full\_factorial & conformity & exact\_opt\_ratio & -0.0062 & [-0.0098, -0.0027] & 6/10 \\
+archive\_08\_full\_factorial & conformity & legacy\_div\_initial & -0.1070 & [-0.1174, -0.0965] & 6/10 \\
+archive\_08\_full\_factorial & conformity & minmax\_01 & -0.1576 & [-0.1813, -0.1329] & 7/10 \\
+archive\_08\_full\_factorial & conformity & rank\_01 & -0.2272 & [-0.2475, -0.2057] & 9/10 \\
+archive\_08\_full\_factorial & curiosity & exact\_opt\_ratio & -0.0099 & [-0.0125, -0.0073] & 10/10 \\
+archive\_08\_full\_factorial & curiosity & legacy\_div\_initial & -0.0231 & [-0.0313, -0.0154] & 10/10 \\
+archive\_08\_full\_factorial & curiosity & minmax\_01 & -0.1489 & [-0.1553, -0.1422] & 10/10 \\
+archive\_08\_full\_factorial & curiosity & rank\_01 & -0.1928 & [-0.2043, -0.1820] & 10/10 \\
+archive\_08\_full\_factorial & openness & exact\_opt\_ratio & 0.0030 & [0.0009, 0.0055] & 8/10 \\
+archive\_08\_full\_factorial & openness & legacy\_div\_initial & 0.0626 & [0.0543, 0.0712] & 8/10 \\
+archive\_08\_full\_factorial & openness & minmax\_01 & -0.0731 & [-0.0805, -0.0660] & 8/10 \\
+archive\_08\_full\_factorial & openness & rank\_01 & -0.0655 & [-0.0757, -0.0553] & 9/10 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

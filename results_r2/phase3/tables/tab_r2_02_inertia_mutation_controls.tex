@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\centering
+\caption{Aggressiveness inertia ($2\times 2$ persistence $\times$ particle heterogeneity) and curiosity mutation scale/granularity controls across 10 100D ablation functions (EXP-02, $N=20$, Holm $\alpha=0.05$).}
+\label{tab:r2_02_inertia_mutation_controls}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+Study & Algorithm & W/T/L & Med. HL Diff & Med. 95\% CI & Med. $r_{\text{rb}}$ & Med. $\hat{A}_{12}$ \\
+\midrule
+inertia\_Acc4 & PSO\_w065\_Acc4 & 0/2/8 & 5.3e+02 & [4.5e+02, 6e+02] & 1.000 & 0.013 \\
+inertia\_Acc4 & PSO\_Agg\_Ind\_Persist\_Acc4 & 0/10/0 & 0 & [0, 0] & 0.000 & 0.500 \\
+inertia\_Acc4 & PSO\_Agg\_Shared\_Persist\_Acc4 & 0/1/9 & 3.5e+03 & [2.7e+02, 7e+03] & 0.752 & 0.273 \\
+inertia\_Acc4 & PSO\_Agg\_Ind\_PerIter\_Acc4 & 0/2/8 & 5.2e+02 & [4.6e+02, 5.9e+02] & 1.000 & 0.018 \\
+inertia\_Acc4 & PSO\_RIW\_Acc4 & 0/2/8 & 6.9e+02 & [6.1e+02, 7.7e+02] & 1.000 & 0.003 \\
+\midrule
+inertia\_Acc2 & PSO\_w065\_Acc2 & 0/2/8 & 9.4e+03 & [8.4e+03, $1.02\times 10^{4}$] & 0.995 & 0.029 \\
+inertia\_Acc2 & PSO\_Agg\_Ind\_Persist\_Acc2 & 0/10/0 & 0 & [0, 0] & 0.000 & 0.500 \\
+inertia\_Acc2 & PSO\_Agg\_Shared\_Persist\_Acc2 & 0/3/7 & 9.2e+03 & [5.4e+03, $1.26\times 10^{4}$] & 0.752 & 0.271 \\
+inertia\_Acc2 & PSO\_Agg\_Ind\_PerIter\_Acc2 & 0/2/8 & 4.9e+03 & [4.4e+03, 5.7e+03] & 0.957 & 0.049 \\
+inertia\_Acc2 & PSO\_RIW\_Acc2 & 0/2/8 & 8.6e+03 & [8e+03, $1.01\times 10^{4}$] & 0.995 & 0.024 \\
+\midrule
+mutation\_vs\_Curio & Mut\_None & 0/8/2 & 93 & [-1.3, 1.6e+02] & 0.362 & 0.350 \\
+mutation\_vs\_Curio & Mut\_Curio\_Ind & 0/10/0 & 0 & [0, 0] & 0.000 & 0.500 \\
+mutation\_vs\_Curio & Mut\_Coord\_Fixed025 & 0/9/1 & 0.73 & [-1.5e+02, 7.4] & -0.043 & 0.491 \\
+mutation\_vs\_Curio & Mut\_Coord\_SharedIter & 0/9/1 & -72 & [-1.2e+02, 5] & -0.167 & 0.552 \\
+mutation\_vs\_Curio & Mut\_Particle\_MatchedScale & 0/7/3 & 1e+02 & [-0.07, 1.7e+02] & 0.467 & 0.334 \\
+mutation\_vs\_Curio & Mut\_PSOm\_Orig & 0/1/9 & 2e+03 & [1.7e+03, 2.2e+03] & 1.000 & 0.003 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

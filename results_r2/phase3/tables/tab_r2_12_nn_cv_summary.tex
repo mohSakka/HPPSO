@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\caption{Repeated cross-validation neural network generalization with validation-selected checkpoints across all 20 datasets (EXP-11, 5 splits $\times$ 5 seeds = 25 runs per dataset; Linnerud 5$\times$5 CV standardized RMSE; Nemenyi $\text{CD}_{0.05}=4.80$ all-15, $4.08$ gradient-free-13).}
+\label{tab:r2_12_nn_cv_summary}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Algorithm & Rank (All) & Rank (Clf) & Rank (Reg) & Rank (GF-13) & W/T/L vs. HPPSO & Med. $\hat{A}_{12}$ & Mean Wall (s) \\
+\midrule
+MAGD & 3.05 & 1.90 & 4.20 & -- & 12/6/2 & 0.766 & 15.62 \\
+HPPSO & 3.88 & 3.65 & 4.10 & 2.52 & 0/20/0 & 0.500 & 15.22 \\
+Adam & 4.65 & 2.60 & 6.70 & -- & 9/7/4 & 0.585 & 15.28 \\
+HPPSO-Default & 4.67 & 5.65 & 3.70 & 3.20 & 1/15/4 & 0.467 & 14.70 \\
+HCLPSO & 5.28 & 5.25 & 5.30 & 3.83 & 0/10/10 & 0.374 & 12.29 \\
+GWO & 5.95 & 6.30 & 5.60 & 4.33 & 1/12/7 & 0.428 & 12.75 \\
+PSO & 7.97 & 7.55 & 8.40 & 6.30 & 0/6/14 & 0.204 & 12.91 \\
+PSO-Acc2 & 8.38 & 9.25 & 7.50 & 6.80 & 0/5/15 & 0.204 & 12.70 \\
+GA-MPC & 8.60 & 9.00 & 8.20 & 6.90 & 0/4/16 & 0.259 & 16.68 \\
+PSO-RIW & 8.80 & 9.20 & 8.40 & 7.17 & 0/6/14 & 0.164 & 12.53 \\
+PSO-m & 9.28 & 9.05 & 9.50 & 7.60 & 0/6/14 & 0.140 & 12.64 \\
+SHADE & 9.78 & 9.75 & 9.80 & 8.15 & 0/3/17 & 0.068 & 12.78 \\
+Sep-CMA-ES & 11.97 & 12.85 & 11.10 & 10.25 & 0/5/15 & 0.022 & 11.38 \\
+CSA-Orig & 13.80 & 13.50 & 14.10 & 11.85 & 0/1/19 & 0.000 & 10.33 \\
+CSA-Mod & 13.95 & 14.50 & 13.40 & 12.10 & 0/1/19 & 0.000 & 9.58 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

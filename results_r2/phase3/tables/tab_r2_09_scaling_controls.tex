@@ -1,0 +1,32 @@
+\begin{table}[htbp]
+\centering
+\caption{Decoupled dimensionality scaling controls across 15 stratified functions with population held fixed at $n=100$ and \texttt{Sep-CMA-ES} held fixed across 30D--600D (EXP-07a/b, $N=20$ paired seeds, $\text{CD}_{0.05}=3.09$).}
+\label{tab:r2_09_scaling_controls}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+Budget Regime & Algorithm & 30D Rank & 100D Rank & 300D Rank & 600D Rank & Spearman $\rho$ (Rank vs. $d$) \\
+\midrule
+Linear $B=1000d$ & Sep-CMA-ES & 2.27 & 2.47 & 2.53 & 2.73 & 1.000 \\
+Linear $B=1000d$ & HPPSO & 3.80 & 3.80 & 3.07 & 3.00 & -0.949 \\
+Linear $B=1000d$ & SHADE & 3.07 & 2.93 & 3.13 & 3.20 & 0.800 \\
+Linear $B=1000d$ & HCLPSO & 3.73 & 3.40 & 3.53 & 3.33 & -0.800 \\
+Linear $B=1000d$ & APSO & 3.33 & 3.67 & 3.47 & 3.60 & 0.400 \\
+Linear $B=1000d$ & PSO & 6.40 & 6.00 & 6.27 & 6.20 & -0.400 \\
+Linear $B=1000d$ & PSO-RIW & 7.20 & 6.67 & 7.13 & 7.13 & -0.316 \\
+Linear $B=1000d$ & PSO-Acc2 & 6.67 & 7.73 & 7.80 & 7.73 & 0.632 \\
+Linear $B=1000d$ & PSO-m & 8.53 & 8.33 & 8.07 & 8.07 & -0.949 \\
+\midrule
+Fixed $B=300\text{k}$ & HPPSO & 5.73 & 4.60 & 3.07 & 2.40 & -1.000 \\
+Fixed $B=300\text{k}$ & Sep-CMA-ES & 3.53 & 2.87 & 2.53 & 2.80 & -0.800 \\
+Fixed $B=300\text{k}$ & HCLPSO & 3.20 & 3.60 & 3.53 & 3.33 & 0.200 \\
+Fixed $B=300\text{k}$ & SHADE & 1.17 & 2.07 & 3.13 & 3.47 & 1.000 \\
+Fixed $B=300\text{k}$ & APSO & 3.30 & 3.13 & 3.47 & 3.93 & 0.800 \\
+Fixed $B=300\text{k}$ & PSO & 5.33 & 5.67 & 6.27 & 6.20 & 0.800 \\
+Fixed $B=300\text{k}$ & PSO-RIW & 6.00 & 6.60 & 7.13 & 7.20 & 1.000 \\
+Fixed $B=300\text{k}$ & PSO-Acc2 & 8.67 & 8.27 & 7.80 & 7.73 & -1.000 \\
+Fixed $B=300\text{k}$ & PSO-m & 8.07 & 8.20 & 8.07 & 7.93 & -0.632 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

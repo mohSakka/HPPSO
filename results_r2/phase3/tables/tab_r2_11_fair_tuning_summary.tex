@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{Matched-budget hyperparameter tuning fairness audit on disjoint tuning/evaluation splits (EXP-04, 16 configs per arm on CEC2011; 12 configs inner 3-fold CV per arm on NN).}
+\label{tab:r2_11_fair_tuning_summary}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccc}
+\toprule
+Suite & Fair-Tuned Arm & Friedman Rank & W/T/L vs. HPPSO-FairTuned & Med. $\hat{A}_{12}$ \\
+\midrule
+CEC2011 (22 probs) & SHADE-FairTuned & 1.50 & 17/4/1 & 0.967 \\
+CEC2011 (22 probs) & HCLPSO-FairTuned & 2.41 & 13/8/1 & 0.718 \\
+CEC2011 (22 probs) & PSO-FairTuned & 2.77 & 6/16/0 & 0.576 \\
+CEC2011 (22 probs) & HPPSO-FairTuned & 3.32 & 0/22/0 & 0.500 \\
+\midrule
+Neural Net (20 ds) & Adam-FairTuned & 1.68 & 12/6/2 & 0.763 \\
+Neural Net (20 ds) & HPPSO-FairTuned & 2.60 & 0/20/0 & 0.500 \\
+Neural Net (20 ds) & HCLPSO-FairTuned & 2.85 & 0/15/5 & 0.484 \\
+Neural Net (20 ds) & PSO-FairTuned & 3.17 & 0/13/7 & 0.452 \\
+Neural Net (20 ds) & SHADE-FairTuned & 4.70 & 0/3/17 & 0.052 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

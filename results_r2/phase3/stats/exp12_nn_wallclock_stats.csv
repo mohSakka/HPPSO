@@ -1,0 +1,6 @@
+algorithm,friedman_rank_overall,friedman_rank_clf,friedman_rank_reg,wins_holm_vs_hppso,ties_holm_vs_hppso,losses_holm_vs_hppso,median_a12_vs_hppso,median_wall_seconds,mean_wall_seconds,median_evals,median_grad_evals
+Adam-Tuned-WallMatched,2.0,1.6,2.4,0,20,0,0.8400000000000001,1.139006800003699,5.591663958999707,2013.0,2013.0
+MAGD-WallMatched,2.075,2.25,1.9,0,20,0,0.88,1.138822800006892,5.591653583001171,1941.5,1941.5
+Adam-Default-WallMatched,3.225,2.65,3.8,0,20,0,0.6699999999999999,1.1393003499979386,5.591625179000548,2039.0,2039.0
+HPPSO,3.625,4.15,3.1,0,20,0,0.5,1.1190115499994135,5.6007702219999915,3000.0,0.0
+PSO-WallMatched,4.075,4.35,3.8,0,20,0,0.32,1.1390425499994308,5.594526223000139,3327.5,0.0
