@@ -196,6 +196,47 @@ class TestPairedSeedingAndRunners(unittest.TestCase):
         self.assertEqual(r_batch["evaluations"], 213)
         self.assertAlmostEqual(r_scalar["best_score"], r_batch["best_score"], places=10)
 
+    def test_reflect_bounds_sparse_parity(self):
+        from hppso.algorithms._pso_bounds import reflect_bounds
+
+        def _reflect_ref(positions, velocities, lower, upper):
+            width = upper - lower
+            fixed = width == 0
+            safe_width = np.where(fixed, 1.0, width)
+            outside = (positions < lower) | (positions > upper)
+            phase = np.remainder(positions - lower, 2 * safe_width)
+            folded = lower + np.minimum(phase, 2 * safe_width - phase)
+            positions[:] = np.where(outside, folded, positions)
+            velocities[outside & (phase >= safe_width)] *= -1
+            positions[:, fixed] = lower[fixed]
+            velocities[:, fixed] = 0
+
+        rng = np.random.default_rng(77)
+        lower = np.array([-5.0, -2.0, 3.0, 0.0, -10.0, 1.5], dtype=np.float64)
+        upper = np.array([5.0, 4.0, 3.0, 1.0, -1.0, 1.5], dtype=np.float64)  # cols 2, 5 are fixed
+
+        # 1. All inside bounds
+        p_in = rng.uniform(lower, upper, size=(20, 6))
+        v_in = rng.normal(size=(20, 6))
+        p_ref, v_ref = p_in.copy(), v_in.copy()
+        _reflect_ref(p_ref, v_ref, lower, upper)
+        reflect_bounds(p_in, v_in, lower, upper)
+        self.assertTrue(np.array_equal(p_in, p_ref))
+        self.assertTrue(np.array_equal(v_in, v_ref))
+
+        # 2. Mixed inside, exact boundary, single-bounce, and multi-bounce overshoots + fixed dims
+        p_mix = rng.normal(scale=12.0, size=(50, 6))
+        p_mix[0] = lower
+        p_mix[1] = upper
+        p_mix[2, 0] = lower[0] - 23.7
+        p_mix[3, 1] = upper[1] + 19.3
+        v_mix = rng.normal(scale=3.0, size=(50, 6))
+        p_ref, v_ref = p_mix.copy(), v_mix.copy()
+        _reflect_ref(p_ref, v_ref, lower, upper)
+        reflect_bounds(p_mix, v_mix, lower, upper)
+        self.assertTrue(np.array_equal(p_mix, p_ref))
+        self.assertTrue(np.array_equal(v_mix, v_ref))
+
 
 if __name__ == "__main__":
     unittest.main()

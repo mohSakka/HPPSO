@@ -18,13 +18,20 @@ def reflect_bounds(positions, velocities, lower, upper):
     Handles multiple crossings without loops. Fixed dimensions are pinned with
     zero velocity. Both input arrays are updated in place.
     """
-    width = upper - lower
-    fixed = width == 0
-    safe_width = np.where(fixed, 1.0, width)
     outside = (positions < lower) | (positions > upper)
-    phase = np.remainder(positions - lower, 2 * safe_width)
-    folded = lower + np.minimum(phase, 2 * safe_width - phase)
-    positions[:] = np.where(outside, folded, positions)
-    velocities[outside & (phase >= safe_width)] *= -1
-    positions[:, fixed] = lower[fixed]
-    velocities[:, fixed] = 0
+    if np.any(outside):
+        rows, cols = np.nonzero(outside)
+        lo_c = lower[cols]
+        w_c = upper[cols] - lo_c
+        fixed_c = w_c == 0.0
+        safe_w = np.where(fixed_c, 1.0, w_c)
+        two_w = 2.0 * safe_w
+        phase = np.remainder(positions[rows, cols] - lo_c, two_w)
+        positions[rows, cols] = lo_c + np.minimum(phase, two_w - phase)
+        rev = phase >= safe_w
+        if np.any(rev):
+            velocities[rows[rev], cols[rev]] *= -1.0
+    fixed = lower == upper
+    if np.any(fixed):
+        positions[:, fixed] = lower[fixed]
+        velocities[:, fixed] = 0.0

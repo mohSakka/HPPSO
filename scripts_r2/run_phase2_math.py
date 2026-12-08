@@ -33,12 +33,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 EXP05A_SEEDS = list(range(20))
 EXP05B_SEEDS = list(range(12))
-EXP05B_STRATIFIED_6 = (
+EXP05B_STRATIFIED_4 = (
     "f1_sphere",
     "f17_bent_cigar",
     "f6_rastrigin",
-    "f13_michalewicz",
-    "f22_rotated_ellipsoid",
     "f25_composition",
 )
 EXP05B_ALGOS = (
@@ -280,14 +278,14 @@ def run_exp05a(workers: int) -> None:
 
 def run_exp05b(workers: int, full_30: bool = False) -> None:
     # 600D is already covered across 15 stratified functions in EXP-07a/b; focus EXP-05b strictly on 1000D.
-    funcs = list(BENCHMARK_NAMES) if full_30 else list(EXP05B_STRATIFIED_6)
+    funcs = list(BENCHMARK_NAMES) if full_30 else list(EXP05B_STRATIFIED_4)
     seeds = EXP05A_SEEDS if full_30 else EXP05B_SEEDS
     cfg_dir = ROOT / "configs_r2"
     cfg_dir.mkdir(parents=True, exist_ok=True)
     (cfg_dir / "exp05b_functions.json").write_text(
         json.dumps(
             dict(
-                subset="full_30" if full_30 else "stratified_6_1000d",
+                subset="full_30" if full_30 else "stratified_4_1000d",
                 functions=funcs,
                 dimensions=[1000],
                 algorithms=list(EXP05B_ALGOS),
@@ -301,9 +299,11 @@ def run_exp05b(workers: int, full_30: bool = False) -> None:
     )
 
     out_dir = ROOT / "results_r2" / "phase2" / "exp05b_math_600_1000d"
+    # Dispatch slowest functions/algorithms first so heavy composition/adaptive blocks do not straggle at the tail.
+    fn_order = list(reversed(funcs)) if not full_30 else funcs
     tasks = []
     for dim, pop, budget in ((1000, 300, 1_000_000),):
-        for fn in funcs:
+        for fn in fn_order:
             for algo in EXP05B_ALGOS:
                 tasks.append(
                     dict(
