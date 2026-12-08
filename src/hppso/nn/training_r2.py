@@ -363,6 +363,10 @@ def _fit_and_transform_split(X, y, train_idx, val_idx, test_idx, source_rows, cl
     partitions = {}
     split_rows = {}
     for key, idx in (("train", train_idx), ("validation", val_idx), ("test", test_idx)):
+        if len(idx) == 0:
+            partitions[key] = (np.empty((0, X.shape[1]), dtype=float), np.empty((0, y.shape[1]), dtype=float))
+            split_rows[key] = []
+            continue
         feats = scaler.transform(imputer.transform(X[idx]))
         targs = y[idx] if classification else target_scaler.transform(y[idx])
         partitions[key] = (feats, targs)
