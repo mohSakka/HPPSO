@@ -1,0 +1,47 @@
+{
+  "HPPSO": {
+    "config_name": "cfg_02_prior_cec",
+    "mean_rank": 2.75,
+    "params": {
+      "socialism_threshold": 0.2,
+      "alpha_curio": 0.03,
+      "eta": 0.1,
+      "lam": 0.4,
+      "stagnation_threshold": 5
+    }
+  },
+  "PSO": {
+    "config_name": "cfg_09",
+    "mean_rank": 2.75,
+    "params": {
+      "w": 0.729,
+      "c1": 1.49445,
+      "c2": 1.49445,
+      "mutation_rate": 0.0
+    }
+  },
+  "SHADE": {
+    "config_name": "cfg_05",
+    "mean_rank": 3.25,
+    "params": {
+      "H": 50,
+      "p_best_frac": 0.1
+    }
+  },
+  "HCLPSO": {
+    "config_name": "cfg_01",
+    "mean_rank": 3.25,
+    "params": {
+      "explore_ratio": 0.25,
+      "refresh_gap": 5
+    }
+  },
+  "Adam": {
+    "config_name": "cfg_09",
+    "mean_rank": 2.5,
+    "params": {
+      "lr": 0.01,
+      "beta1": 0.95
+    }
+  }
+}
