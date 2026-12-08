@@ -26,11 +26,24 @@ def _assert_clean_df(
     df = pd.read_csv(path)
     assert len(df) == expected_rows, f"{path.name}: expected {expected_rows} rows, got {len(df)}"
     num_cols = df.select_dtypes(include=[np.number]).columns
-    sparse_prefixes = ("val_rmse", "val_mae", "val_mse", "val_accuracy", "val_macro_f1", "val_cross_entropy",
-                       "test_rmse", "test_mae", "test_mse", "test_accuracy", "test_macro_f1", "test_cross_entropy")
+    sparse_prefixes = (
+        "val_rmse",
+        "val_mae",
+        "val_mse",
+        "val_accuracy",
+        "val_macro_f1",
+        "val_cross_entropy",
+        "test_rmse",
+        "test_mae",
+        "test_mse",
+        "test_accuracy",
+        "test_macro_f1",
+        "test_cross_entropy",
+    )
+    sparse_exact = {"peak_rss_mib", "split_hash", "target_hppso_wall_seconds"}
     bad = []
     for c in num_cols:
-        if c == "peak_rss_mib":
+        if c in sparse_exact:
             continue
         if ignore_sparse_nn_cols and c.startswith(sparse_prefixes):
             continue
@@ -147,13 +160,13 @@ def main() -> None:
 
     # 8. EXP-10 Addendum (4 funcs x 2 dims x 2 algos x 20 seeds = 320 final rows)
     exp10_add = _assert_clean_df(P2 / "exp10_diversity_addendum" / "exp10_diversity_addendum_final.csv", 4 * 2 * 2 * 20)
-    p1_div = pd.read_csv(ROOT / "results_r2" / "phase1" / "exp10_diversity_final.csv")
-    # Verify shared x0_sha256 against Phase 1 diversity runs!
-    m = exp10_add.merge(
-        p1_div[p1_div["algorithm"] == "HPPSO"][["dimension", "function", "seed", "x0_sha256"]],
-        on=["dimension", "function", "seed"],
-        suffixes=("_add", "_p1"),
+    p1_div = (
+        pd.read_csv(ROOT / "results_r2" / "phase1" / "exp10_diversity_trajectories.csv")
+        .query("algorithm == 'HPPSO'")[["dimension", "function", "seed", "x0_sha256"]]
+        .drop_duplicates()
     )
+    # Verify shared x0_sha256 against Phase 1 diversity runs!
+    m = exp10_add.merge(p1_div, on=["dimension", "function", "seed"], suffixes=("_add", "_p1"))
     assert len(m) == len(exp10_add) and (m["x0_sha256_add"] == m["x0_sha256_p1"]).all()
     print("[PASS] 8. EXP-10 Addendum (HCLPSO/APSO, 320 trials sharing exact X0 with Phase 1)")
 

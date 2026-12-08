@@ -19,6 +19,7 @@ import pandas as pd
 from scipy.spatial.distance import pdist
 
 from experiments.trait_batch import BatchFunction
+from experiments.trait_functions import trait_suite
 from hppso.algorithms._pso_bounds import reflect_bounds, velocity_limit
 from hppso.algorithms.apso import _fuzzy_memberships
 from hppso.algorithms.diversity_r2 import classify_common4_states, entropy_and_gini_simpson
@@ -450,10 +451,10 @@ def _run_diversity_hclpso_apso_trial(problem: dict, algo_name: str, seed: int, p
     dim = lb.size
     v_lim = velocity_limit(lb, ub)
 
-    X0, x0_sha = shared_initial_population("phase1_div", name, seed, pop_size, lb, ub)
+    X0, x0_sha = shared_initial_population("EXP-10", name, seed, pop_size, lb, ub)
     X = X0.copy()
     V = np.zeros((pop_size, dim), dtype=np.float64)
-    rng = algorithm_rng("phase1_div", name, seed, algo_name, 0)
+    rng = algorithm_rng("EXP-10", name, seed, algo_name, 0)
 
     scores = batch_fn(X)
     eval_count = pop_size
@@ -641,7 +642,7 @@ def _exp10_worker(task: dict) -> str:
     ckpt = Path(task["checkpoint"])
     if ckpt.exists():
         return f"SKIP {ckpt.name}"
-    prob = _cached_suite(int(task["dimension"]), 42)[task["function"]]
+    prob = trait_suite(int(task["dimension"]), 42)[task["function"]]
     rows = []
     for seed in EXP05A_SEEDS:
         rows.extend(
