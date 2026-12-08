@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hppso"
-version = "1.0.0"
+version = "2.0.0"
 description = "Human Personality Based Particle Swarm Optimization with benchmarking suite"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -18,9 +18,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-cec2011 = ["minionpy>=0.1"]
+cec2011 = ["minionpy>=1.9.1"]
 stats = ["scikit-posthocs>=0.7"]
-all = ["minionpy>=0.1", "scikit-posthocs>=0.7"]
+all = ["minionpy>=1.9.1", "scikit-posthocs>=0.7"]
 
 [project.scripts]
 hppso-benchmark-classical = "hppso.experiments.benchmark_classical:main"
