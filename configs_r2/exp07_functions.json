@@ -1,0 +1,60 @@
+{
+  "subset": "stratified_15",
+  "functions": [
+    "f1_sphere",
+    "f3_zakharov",
+    "f4_rosenbrock",
+    "f17_bent_cigar",
+    "f18_discus",
+    "f6_rastrigin",
+    "f7_ackley",
+    "f10_levy",
+    "f11_schwefel_2_26",
+    "f13_michalewicz",
+    "f21_expanded_schaffer_f6",
+    "f22_rotated_ellipsoid",
+    "f23_rotated_rastrigin",
+    "f25_composition",
+    "f30_composition_multimodal"
+  ],
+  "dimensions": [
+    30,
+    100,
+    300,
+    600
+  ],
+  "algorithms": [
+    "HPPSO",
+    "PSO",
+    "PSO-Acc2",
+    "PSO-m",
+    "PSO-RIW",
+    "HCLPSO",
+    "APSO",
+    "SHADE",
+    "Sep-CMA-ES"
+  ],
+  "population": 100,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ]
+}
