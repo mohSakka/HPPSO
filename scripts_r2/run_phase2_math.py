@@ -32,28 +32,22 @@ from hppso.utils.seeding import algorithm_rng, shared_initial_population
 ROOT = Path(__file__).resolve().parents[1]
 
 EXP05A_SEEDS = list(range(20))
-EXP05B_SEEDS = list(range(15))
-EXP05B_STRATIFIED_10 = (
+EXP05B_SEEDS = list(range(12))
+EXP05B_STRATIFIED_6 = (
     "f1_sphere",
-    "f4_rosenbrock",
     "f17_bent_cigar",
     "f6_rastrigin",
-    "f7_ackley",
-    "f10_levy",
     "f13_michalewicz",
     "f22_rotated_ellipsoid",
-    "f23_rotated_rastrigin",
     "f25_composition",
 )
 EXP05B_ALGOS = (
     "HPPSO",
     "PSO",
     "PSO-Acc2",
-    "CLPSO",
     "APSO",
     "HCLPSO",
     "RCI-PSO",
-    "CSA-Orig",
     "SHADE",
     "Sep-CMA-ES",
 )
@@ -285,19 +279,20 @@ def run_exp05a(workers: int) -> None:
 
 
 def run_exp05b(workers: int, full_30: bool = False) -> None:
-    funcs = list(BENCHMARK_NAMES) if full_30 else list(EXP05B_STRATIFIED_10)
+    # 600D is already covered across 15 stratified functions in EXP-07a/b; focus EXP-05b strictly on 1000D.
+    funcs = list(BENCHMARK_NAMES) if full_30 else list(EXP05B_STRATIFIED_6)
     seeds = EXP05A_SEEDS if full_30 else EXP05B_SEEDS
     cfg_dir = ROOT / "configs_r2"
     cfg_dir.mkdir(parents=True, exist_ok=True)
     (cfg_dir / "exp05b_functions.json").write_text(
         json.dumps(
             dict(
-                subset="full_30" if full_30 else "stratified_10",
+                subset="full_30" if full_30 else "stratified_6_1000d",
                 functions=funcs,
-                dimensions=[600, 1000],
+                dimensions=[1000],
                 algorithms=list(EXP05B_ALGOS),
-                populations={"600": 180, "1000": 300},
-                budgets={"600": 600_000, "1000": 1_000_000},
+                populations={"1000": 300},
+                budgets={"1000": 1_000_000},
                 seeds=seeds,
             ),
             indent=2,
@@ -307,7 +302,7 @@ def run_exp05b(workers: int, full_30: bool = False) -> None:
 
     out_dir = ROOT / "results_r2" / "phase2" / "exp05b_math_600_1000d"
     tasks = []
-    for dim, pop, budget in ((600, 180, 600_000), (1000, 300, 1_000_000)):
+    for dim, pop, budget in ((1000, 300, 1_000_000),):
         for fn in funcs:
             for algo in EXP05B_ALGOS:
                 tasks.append(

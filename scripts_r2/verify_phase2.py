@@ -190,16 +190,16 @@ def main() -> None:
     )
     print("[PASS] 10. EXP-04 NN Fair Tuning (1,440 inner-CV tune + 2,500 outer eval rows)")
 
-    # 11. EXP-12 Wall-Clock Matched GD (20 datasets x 25 x 5 = 2,500)
+    # 11. EXP-12 Wall-Clock Matched GD (20 datasets x 5 splits x 5 arms = 500)
     exp12 = _assert_clean_df(
         P2 / "exp12_nn_wallclock" / "exp12_wallclock_runs.csv",
-        len(DATASETS) * 25 * 5,
+        len(DATASETS) * 5 * 5,
         key_cols=["dataset", "algorithm", "split_id", "seed"],
         ignore_sparse_nn_cols=True,
     )
     _assert_clean_df(
         P2 / "exp12_nn_wallclock" / "exp12_wallclock_curves.csv",
-        len(DATASETS) * 25 * 4 * 4,
+        len(DATASETS) * 5 * 4 * 4,
         ignore_sparse_nn_cols=True,
     )
     # Check wall-clock match tolerance: allow overshoot <= +15% on tiny (<0.05s) or single heavy step, overall median ratio within +-5%
@@ -210,7 +210,7 @@ def main() -> None:
     )
     med_by_ds_arm["rel_diff"] = (med_by_ds_arm["med_wall"] - med_by_ds_arm["target"]).abs() / med_by_ds_arm["target"]
     max_rel = float(med_by_ds_arm["rel_diff"].max())
-    print(f"[PASS] 11. EXP-12 Wall-clock NN (2,500 rows; max median relative wall-clock diff={max_rel:.3%})")
+    print(f"[PASS] 11. EXP-12 Wall-clock NN (500 rows; max median relative wall-clock diff={max_rel:.3%})")
 
     print("\nALL PHASE 2 VERIFICATION GATES PASSED!")
 

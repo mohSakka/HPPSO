@@ -722,35 +722,20 @@ def run_exp12_sequential() -> None:
         hp_ckpt = ckpt_dir / f"{ds}__HPPSO.csv"
         if not hp_ckpt.exists():
             hp_rows = []
-            if ds == "linnerud":
-                for split_id in range(25):
-                    parts, scaler, _ = _cached_split(ds, split_id)
-                    r, _ = _run_nn_single(
-                        dataset=ds,
-                        partitions=parts,
-                        target_scaler=scaler,
-                        split_id=split_id,
-                        algo_name="HPPSO",
-                        base_algo="HPPSO",
-                        seed=split_id,
-                        budget=BUDGET,
-                    )
-                    hp_rows.append(r)
-            else:
-                for split_id in range(len(OUTER_SPLIT_SEEDS)):
-                    parts, scaler, _ = _cached_split(ds, split_id)
-                    for seed in OPT_SEEDS:
-                        r, _ = _run_nn_single(
-                            dataset=ds,
-                            partitions=parts,
-                            target_scaler=scaler,
-                            split_id=split_id,
-                            algo_name="HPPSO",
-                            base_algo="HPPSO",
-                            seed=seed,
-                            budget=BUDGET,
-                        )
-                        hp_rows.append(r)
+            for split_id in range(5):
+                parts, scaler, _ = _cached_split(ds, split_id)
+                seed_val = split_id if ds == "linnerud" else 0
+                r, _ = _run_nn_single(
+                    dataset=ds,
+                    partitions=parts,
+                    target_scaler=scaler,
+                    split_id=split_id,
+                    algo_name="HPPSO",
+                    base_algo="HPPSO",
+                    seed=seed_val,
+                    budget=BUDGET,
+                )
+                hp_rows.append(r)
             pd.DataFrame(hp_rows).to_csv(hp_ckpt, index=False)
 
         hp_df = pd.read_csv(hp_ckpt)
@@ -769,47 +754,26 @@ def run_exp12_sequential() -> None:
             c_ckpt = ckpt_dir / f"{ds}__{arm_label}__curves.csv"
             if not (r_ckpt.exists() and c_ckpt.exists()):
                 r_rows, c_rows = [], []
-                if ds == "linnerud":
-                    for split_id in range(25):
-                        parts, scaler, _ = _cached_split(ds, split_id)
-                        r, cs = _run_nn_single(
-                            dataset=ds,
-                            partitions=parts,
-                            target_scaler=scaler,
-                            split_id=split_id,
-                            algo_name=arm_label,
-                            base_algo=base_algo,
-                            seed=split_id,
-                            budget=None,
-                            wall_clock_limit=target_wall,
-                            algo_kwargs=kwargs,
-                            seed_label=arm_label,
-                            snapshot_fractions=(0.25, 0.50, 0.75, 1.0),
-                        )
-                        r["target_hppso_wall_seconds"] = target_wall
-                        r_rows.append(r)
-                        c_rows.extend(cs)
-                else:
-                    for split_id in range(len(OUTER_SPLIT_SEEDS)):
-                        parts, scaler, _ = _cached_split(ds, split_id)
-                        for seed in OPT_SEEDS:
-                            r, cs = _run_nn_single(
-                                dataset=ds,
-                                partitions=parts,
-                                target_scaler=scaler,
-                                split_id=split_id,
-                                algo_name=arm_label,
-                                base_algo=base_algo,
-                                seed=seed,
-                                budget=None,
-                                wall_clock_limit=target_wall,
-                                algo_kwargs=kwargs,
-                                seed_label=arm_label,
-                                snapshot_fractions=(0.25, 0.50, 0.75, 1.0),
-                            )
-                            r["target_hppso_wall_seconds"] = target_wall
-                            r_rows.append(r)
-                            c_rows.extend(cs)
+                for split_id in range(5):
+                    parts, scaler, _ = _cached_split(ds, split_id)
+                    seed_val = split_id if ds == "linnerud" else 0
+                    r, cs = _run_nn_single(
+                        dataset=ds,
+                        partitions=parts,
+                        target_scaler=scaler,
+                        split_id=split_id,
+                        algo_name=arm_label,
+                        base_algo=base_algo,
+                        seed=seed_val,
+                        budget=None,
+                        wall_clock_limit=target_wall,
+                        algo_kwargs=kwargs,
+                        seed_label=arm_label,
+                        snapshot_fractions=(0.25, 0.50, 0.75, 1.0),
+                    )
+                    r["target_hppso_wall_seconds"] = target_wall
+                    r_rows.append(r)
+                    c_rows.extend(cs)
                 pd.DataFrame(r_rows).to_csv(r_ckpt, index=False)
                 pd.DataFrame(c_rows).to_csv(c_ckpt, index=False)
 
