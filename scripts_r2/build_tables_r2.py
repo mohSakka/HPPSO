@@ -291,6 +291,7 @@ def build_tab08() -> None:
 
 def build_tab09() -> None:
     df = pd.read_csv(STATS / "exp07_scaling_stats.csv")
+    cd_val = float(df["cd_05"].iloc[0])
     rows = []
     for regime in ("EXP-07a_FixedN100_LinearB", "EXP-07b_FixedN100_FixedB300k"):
         sub = df[df["regime"] == regime]
@@ -306,7 +307,7 @@ def build_tab09() -> None:
                 f"{fmt_fixed(r[300], 2)} & {fmt_fixed(r[600], 2)} & {fmt_fixed(r['spearman_rho_rank_vs_dim'], 3)} \\\\"
             )
     tex = wrap_table(
-        "Decoupled dimensionality scaling controls across 15 stratified functions with population held fixed at $n=100$ and \\texttt{Sep-CMA-ES} held fixed across 30D--600D (EXP-07a/b, $N=20$ paired seeds, $\\text{CD}_{0.05}=3.09$).",
+        f"Decoupled dimensionality scaling controls across 15 stratified functions with population held fixed at $n=100$ and \\texttt{{Sep-CMA-ES}} held fixed across 30D--600D (EXP-07a/b, $N=20$ paired seeds, $\\text{{CD}}_{{0.05}}={cd_val:.2f}$).",
         "tab:r2_09_scaling_controls",
         "llccccc",
         "Budget Regime & Algorithm & 30D Rank & 100D Rank & 300D Rank & 600D Rank & Spearman $\\rho$ (Rank vs. $d$)",
@@ -423,9 +424,19 @@ def build_tab13() -> None:
     write_tex("tab_r2_13_nn_wallclock.tex", tex)
 
 
+def _fmt_from_log10(log10_v: float) -> str:
+    exp10 = int(math.floor(float(log10_v) + 1e-12))
+    mant = 10.0 ** (float(log10_v) - exp10)
+    if mant >= 9.995:
+        mant = 1.0
+        exp10 += 1
+    return f"${mant:.2f}\\times 10^{{{exp10}}}$"
+
+
 def build_tab14() -> None:
     df = pd.read_csv(STATS / "r2_c14_mutation_scaling.csv")
-    piv = df.pivot(index="dimension", columns="alpha_mut", values="sci_str").sort_index()
+    df["tex_prob"] = [_fmt_from_log10(v) for v in df["log10_joint_prob"]]
+    piv = df.pivot(index="dimension", columns="alpha_mut", values="tex_prob").sort_index()
     rows = []
     for dim, r in piv.iterrows():
         rows.append(f"{int(dim)} & {r[0.05]} & {r[0.1]} & {r[0.2]} \\\\")
