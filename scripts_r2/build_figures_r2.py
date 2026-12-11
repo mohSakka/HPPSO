@@ -47,7 +47,56 @@ plt.rcParams.update(
 )
 
 
+
+# Reader-facing names are independent of the experiment identifiers stored in data.
+DISPLAY_NAMES = {'PSO_Acc2': 'PSO (T=2)', 'PSOAcc2': 'PSO (T=2)', 'PSO-Acc2': 'PSO (T=2)', 'PSO_Acc4': 'PSO (T=4)', 'HPPSO_Acc2': 'HPPSO (T=2)', 'HPPSO_Acc4': 'HPPSO (T=4)', 'PSO_Conf_Ind_Acc2': 'Individual conformity (T=2)', 'PSO_Conf_Uniform_Acc2': 'Uniform conformity (T=2)', 'PSO_Agg_Ind_Persist': 'Persistent individual inertia', 'PSO_Agg_Shared_Persist': 'Persistent shared inertia', 'PSO_Agg_Ind_PerIter': 'Resampled each iteration individual inertia', 'PSO_w065': 'Fixed inertia', 'PSO_RIW': 'PSO-RIW', 'PSO_m_Orig': 'PSO-m', 'Mut_None': 'No mutation', 'Mut_Curio_Ind': 'Individual-rate coordinate mutation', 'Mut_Coord_Fixed025': 'Fixed-rate coordinate mutation', 'Mut_Coord_SharedIter': 'Shared-rate coordinate mutation', 'Mut_Particle_MatchedScale': 'Matched-scale particle mutation', 'Mut_PSOm_Orig': 'PSO-m', 'NoOpen': 'No peer attraction', 'WorsePbest': 'Worse-peer personal best', 'BetterPbest': 'Better-peer personal best', 'AnyPbest': 'Unconditional personal best', 'RandomHalfPbest': 'Random half-rate personal best', 'RandomMatchedPbest': 'Rate-matched random personal best', 'WorseCurrent': 'Worse-peer current position', 'CSA-Orig': 'Canonical CSA', 'CSA-Mod': 'Modified CSA', 'HPPSO-Default': 'HPPSO (default)', 'legacy_div_initial': 'Initial-cost', 'minmax_01': 'Min--max', 'rank_01': 'Rank', 'exact_opt_ratio': 'Optimum-referenced', 'exp01_decoupled_T2': 'Fixed acceleration 2', 'exp01_decoupled_T4': 'Fixed acceleration 4', 'archive_08_full_factorial': 'Full factorial', 'accel_vs_PSO_Acc4': 'PSO (T=4)', 'accel_vs_PSO_Acc2': 'PSO (T=2)', 'inertia_Acc4': 'Inertia (T=4)', 'inertia_Acc2': 'Inertia (T=2)', 'mutation_vs_Curio': 'Mutation', 'openness_PSOAcc2': 'PSO (T=2)', 'openness_HPPSO': 'HPPSO', 'PSO_Agg_Ind_Persist_Acc2': 'Persistent individual inertia (T=2)', 'PSO_Agg_Ind_Persist_Acc4': 'Persistent individual inertia (T=4)', 'PSO_Agg_Shared_Persist_Acc2': 'Persistent shared inertia (T=2)', 'PSO_Agg_Shared_Persist_Acc4': 'Persistent shared inertia (T=4)', 'PSO_Agg_Ind_PerIter_Acc2': 'Resampled each iteration individual inertia (T=2)', 'PSO_Agg_Ind_PerIter_Acc4': 'Resampled each iteration individual inertia (T=4)', 'PSO_w065_Acc2': 'Fixed inertia (T=2)', 'PSO_w065_Acc4': 'Fixed inertia (T=4)', 'PSO_RIW_Acc2': 'PSO-RIW (T=2)', 'PSO_RIW_Acc4': 'PSO-RIW (T=4)', 'PSOAcc2_NoOpen': 'No peer attraction', 'PSOAcc2_WorsePbest': 'Worse-peer personal best', 'PSOAcc2_BetterPbest': 'Better-peer personal best', 'PSOAcc2_AnyPbest': 'Unconditional personal best', 'PSOAcc2_RandomHalfPbest': 'Random half-rate personal best', 'PSOAcc2_RandomMatchedPbest': 'Rate-matched random personal best', 'PSOAcc2_WorseCurrent': 'Worse-peer current position', 'HPPSO_NoOpen': 'No peer attraction', 'HPPSO_WorsePbest': 'Worse-peer personal best', 'HPPSO_BetterPbest': 'Better-peer personal best', 'HPPSO_AnyPbest': 'Unconditional personal best', 'HPPSO_RandomHalfPbest': 'Random half-rate personal best', 'HPPSO_RandomMatchedPbest': 'Rate-matched random personal best', 'HPPSO_WorseCurrent': 'Worse-peer current position', 'SHADE-FairTuned': 'SHADE (matched tuning)', 'HCLPSO-FairTuned': 'HCLPSO (matched tuning)', 'PSO-FairTuned': 'PSO (matched tuning)', 'HPPSO-FairTuned': 'HPPSO (matched tuning)', 'Adam-FairTuned': 'Adam (matched tuning)', 'Adam-Tuned-WallMatched': 'Adam (tuned)', 'Adam-Default-WallMatched': 'Adam (default)', 'MAGD-WallMatched': 'MAGD', 'PSO-WallMatched': 'PSO'}
+
+def _display_text(value: str) -> str:
+    import re
+    text = value
+    if text in DISPLAY_NAMES:
+        return DISPLAY_NAMES[text]
+    for key, label in sorted(DISPLAY_NAMES.items(), key=lambda pair: -len(pair[0])):
+        text = text.replace(key, label)
+    text = re.sub(r"\s*\(EXP-\d+[ab]?(?:/[ab])?\)", "", text)
+    text = text.replace("Legacy /|b0|", "Initial-cost normalization")
+    text = text.replace("Original Factorial (08)", "Full factorial design")
+    text = text.replace("Shift-Invariant Factorial Main Effects vs. Legacy Scale Artifact", "Sensitivity of factorial main effects to normalization")
+    text = text.replace("Fixed-T20 CEC2011", "CEC2011")
+    text = text.replace("Interior Shift Diagnostic: Origin Bias on GWO", "Final errors under two translation conventions")
+    text = text.replace("FixedBoxShift", "Translation within fixed bounds").replace("JointShift", "Joint translation")
+    text = text.replace("Action-Space Motion Entropy", "Displacement-state entropy")
+    text = text.replace("Repeated-CV NN Performance Across Tasks", "Neural-network performance under repeated validation")
+    text = text.replace("Matched-Budget Inner-CV / Disjoint Tuning", "Held-out performance after matched-budget tuning")
+    text = text.replace("1.0 (Identical T18 == T20 bug)", "1.0: equal T18 and T20 costs")
+    text = text.replace("Fixed T20 (Case 3 w/ Valve-Point)", "T20 (Case 3 with valve-point term)")
+    text = text.replace("Fixed-T20 Valve-Point Loading Impact Across K=16 Arms", "T20 valve-point term: K=16 configurations")
+    text = text.replace("Fixed T20", "T20").replace(" ds)", " datasets)")
+    text = text.replace("Firing Rate", "Activation rate")
+    return text
+
 def _save(fig: plt.Figure, stem: str) -> None:
+    from matplotlib.text import Text
+    # Fix categorical tick labels before saving; numeric axes are left unchanged.
+    for ax in fig.axes:
+        for direction in ("x", "y"):
+            labels = getattr(ax, f"get_{direction}ticklabels")()
+            before = [label.get_text() for label in labels]
+            after = [_display_text(label) for label in before]
+            if after != before:
+                ticks = getattr(ax, f"get_{direction}ticks")()
+                getattr(ax, f"set_{direction}ticks")(ticks, after)
+        for artist in ax.findobj(match=Text):
+            artist.set_text(_display_text(artist.get_text()))
+    for artist in fig.texts:
+        artist.set_text(_display_text(artist.get_text()))
+    for legend in fig.legends:
+        for artist in legend.get_texts():
+            artist.set_text(_display_text(artist.get_text()))
+    # Longer scientific names need additional panel space.
+    if stem == "fig_r2_01_mechanistic_controls":
+        fig.set_size_inches(21, 6)
+        fig.tight_layout(w_pad=2.5)
     FIGS.mkdir(parents=True, exist_ok=True)
     fig.savefig(FIGS / f"{stem}.png", dpi=300, bbox_inches="tight", pad_inches=0.08)
     fig.savefig(FIGS / f"{stem}.pdf", bbox_inches="tight", pad_inches=0.08)
@@ -139,7 +188,7 @@ def fig01_mechanistic_controls() -> None:
     axes[0].barh(p1["algorithm"], p1["median_a12"], color=cols1, edgecolor="#222222", lw=0.6)
     axes[0].axvline(0.5, color=OKABE_ITO["black"], ls="--", lw=1.0, zorder=2)
     axes[0].set_xlim(0, 1.18)
-    axes[0].set_xlabel(r"Median Vargha-Delaney $\hat{A}_{12}$ vs. $\mathrm{PSO\_Acc4}$")
+    axes[0].set_xlabel(r"Median Vargha-Delaney $\hat{A}_{12}$ vs. PSO (T=4)")
     axes[0].set_title("A. Total Acceleration & Conformity (EXP-01)")
     for y, (_, r) in enumerate(p1.iterrows()):
         axes[0].text(r["median_a12"] + 0.025, y, f"{int(r['wins_holm'])}W/{int(r['losses_holm'])}L",
@@ -166,7 +215,7 @@ def fig01_mechanistic_controls() -> None:
     axes[2].barh([a.replace("HPPSO_", "") for a in p3["algorithm"]], p3["median_a12"], color=cols3, edgecolor="#222222", lw=0.6)
     axes[2].axvline(0.5, color=OKABE_ITO["black"], ls="--", lw=1.0, zorder=2)
     axes[2].set_xlim(0, 1.18)
-    axes[2].set_xlabel(r"Median $\hat{A}_{12}$ vs. $\mathrm{WorsePbest}$ (HPPSO backbone)")
+    axes[2].set_xlabel(r"Median $\hat{A}_{12}$ vs. worse-peer personal best (HPPSO)")
     axes[2].set_title("C. Peer Selection & Firing Rate (EXP-03)")
     for y, (_, r) in enumerate(p3.iterrows()):
         axes[2].text(r["median_a12"] + 0.025, y, f"{int(r['wins_holm'])}W/{int(r['losses_holm'])}L",
