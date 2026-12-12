@@ -1,0 +1,24 @@
+{
+  "manuscript_pages": 130,
+  "changed_pdf_text_pages": [
+    39,
+    40
+  ],
+  "other_128_pages_text_identical": true,
+  "scientific_source_unchanged": true,
+  "all_208_latex_labels_and_pages_unchanged": true,
+  "manuscript_compiled": true,
+  "latex_warnings": false,
+  "global80_results_reproduced_byte_for_byte": true,
+  "response_comments": 16,
+  "response_pages": 16,
+  "new_optimization_runs": 0,
+  "rendered_pages_inspected": {
+    "manuscript": 130,
+    "response": 16,
+    "availability_full_size": [
+      39,
+      40
+    ]
+  }
+}

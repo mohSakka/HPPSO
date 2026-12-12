@@ -1,0 +1,424 @@
+\begin{thebibliography}{59}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Aote et~al.(2013)Aote, Raghuwanshi, Malik, et~al.]{aote2013brief}
+Shailendra~S Aote, MM~Raghuwanshi, Latesh Malik, et~al.
+\newblock A brief review on particle swarm optimization: limitations \& future
+  directions.
+\newblock \emph{International Journal of Computer Science Engineering (IJCSE)},
+  14\penalty0 (1):\penalty0 196--200, 2013.
+
+\bibitem[Bandaru and Deb(2016)]{bandaru2016metaheuristic}
+Sunith Bandaru and Kalyanmoy Deb.
+\newblock Metaheuristic techniques.
+\newblock In \emph{Decision sciences}, pages 709--766. CRC Press, 2016.
+
+\bibitem[Bottou et~al.(2018)Bottou, Curtis, and
+  Nocedal]{bottou2018optimization}
+L{\'e}on Bottou, Frank~E Curtis, and Jorge Nocedal.
+\newblock Optimization methods for large-scale machine learning.
+\newblock \emph{SIAM review}, 60\penalty0 (2):\penalty0 223--311, 2018.
+
+\bibitem[Chen et~al.(2015)Chen, Montgomery, and
+  Boluf{\'e}-R{\"o}hler]{chen2015measuring}
+Stephen Chen, James Montgomery, and Antonio Boluf{\'e}-R{\"o}hler.
+\newblock Measuring the curse of dimensionality and its effects on particle
+  swarm optimization and differential evolution.
+\newblock \emph{Applied Intelligence}, 42:\penalty0 514--526, 2015.
+
+\bibitem[Cheng and Jin(2015{\natexlab{a}})]{cheng2015competitive}
+Ran Cheng and Yaochu Jin.
+\newblock A competitive swarm optimizer for large scale optimization.
+\newblock \emph{IEEE Transactions on Cybernetics}, 45\penalty0 (2):\penalty0
+  191--204, 2015{\natexlab{a}}.
+\newblock \doi{10.1109/TCYB.2014.2322602}.
+
+\bibitem[Cheng and Jin(2015{\natexlab{b}})]{cheng2015social}
+Ran Cheng and Yaochu Jin.
+\newblock A social learning particle swarm optimization algorithm for scalable
+  optimization.
+\newblock \emph{Information Sciences}, 291:\penalty0 43--60,
+  2015{\natexlab{b}}.
+\newblock \doi{10.1016/j.ins.2014.08.039}.
+
+\bibitem[Clerc and Kennedy(2002)]{clerc2002particle}
+Maurice Clerc and James Kennedy.
+\newblock The particle swarm-explosion, stability, and convergence in a
+  multidimensional complex space.
+\newblock \emph{IEEE transactions on Evolutionary Computation}, 6\penalty0
+  (1):\penalty0 58--73, 2002.
+
+\bibitem[Das and Suganthan(2010)]{das2010cec}
+Swagatam Das and Ponnuthurai~Nagaratnam Suganthan.
+\newblock Problem definitions and evaluation criteria for cec 2011 competition
+  on testing evolutionary algorithms on real world optimization problems.
+\newblock Technical report, Jadavpur University and Nanyang Technological
+  University, 2010.
+\newblock URL
+  \url{https://al-roomi.org/multimedia/CEC_Database/CEC2011/CEC2011_TechnicalReport.pdf}.
+
+\bibitem[Deb(2001)]{deb2001nonlinear}
+Kalyanmoy Deb.
+\newblock Nonlinear goal programming using multi-objective genetic algorithms.
+\newblock \emph{Journal of the Operational Research Society}, 52\penalty0
+  (3):\penalty0 291--302, 2001.
+
+\bibitem[Dem{\v{s}}ar(2006)]{demvsar2006statistical}
+Janez Dem{\v{s}}ar.
+\newblock Statistical comparisons of classifiers over multiple data sets.
+\newblock \emph{Journal of Machine learning research}, 7\penalty0
+  (Jan):\penalty0 1--30, 2006.
+
+\bibitem[Eberhart and Shi(2001)]{eberhart2001tracking}
+Russell~C Eberhart and Yuhui Shi.
+\newblock Tracking and optimizing dynamic systems with particle swarms.
+\newblock In \emph{Proceedings of the 2001 congress on evolutionary computation
+  (IEEE Cat. No. 01TH8546)}, volume~1, pages 94--100. IEEE, 2001.
+
+\bibitem[Elsayed et~al.(2011)Elsayed, Sarker, and Essam]{elsayed2011ga}
+Saber~M Elsayed, Ruhul~A Sarker, and Daryl~L Essam.
+\newblock Ga with a new multi-parent crossover for solving ieee-cec2011
+  competition problems.
+\newblock In \emph{2011 IEEE congress of evolutionary computation (CEC)}, pages
+  1034--1040. IEEE, 2011.
+
+\bibitem[Engelbrecht(2010)]{engelbrecht2010heterogeneous}
+Andries~P. Engelbrecht.
+\newblock Heterogeneous particle swarm optimization.
+\newblock In \emph{Swarm Intelligence}, volume 6234 of \emph{Lecture Notes in
+  Computer Science}, pages 191--202. Springer, 2010.
+
+\bibitem[Engelbrecht et~al.(2007)]{engelbrecht2007computational}
+Andries~P Engelbrecht et~al.
+\newblock \emph{Computational intelligence: an introduction}, volume~2.
+\newblock Wiley Online Library, 2007.
+
+\bibitem[Gad(2022)]{gad2022particle}
+Ahmed~G Gad.
+\newblock Particle swarm optimization algorithm and its applications: a
+  systematic review.
+\newblock \emph{Archives of computational methods in engineering}, 29\penalty0
+  (5):\penalty0 2531--2561, 2022.
+
+\bibitem[Geng et~al.(2013)Geng, Huang, Gao, and Zhu]{geng2013selfguided}
+Huantong Geng, Yanhong Huang, Jun Gao, and Haifeng Zhu.
+\newblock A self-guided particle swarm optimization with independent dynamic
+  inertia weights setting on each particle.
+\newblock \emph{Applied Mathematics \& Information Sciences}, 7\penalty0
+  (2):\penalty0 545--552, 2013.
+\newblock URL
+  \url{https://www.naturalspublishing.com/files/published/2l7633x9vievc2.pdf}.
+
+\bibitem[Goldberg(2013)]{goldberg2013alternative}
+Lewis~R Goldberg.
+\newblock An alternative “description of personality”: The big-five factor
+  structure.
+\newblock In \emph{Personality and personality disorders}, pages 34--47.
+  Routledge, 2013.
+
+\bibitem[Higashi and Iba(2003)]{higashi2003particle}
+Natsuki Higashi and Hitoshi Iba.
+\newblock Particle swarm optimization with gaussian mutation.
+\newblock In \emph{Proceedings of the 2003 IEEE Swarm Intelligence Symposium.
+  SIS'03 (Cat. No. 03EX706)}, pages 72--79. IEEE, 2003.
+
+\bibitem[Ihsan et~al.(2021)Ihsan, Almufti, Ormani, Asaad, and
+  Marqas]{ihsan2021survey}
+Rasheed~R Ihsan, Saman~M Almufti, BM~Ormani, Renas~R Asaad, and Ridwan~B
+  Marqas.
+\newblock A survey on cat swarm optimization algorithm.
+\newblock \emph{Asian Journal of Research in Computer Science}, 10\penalty0
+  (2):\penalty0 22--32, 2021.
+
+\bibitem[Jia et~al.(2011)Jia, Zheng, Qu, and Khan]{jia2011hybrid}
+DongLi Jia, GuoXin Zheng, BoYang Qu, and Muhammad~Khurram Khan.
+\newblock A hybrid particle swarm optimization algorithm for high-dimensional
+  problems.
+\newblock \emph{Computers \& Industrial Engineering}, 61\penalty0 (4):\penalty0
+  1117--1122, 2011.
+
+\bibitem[Kennedy and Eberhart(1995)]{kennedy1995particle}
+James Kennedy and Russell Eberhart.
+\newblock Particle swarm optimization.
+\newblock In \emph{Proceedings of ICNN'95-international conference on neural
+  networks}, volume~4, pages 1942--1948. ieee, 1995.
+
+\bibitem[Kingma and Ba(2015)]{kingma2015adam}
+Diederik~P. Kingma and Jimmy Ba.
+\newblock Adam: A method for stochastic optimization.
+\newblock In \emph{International Conference on Learning Representations}, 2015.
+\newblock URL \url{https://arxiv.org/abs/1412.6980}.
+
+\bibitem[Krishnanand and Nayak(2022)]{cec2011_matlab_audit}
+K.~R. Krishnanand and Santanu~Kumar Nayak.
+\newblock {CEC2011} hydrothermal scheduling {MATLAB} source, mirrored in
+  cec2011-real-world.
+\newblock
+  \href{https://github.com/thieu1995/cec2011-real-world/tree/4e960c55ab07783eb71b114538e16dde8068d139/matlab/pro_11}{Archived
+  MATLAB source}, 2022.
+\newblock Mirror maintained by Nguyen Van Thieu. Case 1, Case 3 and domain
+  ranges inspected 11 December 2026; commit 4e960c5 (full source identifier and
+  file hashes in the evidence package).
+
+\bibitem[Liang et~al.(2006)Liang, Qin, Suganthan, and
+  Baskar]{liang2006comprehensive}
+Jing~J Liang, A~Kai Qin, Ponnuthurai~N Suganthan, and Subramanian Baskar.
+\newblock Comprehensive learning particle swarm optimizer for global
+  optimization of multimodal functions.
+\newblock \emph{IEEE transactions on evolutionary computation}, 10\penalty0
+  (3):\penalty0 281--295, 2006.
+
+\bibitem[Liu et~al.(2014)Liu, Xu, Ding, and Sun]{liu2014human}
+Hao Liu, Gang Xu, Gui-yan Ding, and Yu-bo Sun.
+\newblock Human behavior-based particle swarm optimization.
+\newblock \emph{The Scientific World Journal}, 2014\penalty0 (1):\penalty0
+  194706, 2014.
+
+\bibitem[Liu and Niu(2012)]{liu2012socialcommunication}
+Yanmin Liu and Ben Niu.
+\newblock A novel {PSO} model based on simulating human social communication
+  behavior.
+\newblock \emph{Discrete Dynamics in Nature and Society}, page 791373, 2012.
+\newblock \doi{10.1155/2012/791373}.
+
+\bibitem[Liu and Nishi(2022)]{liu2022adaptiveheterogeneous}
+Ziang Liu and Tatsushi Nishi.
+\newblock Adaptive heterogeneous particle swarm optimization with comprehensive
+  learning strategy.
+\newblock \emph{Journal of Advanced Mechanical Design, Systems, and
+  Manufacturing}, 16\penalty0 (4), 2022.
+\newblock \doi{10.1299/jamdsm.2022jamdsm0035}.
+
+\bibitem[Lynn and Suganthan(2015)]{lynn2015heterogeneous}
+Nandar Lynn and Ponnuthurai~Nagaratnam Suganthan.
+\newblock Heterogeneous comprehensive learning particle swarm optimization with
+  enhanced exploration and exploitation.
+\newblock \emph{Swarm and Evolutionary Computation}, 2015.
+\newblock \doi{10.1016/j.swevo.2015.05.002}.
+
+\bibitem[Mirjalili et~al.(2014)Mirjalili, Mirjalili, and
+  Lewis]{mirjalili2014grey}
+Seyedali Mirjalili, Seyed~Mohammad Mirjalili, and Andrew Lewis.
+\newblock Grey wolf optimizer.
+\newblock \emph{Advances in engineering software}, 69:\penalty0 46--61, 2014.
+
+\bibitem[Montes~de Oca et~al.(2009)Montes~de Oca, Pe{\~n}a, St{\"u}tzle,
+  Pinciroli, and Dorigo]{montesdeoca2009heterogeneous}
+Marco~A. Montes~de Oca, Jorge Pe{\~n}a, Thomas St{\"u}tzle, Carlo Pinciroli,
+  and Marco Dorigo.
+\newblock Heterogeneous particle swarm optimizers.
+\newblock In \emph{IEEE Congress on Evolutionary Computation}, 2009.
+\newblock URL
+  \url{https://jorgeapenas.github.io/assets/pdf/MontesdeOca2009.pdf}.
+
+\bibitem[Morales-Casta{\~n}eda et~al.(2025)Morales-Casta{\~n}eda,
+  P{\'e}rez-Cisneros, Cuevas, Zald{\'\i}var, Toski, and
+  Rodr{\'\i}guez]{morales2025analyzing}
+Bernardo Morales-Casta{\~n}eda, Marco P{\'e}rez-Cisneros, Erik Cuevas, Daniel
+  Zald{\'\i}var, Miguel Toski, and Alma Rodr{\'\i}guez.
+\newblock Analyzing metaheuristic algorithms performance and the causes of the
+  zero-bias problem: a different perspective in benchmarks.
+\newblock \emph{Evolutionary Intelligence}, 18\penalty0 (2):\penalty0 1--19,
+  2025.
+
+\bibitem[Mousavirad and Ebrahimpour-Komleh(2017)]{mousavirad2017human}
+Seyed~Jalaleddin Mousavirad and Hossein Ebrahimpour-Komleh.
+\newblock Human mental search: a new population-based metaheuristic
+  optimization algorithm.
+\newblock \emph{Applied Intelligence}, 47:\penalty0 850--887, 2017.
+
+\bibitem[Ostermeier et~al.(1994)Ostermeier, Gawelczyk, and
+  Hansen]{ostermeier1994derandomized}
+Andreas Ostermeier, Andreas Gawelczyk, and Nikolaus Hansen.
+\newblock A derandomized approach to self-adaptation of evolution strategies.
+\newblock \emph{Evolutionary Computation}, 2\penalty0 (4):\penalty0 369--380,
+  1994.
+
+\bibitem[Padhye et~al.(2012)Padhye, Deb, and Mittal]{padhye2012boundary}
+Nikhil Padhye, Kalyanmoy Deb, and Pulkit Mittal.
+\newblock Boundary handling approaches in particle swarm optimization.
+\newblock In \emph{Proceedings of Seventh International Conference on
+  Bio-Inspired Computing: Theories and Applications (BIC-TA 2012) Volume 1},
+  pages 287--298. Springer, 2012.
+
+\bibitem[Qais et~al.(2022)Qais, Hasanien, Turky, Alghuwainem,
+  Tostado-V{\'e}liz, and Jurado]{qais2022circle}
+Mohammed~H Qais, Hany~M Hasanien, Rania~A Turky, Saad Alghuwainem, Marcos
+  Tostado-V{\'e}liz, and Francisco Jurado.
+\newblock Circle search algorithm: A geometry-based metaheuristic optimization
+  algorithm.
+\newblock \emph{Mathematics}, 10\penalty0 (10):\penalty0 1626, 2022.
+
+\bibitem[Qiao et~al.(2024)Qiao, Wang, Yang, Luo, Chen, Li, and
+  Liu]{qiao2024hybrid}
+Jinwei Qiao, Guangyuan Wang, Zhi Yang, Xiaochuan Luo, Jun Chen, Kan Li, and
+  Pengbo Liu.
+\newblock A hybrid particle swarm optimization algorithm for solving
+  engineering problem.
+\newblock \emph{Scientific Reports}, 14\penalty0 (1):\penalty0 8357, 2024.
+
+\bibitem[Rao et~al.(2011)Rao, Savsani, and Vakharia]{rao2011teaching}
+R~Venkata Rao, Vimal~J Savsani, and Dipakkumar~P Vakharia.
+\newblock Teaching--learning-based optimization: a novel method for constrained
+  mechanical design optimization problems.
+\newblock \emph{Computer-aided design}, 43\penalty0 (3):\penalty0 303--315,
+  2011.
+
+\bibitem[Ratnaweera et~al.(2004)Ratnaweera, Halgamuge, and
+  Watson]{ratnaweera2004selforganizing}
+Asanga Ratnaweera, Saman~K. Halgamuge, and Harry~C. Watson.
+\newblock Self-organizing hierarchical particle swarm optimizer with
+  time-varying acceleration coefficients.
+\newblock \emph{IEEE Transactions on Evolutionary Computation}, 8\penalty0
+  (3):\penalty0 240--255, 2004.
+\newblock \doi{10.1109/TEVC.2004.826071}.
+
+\bibitem[Ros and Hansen(2008)]{ros2008simple}
+Raymond Ros and Nikolaus Hansen.
+\newblock A simple modification in cma-es achieving linear time and space
+  complexity.
+\newblock In \emph{International conference on parallel problem solving from
+  nature}, pages 296--305. Springer, 2008.
+
+\bibitem[Rudolph(1994)]{rudolph1994convergence}
+G{\"u}nter Rudolph.
+\newblock Convergence analysis of canonical genetic algorithms.
+\newblock \emph{IEEE Transactions on Neural Networks}, 5\penalty0 (1):\penalty0
+  96--101, 1994.
+
+\bibitem[Sakka and Bahrami(2024)]{sakka2024bridging}
+Mohammad Sakka and Mohammad~Reza Bahrami.
+\newblock Bridging the gap: Decision-making challenges in smart parking
+  systems.
+\newblock In \emph{2024 International Ural Conference on Electrical Power
+  Engineering (UralCon)}, pages 762--769. IEEE, 2024.
+
+\bibitem[Sakka and Bahrami(2025)]{sakka2025elegant}
+Mohammad Sakka and Mohammad~Reza Bahrami.
+\newblock An elegant multi-agent gradient descent for effective optimization in
+  neural network training and beyond.
+\newblock \emph{Applied Sciences}, 15\penalty0 (4):\penalty0 2008, 2025.
+
+\bibitem[Shaik et~al.(2024)Shaik, Reddy, Chokkanathan, Biabani, Shanmugaraja,
+  and Brabin]{shaik2024hybrid}
+Mahaboob~Basha Shaik, Kunam~Subba Reddy, K~Chokkanathan, Sardar Asad~Ali
+  Biabani, P~Shanmugaraja, and DR~Denslin Brabin.
+\newblock A hybrid particle swarm optimization and simulated annealing with
+  load balancing mechanism for resource allocation in fog-cloud environments.
+\newblock \emph{IEEE Access}, 2024.
+
+\bibitem[Shi et~al.(2022)Shi, Gong, and Zhai]{shi2022application}
+Leilei Shi, Junhui Gong, and Chunjie Zhai.
+\newblock Application of a hybrid pso-ga optimization algorithm in determining
+  pyrolysis kinetics of biomass.
+\newblock \emph{Fuel}, 323:\penalty0 124344, 2022.
+
+\bibitem[Solis and Wets(1981)]{solis1981minimization}
+Francisco~J Solis and Roger J-B Wets.
+\newblock Minimization by random search techniques.
+\newblock \emph{Mathematics of Operations Research}, 6\penalty0 (1):\penalty0
+  19--30, 1981.
+
+\bibitem[Tanabe and Fukunaga(2013)]{tanabe2013success}
+Ryoji Tanabe and Alex Fukunaga.
+\newblock Success-history based parameter adaptation for differential
+  evolution.
+\newblock In \emph{2013 IEEE congress on evolutionary computation}, pages
+  71--78. IEEE, 2013.
+
+\bibitem[Tanabe and Fukunaga(2014)]{tanabe2014lshade}
+Ryoji Tanabe and Alex~S. Fukunaga.
+\newblock Improving the search performance of {SHADE} using linear population
+  size reduction.
+\newblock In \emph{IEEE Congress on Evolutionary Computation}, 2014.
+\newblock URL \url{https://www.metahack.org/CEC2014-Tanabe-Fukunaga.pdf}.
+
+\bibitem[Turgut et~al.(2023)Turgut, Turgut, and
+  K{\i}rtepe]{turgut2023systematic}
+Oguz~Emrah Turgut, Mert~Sinan Turgut, and Erhan K{\i}rtepe.
+\newblock A systematic review of the emerging metaheuristic algorithms on
+  solving complex optimization problems.
+\newblock \emph{Neural Computing and Applications}, 35\penalty0 (19):\penalty0
+  14275--14378, 2023.
+
+\bibitem[van~den Bergh and Engelbrecht(2006)]{vandenbergh2006study}
+Frans van~den Bergh and Andries~P Engelbrecht.
+\newblock A study of particle swarm optimization particle trajectories.
+\newblock \emph{Information Sciences}, 176\penalty0 (8):\penalty0 937--971,
+  2006.
+
+\bibitem[Wang et~al.(2014)Wang, Ni, Yang, Fei, and Ye]{wang2014simple}
+Ling Wang, Haoqi Ni, Ruixin Yang, Minrui Fei, and Wei Ye.
+\newblock A simple human learning optimization algorithm.
+\newblock In \emph{Computational Intelligence, Networked Systems and Their
+  Applications: International Conference of Life System Modeling and
+  Simulation, LSMS 2014 and International Conference on Intelligent Computing
+  for Sustainable Energy and Environment, ICSEE 2014, Shanghai, China,
+  September 20-23, 2014, Proceedings, Part II}, pages 56--65. Springer, 2014.
+
+\bibitem[Wang et~al.(2017)Wang, An, Pi, Fei, and Pardalos]{wang2017diverse}
+Ling Wang, Lu~An, Jiaxing Pi, Minrui Fei, and Panos~M Pardalos.
+\newblock A diverse human learning optimization algorithm.
+\newblock \emph{Journal of Global Optimization}, 67\penalty0 (1):\penalty0
+  283--323, 2017.
+
+\bibitem[Wang et~al.(2020)Wang, Liu, Gao, Cao, Guo, and
+  Wang]{wang2020heterogeneous}
+Shengliang Wang, Genyou Liu, Ming Gao, Shilong Cao, Aizhi Guo, and Jiachen
+  Wang.
+\newblock Heterogeneous comprehensive learning and dynamic multi-swarm particle
+  swarm optimizer with two mutation operators.
+\newblock \emph{Information Sciences}, 540, 2020.
+\newblock \doi{10.1016/j.ins.2020.06.027}.
+
+\bibitem[Wang et~al.(2024)Wang, Wang, He, and Guo]{wang2024multi}
+Xujie Wang, Feng Wang, Qi~He, and Yinan Guo.
+\newblock A multi-swarm optimizer with a reinforcement learning mechanism for
+  large-scale optimization.
+\newblock \emph{Swarm and Evolutionary Computation}, 86:\penalty0 101486, 2024.
+
+\bibitem[Williams(1991)]{williams1991probability}
+David Williams.
+\newblock \emph{Probability with Martingales}.
+\newblock Cambridge University Press, 1991.
+\newblock ISBN 9780521406055.
+
+\bibitem[Yang et~al.(2023)Yang, Song, Chen, Jia, Gao, Lu, Jeon, and
+  Zhang]{yang2023random}
+Qiang Yang, Gong-Wei Song, Wei-Neng Chen, Ya-Hui Jia, Xu-Dong Gao, Zhen-Yu Lu,
+  Sang-Woon Jeon, and Jun Zhang.
+\newblock Random contrastive interaction for particle swarm optimization in
+  high-dimensional environment.
+\newblock \emph{IEEE Transactions on Evolutionary Computation}, 2023.
+
+\bibitem[Yang(2010)]{yang2010nature}
+Xin-She Yang.
+\newblock \emph{Nature-inspired metaheuristic algorithms}.
+\newblock Luniver press, 2010.
+
+\bibitem[Yu et~al.(2026)Yu, Gao, Zhang, Jiang, and Cheng]{yu2026autopso}
+Xinmeng Yu, Jiaxin Gao, Jianguo Zhang, Dongmei Jiang, and Ran Cheng.
+\newblock {AutoPSO}: A meta-framework for automated particle swarm
+  optimization.
+\newblock arXiv:2608.07539v4, 2026.
+\newblock URL \url{https://arxiv.org/abs/2608.07539v4}.
+
+\bibitem[Zhan et~al.(2009)Zhan, Zhang, Li, and Chung]{zhan2009adaptive}
+Zhi-Hui Zhan, Jun Zhang, Yun Li, and Henry Shu-Hung Chung.
+\newblock Adaptive particle swarm optimization.
+\newblock \emph{IEEE Transactions on Systems, Man, and Cybernetics, Part B},
+  39\penalty0 (6):\penalty0 1362--1381, 2009.
+\newblock \doi{10.1109/TSMCB.2009.2015956}.
+
+\bibitem[Zhang et~al.(2015)Zhang, Wang, and Ji]{zhang2015comprehensive}
+Yudong Zhang, Shuihua Wang, and Genlin Ji.
+\newblock A comprehensive survey on particle swarm optimization algorithm and
+  its applications.
+\newblock \emph{Mathematical problems in engineering}, 2015\penalty0
+  (1):\penalty0 931256, 2015.
+
+\end{thebibliography}

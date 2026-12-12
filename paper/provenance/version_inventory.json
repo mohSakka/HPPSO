@@ -1,0 +1,1633 @@
+{
+  "selection_rule": "Most recently modified manuscript PDF, excluding responses, graphical abstracts and figure assets",
+  "selected": "output/scientific_reports_minor_corrected/HPPSO_Scientific_Reports.pdf",
+  "selected_sha256": "6977a17481657e75f4d70fb8343356e0b01fc55b5474b9e0a4b53c5b0242749a",
+  "selected_modified_local": "2026-12-12T00:23:06+03:00",
+  "pdf_inventory": [
+    {
+      "path": "output/scientific_reports_minor_corrected/Response_to_Reviewer_2_Updated.pdf",
+      "modified": 1797063613.3441424,
+      "bytes": 102875
+    },
+    {
+      "path": "output/scientific_reports_minor_corrected/HPPSO_Graphical_Abstract_Infographic_16x9.pdf",
+      "modified": 1797063279.2537835,
+      "bytes": 4723638
+    },
+    {
+      "path": "output/scientific_reports_minor_corrected/HPPSO_Graphical_Abstract.pdf",
+      "modified": 1797062457.2964704,
+      "bytes": 76422
+    },
+    {
+      "path": "output/scientific_reports_minor_corrected/HPPSO_Scientific_Reports.pdf",
+      "modified": 1797024186.3731172,
+      "bytes": 4783694
+    },
+    {
+      "path": "tmp/srep_minor_final/HPPSO_Final_Manuscript.pdf",
+      "modified": 1797024164.7635975,
+      "bytes": 4783694
+    },
+    {
+      "path": "output/scientific_reports_revised/HPPSO_Scientific_Reports.pdf",
+      "modified": 1797023641.027258,
+      "bytes": 4782947
+    },
+    {
+      "path": "tmp/srep_three_points_build/HPPSO_Final_Manuscript.pdf",
+      "modified": 1797023625.1616642,
+      "bytes": 4782947
+    },
+    {
+      "path": "output/revision_published_final/Reviewer_2_Compliance_Audit.pdf",
+      "modified": 1797022486.872269,
+      "bytes": 7974
+    },
+    {
+      "path": "output/revision_published_final/Response_to_Reviewer_2_Final.pdf",
+      "modified": 1797022486.864689,
+      "bytes": 27710
+    },
+    {
+      "path": "output/revision_published_final/HPPSO_Final_Manuscript_Highlighted.pdf",
+      "modified": 1797021055.2361894,
+      "bytes": 4881361
+    },
+    {
+      "path": "output/revision_published_final/HPPSO_Final_Manuscript.pdf",
+      "modified": 1797021013.7968507,
+      "bytes": 4782622
+    },
+    {
+      "path": "output/revision_published_final/manuscript/backup.pdf",
+      "modified": 1797021013.7968507,
+      "bytes": 4782622
+    },
+    {
+      "path": "output/revision_submission_ready_v2/Reviewer_2_Compliance_Audit.pdf",
+      "modified": 1797006431.037125,
+      "bytes": 8124
+    },
+    {
+      "path": "output/revision_submission_ready_v2/Response_to_Reviewer_2_Final.pdf",
+      "modified": 1797006431.0215502,
+      "bytes": 27396
+    },
+    {
+      "path": "output/revision_submission_ready_v2/HPPSO_Final_Manuscript_Highlighted.pdf",
+      "modified": 1797006425.1405425,
+      "bytes": 4879010
+    },
+    {
+      "path": "output/revision_submission_ready_v2/HPPSO_Final_Manuscript.pdf",
+      "modified": 1797006422.042709,
+      "bytes": 4782212
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/backup.pdf",
+      "modified": 1797006422.042709,
+      "bytes": 4782212
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/HPPSO_Final_Manuscript.pdf",
+      "modified": 1797005606.2337112,
+      "bytes": 4780476
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/revision_2026-12-11/runtime_trajectories.pdf",
+      "modified": 1797005596.6903331,
+      "bytes": 85116
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/r2_figures/fig_r2_03_diversity_fair.pdf",
+      "modified": 1797005596.6674745,
+      "bytes": 20926
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/r2_figures/fig_r2_04_cd_math_and_cec2011.pdf",
+      "modified": 1797005596.6674745,
+      "bytes": 37812
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/r2_figures/fig_r2_05_scaling_controls.pdf",
+      "modified": 1797005596.6674745,
+      "bytes": 35112
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/r2_figures/fig_r2_06_multi_instance_and_shift.pdf",
+      "modified": 1797005596.6674745,
+      "bytes": 33585
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/r2_figures/fig_r2_07_nn_cv_and_tuning.pdf",
+      "modified": 1797005596.6674745,
+      "bytes": 23445
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/r2_figures/fig_r2_08_nn_wallclock.pdf",
+      "modified": 1797005596.6674745,
+      "bytes": 25082
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/r2_figures/fig_r2_09_t18_t20_audit.pdf",
+      "modified": 1797005596.6674745,
+      "bytes": 37768
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/compressed_figures/peer_distance_and_coverage.pdf",
+      "modified": 1797005596.661705,
+      "bytes": 36293
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/r2_figures/fig_r2_01_mechanistic_controls.pdf",
+      "modified": 1797005596.661705,
+      "bytes": 42630
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/r2_figures/fig_r2_02_factorial_sensitivity.pdf",
+      "modified": 1797005596.661705,
+      "bytes": 30933
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/compressed_figures/coordinatewise_results/compact_convergence_06.pdf",
+      "modified": 1797005596.661705,
+      "bytes": 121606
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/compressed_figures/coordinatewise_results/compact_convergence_07.pdf",
+      "modified": 1797005596.661705,
+      "bytes": 137730
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/compressed_figures/coordinatewise_results/compact_convergence_08.pdf",
+      "modified": 1797005596.661705,
+      "bytes": 133510
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/compressed_figures/coordinatewise_results/compact_convergence_09.pdf",
+      "modified": 1797005596.661705,
+      "bytes": 131147
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/compressed_figures/coordinatewise_results/compact_convergence_10.pdf",
+      "modified": 1797005596.661705,
+      "bytes": 119971
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/compressed_figures/coordinatewise_results/rank_by_dimension.pdf",
+      "modified": 1797005596.661705,
+      "bytes": 16761
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/compressed_figures/coordinatewise_results/representative_convergence.pdf",
+      "modified": 1797005596.661705,
+      "bytes": 197765
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/compressed_figures/coordinatewise_results/compact_convergence_05.pdf",
+      "modified": 1797005596.6611023,
+      "bytes": 145038
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/compressed_figures/coordinatewise_results/compact_convergence_02.pdf",
+      "modified": 1797005596.6590927,
+      "bytes": 145214
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/compressed_figures/coordinatewise_results/compact_convergence_03.pdf",
+      "modified": 1797005596.6590927,
+      "bytes": 92760
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/compressed_figures/coordinatewise_results/compact_convergence_04.pdf",
+      "modified": 1797005596.6590927,
+      "bytes": 137220
+    },
+    {
+      "path": "output/revision_submission_ready/source_build_check/compressed_figures/coordinatewise_results/compact_convergence_01.pdf",
+      "modified": 1797005596.6529107,
+      "bytes": 104481
+    },
+    {
+      "path": "output/revision_submission_ready/HPPSO_Final_Manuscript_Highlighted.pdf",
+      "modified": 1797005413.2376575,
+      "bytes": 4876606
+    },
+    {
+      "path": "output/revision_submission_ready/Reviewer_2_Compliance_Audit.pdf",
+      "modified": 1797005372.1025145,
+      "bytes": 7888
+    },
+    {
+      "path": "output/revision_submission_ready/Response_to_Reviewer_2_Final.pdf",
+      "modified": 1797005372.0915458,
+      "bytes": 26630
+    },
+    {
+      "path": "output/revision_submission_ready/HPPSO_Final_Manuscript.pdf",
+      "modified": 1796992075.149273,
+      "bytes": 4780475
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/backup.pdf",
+      "modified": 1796992075.149273,
+      "bytes": 4780475
+    },
+    {
+      "path": "output/revision_published_final/manuscript/r2_figures/fig_r2_01_mechanistic_controls.pdf",
+      "modified": 1796992014.513552,
+      "bytes": 42630
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/r2_figures/fig_r2_01_mechanistic_controls.pdf",
+      "modified": 1796992014.513552,
+      "bytes": 42630
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/r2_figures/fig_r2_01_mechanistic_controls.pdf",
+      "modified": 1796992014.513552,
+      "bytes": 42630
+    },
+    {
+      "path": "tmp/srep_minor_final/r2_figures/fig_r2_01_mechanistic_controls.pdf",
+      "modified": 1796992014.0,
+      "bytes": 42630
+    },
+    {
+      "path": "tmp/srep_three_points_build/r2_figures/fig_r2_01_mechanistic_controls.pdf",
+      "modified": 1796992014.0,
+      "bytes": 42630
+    },
+    {
+      "path": "tmp/submission_deps/matplotlib/mpl-data/images/zoom_to_rect.pdf",
+      "modified": 1796991712.0586483,
+      "bytes": 1609
+    },
+    {
+      "path": "tmp/submission_deps/matplotlib/mpl-data/images/subplots.pdf",
+      "modified": 1796991712.0572267,
+      "bytes": 1714
+    },
+    {
+      "path": "tmp/submission_deps/matplotlib/mpl-data/images/qt4_editor_options.pdf",
+      "modified": 1796991712.0562248,
+      "bytes": 1568
+    },
+    {
+      "path": "tmp/submission_deps/matplotlib/mpl-data/images/move.pdf",
+      "modified": 1796991712.0542252,
+      "bytes": 1867
+    },
+    {
+      "path": "tmp/submission_deps/matplotlib/mpl-data/images/matplotlib.pdf",
+      "modified": 1796991712.0532267,
+      "bytes": 22852
+    },
+    {
+      "path": "tmp/submission_deps/matplotlib/mpl-data/images/home.pdf",
+      "modified": 1796991712.051152,
+      "bytes": 1737
+    },
+    {
+      "path": "tmp/submission_deps/matplotlib/mpl-data/images/help.pdf",
+      "modified": 1796991712.0501523,
+      "bytes": 1813
+    },
+    {
+      "path": "tmp/submission_deps/matplotlib/mpl-data/images/hand.pdf",
+      "modified": 1796991712.048152,
+      "bytes": 4172
+    },
+    {
+      "path": "tmp/submission_deps/matplotlib/mpl-data/images/forward.pdf",
+      "modified": 1796991712.0471573,
+      "bytes": 1630
+    },
+    {
+      "path": "tmp/submission_deps/matplotlib/mpl-data/images/filesave.pdf",
+      "modified": 1796991712.0459507,
+      "bytes": 1734
+    },
+    {
+      "path": "tmp/submission_deps/matplotlib/mpl-data/images/back.pdf",
+      "modified": 1796991712.0422068,
+      "bytes": 1623
+    },
+    {
+      "path": "output/revision_final/Graphical_Abstract_Revised.pdf",
+      "modified": 1796990047.5311022,
+      "bytes": 2772231
+    },
+    {
+      "path": "output/revision_published_final/Graphical_Abstract_Final.pdf",
+      "modified": 1796990047.5311022,
+      "bytes": 2772231
+    },
+    {
+      "path": "output/revision_submission_ready/Graphical_Abstract_Final.pdf",
+      "modified": 1796990047.5311022,
+      "bytes": 2772231
+    },
+    {
+      "path": "output/revision_submission_ready_v2/Graphical_Abstract_Final.pdf",
+      "modified": 1796990047.5311022,
+      "bytes": 2772231
+    },
+    {
+      "path": "output/revision_final/Response_to_Reviewer_2.pdf",
+      "modified": 1796990046.9502351,
+      "bytes": 25569
+    },
+    {
+      "path": "output/revision_final/HPPSO_Revised_Manuscript.pdf",
+      "modified": 1796990029.1112292,
+      "bytes": 4759965
+    },
+    {
+      "path": "output/revision_final/manuscript/backup.pdf",
+      "modified": 1796990029.1112292,
+      "bytes": 4759965
+    },
+    {
+      "path": "output/pdf/HPPSO_Reviewer_2_audit.pdf",
+      "modified": 1796987336.953597,
+      "bytes": 93111
+    },
+    {
+      "path": "output/handoff_revision/HPPSO_Reviewer_2_audit.pdf",
+      "modified": 1796987336.0,
+      "bytes": 93111
+    },
+    {
+      "path": "manuscript_r2/backup_main.pdf",
+      "modified": 1796985674.8373158,
+      "bytes": 1172341
+    },
+    {
+      "path": "manuscript_r2/backup.pdf",
+      "modified": 1796952718.0744288,
+      "bytes": 5005341
+    },
+    {
+      "path": "publication_2026-12-11/backup.pdf",
+      "modified": 1796952718.0744288,
+      "bytes": 5005341
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/backup.pdf",
+      "modified": 1796952718.0,
+      "bytes": 5005341
+    },
+    {
+      "path": "manuscript_r2/revision_2026-12-11/runtime_trajectories.pdf",
+      "modified": 1796940809.6133554,
+      "bytes": 85116
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/revision_2026-12-11/runtime_trajectories.pdf",
+      "modified": 1796940808.0,
+      "bytes": 85116
+    },
+    {
+      "path": "output/revision_final/manuscript/revision_2026-12-11/runtime_trajectories.pdf",
+      "modified": 1796940808.0,
+      "bytes": 85116
+    },
+    {
+      "path": "output/revision_published_final/manuscript/revision_2026-12-11/runtime_trajectories.pdf",
+      "modified": 1796940808.0,
+      "bytes": 85116
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/revision_2026-12-11/runtime_trajectories.pdf",
+      "modified": 1796940808.0,
+      "bytes": 85116
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/revision_2026-12-11/runtime_trajectories.pdf",
+      "modified": 1796940808.0,
+      "bytes": 85116
+    },
+    {
+      "path": "tmp/srep_minor_final/revision_2026-12-11/runtime_trajectories.pdf",
+      "modified": 1796940808.0,
+      "bytes": 85116
+    },
+    {
+      "path": "tmp/srep_three_points_build/revision_2026-12-11/runtime_trajectories.pdf",
+      "modified": 1796940808.0,
+      "bytes": 85116
+    },
+    {
+      "path": "Reviewer 2 (1).pdf",
+      "modified": 1796935979.2791722,
+      "bytes": 96059
+    },
+    {
+      "path": "output/handoff_revision/Reviewer 2 (1).pdf",
+      "modified": 1796935978.0,
+      "bytes": 96059
+    },
+    {
+      "path": "manuscript_r2/revision_2026-12-11/originals/backup.pdf",
+      "modified": 1796933248.0979862,
+      "bytes": 4874568
+    },
+    {
+      "path": "manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_10.pdf",
+      "modified": 1796933171.343431,
+      "bytes": 119971
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_10.pdf",
+      "modified": 1796933170.0,
+      "bytes": 119971
+    },
+    {
+      "path": "output/revision_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_10.pdf",
+      "modified": 1796933170.0,
+      "bytes": 119971
+    },
+    {
+      "path": "output/revision_published_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_10.pdf",
+      "modified": 1796933170.0,
+      "bytes": 119971
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/compressed_figures/coordinatewise_results/compact_convergence_10.pdf",
+      "modified": 1796933170.0,
+      "bytes": 119971
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/compressed_figures/coordinatewise_results/compact_convergence_10.pdf",
+      "modified": 1796933170.0,
+      "bytes": 119971
+    },
+    {
+      "path": "tmp/srep_minor_final/compressed_figures/coordinatewise_results/compact_convergence_10.pdf",
+      "modified": 1796933170.0,
+      "bytes": 119971
+    },
+    {
+      "path": "tmp/srep_three_points_build/compressed_figures/coordinatewise_results/compact_convergence_10.pdf",
+      "modified": 1796933170.0,
+      "bytes": 119971
+    },
+    {
+      "path": "manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_09.pdf",
+      "modified": 1796933166.233535,
+      "bytes": 131147
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_09.pdf",
+      "modified": 1796933166.0,
+      "bytes": 131147
+    },
+    {
+      "path": "output/revision_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_09.pdf",
+      "modified": 1796933166.0,
+      "bytes": 131147
+    },
+    {
+      "path": "output/revision_published_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_09.pdf",
+      "modified": 1796933166.0,
+      "bytes": 131147
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/compressed_figures/coordinatewise_results/compact_convergence_09.pdf",
+      "modified": 1796933166.0,
+      "bytes": 131147
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/compressed_figures/coordinatewise_results/compact_convergence_09.pdf",
+      "modified": 1796933166.0,
+      "bytes": 131147
+    },
+    {
+      "path": "tmp/srep_minor_final/compressed_figures/coordinatewise_results/compact_convergence_09.pdf",
+      "modified": 1796933166.0,
+      "bytes": 131147
+    },
+    {
+      "path": "tmp/srep_three_points_build/compressed_figures/coordinatewise_results/compact_convergence_09.pdf",
+      "modified": 1796933166.0,
+      "bytes": 131147
+    },
+    {
+      "path": "manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_08.pdf",
+      "modified": 1796933159.9255438,
+      "bytes": 133510
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_08.pdf",
+      "modified": 1796933158.0,
+      "bytes": 133510
+    },
+    {
+      "path": "output/revision_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_08.pdf",
+      "modified": 1796933158.0,
+      "bytes": 133510
+    },
+    {
+      "path": "output/revision_published_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_08.pdf",
+      "modified": 1796933158.0,
+      "bytes": 133510
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/compressed_figures/coordinatewise_results/compact_convergence_08.pdf",
+      "modified": 1796933158.0,
+      "bytes": 133510
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/compressed_figures/coordinatewise_results/compact_convergence_08.pdf",
+      "modified": 1796933158.0,
+      "bytes": 133510
+    },
+    {
+      "path": "tmp/srep_minor_final/compressed_figures/coordinatewise_results/compact_convergence_08.pdf",
+      "modified": 1796933158.0,
+      "bytes": 133510
+    },
+    {
+      "path": "tmp/srep_three_points_build/compressed_figures/coordinatewise_results/compact_convergence_08.pdf",
+      "modified": 1796933158.0,
+      "bytes": 133510
+    },
+    {
+      "path": "manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_07.pdf",
+      "modified": 1796933154.4783254,
+      "bytes": 137730
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_07.pdf",
+      "modified": 1796933154.0,
+      "bytes": 137730
+    },
+    {
+      "path": "output/revision_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_07.pdf",
+      "modified": 1796933154.0,
+      "bytes": 137730
+    },
+    {
+      "path": "output/revision_published_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_07.pdf",
+      "modified": 1796933154.0,
+      "bytes": 137730
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/compressed_figures/coordinatewise_results/compact_convergence_07.pdf",
+      "modified": 1796933154.0,
+      "bytes": 137730
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/compressed_figures/coordinatewise_results/compact_convergence_07.pdf",
+      "modified": 1796933154.0,
+      "bytes": 137730
+    },
+    {
+      "path": "tmp/srep_minor_final/compressed_figures/coordinatewise_results/compact_convergence_07.pdf",
+      "modified": 1796933154.0,
+      "bytes": 137730
+    },
+    {
+      "path": "tmp/srep_three_points_build/compressed_figures/coordinatewise_results/compact_convergence_07.pdf",
+      "modified": 1796933154.0,
+      "bytes": 137730
+    },
+    {
+      "path": "manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_06.pdf",
+      "modified": 1796933147.6835306,
+      "bytes": 121606
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_06.pdf",
+      "modified": 1796933146.0,
+      "bytes": 121606
+    },
+    {
+      "path": "output/revision_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_06.pdf",
+      "modified": 1796933146.0,
+      "bytes": 121606
+    },
+    {
+      "path": "output/revision_published_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_06.pdf",
+      "modified": 1796933146.0,
+      "bytes": 121606
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/compressed_figures/coordinatewise_results/compact_convergence_06.pdf",
+      "modified": 1796933146.0,
+      "bytes": 121606
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/compressed_figures/coordinatewise_results/compact_convergence_06.pdf",
+      "modified": 1796933146.0,
+      "bytes": 121606
+    },
+    {
+      "path": "tmp/srep_minor_final/compressed_figures/coordinatewise_results/compact_convergence_06.pdf",
+      "modified": 1796933146.0,
+      "bytes": 121606
+    },
+    {
+      "path": "tmp/srep_three_points_build/compressed_figures/coordinatewise_results/compact_convergence_06.pdf",
+      "modified": 1796933146.0,
+      "bytes": 121606
+    },
+    {
+      "path": "manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_05.pdf",
+      "modified": 1796933141.9091833,
+      "bytes": 145038
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_05.pdf",
+      "modified": 1796933140.0,
+      "bytes": 145038
+    },
+    {
+      "path": "output/revision_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_05.pdf",
+      "modified": 1796933140.0,
+      "bytes": 145038
+    },
+    {
+      "path": "output/revision_published_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_05.pdf",
+      "modified": 1796933140.0,
+      "bytes": 145038
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/compressed_figures/coordinatewise_results/compact_convergence_05.pdf",
+      "modified": 1796933140.0,
+      "bytes": 145038
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/compressed_figures/coordinatewise_results/compact_convergence_05.pdf",
+      "modified": 1796933140.0,
+      "bytes": 145038
+    },
+    {
+      "path": "tmp/srep_minor_final/compressed_figures/coordinatewise_results/compact_convergence_05.pdf",
+      "modified": 1796933140.0,
+      "bytes": 145038
+    },
+    {
+      "path": "tmp/srep_three_points_build/compressed_figures/coordinatewise_results/compact_convergence_05.pdf",
+      "modified": 1796933140.0,
+      "bytes": 145038
+    },
+    {
+      "path": "manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_04.pdf",
+      "modified": 1796933136.58487,
+      "bytes": 137220
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_04.pdf",
+      "modified": 1796933136.0,
+      "bytes": 137220
+    },
+    {
+      "path": "output/revision_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_04.pdf",
+      "modified": 1796933136.0,
+      "bytes": 137220
+    },
+    {
+      "path": "output/revision_published_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_04.pdf",
+      "modified": 1796933136.0,
+      "bytes": 137220
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/compressed_figures/coordinatewise_results/compact_convergence_04.pdf",
+      "modified": 1796933136.0,
+      "bytes": 137220
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/compressed_figures/coordinatewise_results/compact_convergence_04.pdf",
+      "modified": 1796933136.0,
+      "bytes": 137220
+    },
+    {
+      "path": "tmp/srep_minor_final/compressed_figures/coordinatewise_results/compact_convergence_04.pdf",
+      "modified": 1796933136.0,
+      "bytes": 137220
+    },
+    {
+      "path": "tmp/srep_three_points_build/compressed_figures/coordinatewise_results/compact_convergence_04.pdf",
+      "modified": 1796933136.0,
+      "bytes": 137220
+    },
+    {
+      "path": "manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_03.pdf",
+      "modified": 1796933131.3158567,
+      "bytes": 92760
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_03.pdf",
+      "modified": 1796933130.0,
+      "bytes": 92760
+    },
+    {
+      "path": "output/revision_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_03.pdf",
+      "modified": 1796933130.0,
+      "bytes": 92760
+    },
+    {
+      "path": "output/revision_published_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_03.pdf",
+      "modified": 1796933130.0,
+      "bytes": 92760
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/compressed_figures/coordinatewise_results/compact_convergence_03.pdf",
+      "modified": 1796933130.0,
+      "bytes": 92760
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/compressed_figures/coordinatewise_results/compact_convergence_03.pdf",
+      "modified": 1796933130.0,
+      "bytes": 92760
+    },
+    {
+      "path": "tmp/srep_minor_final/compressed_figures/coordinatewise_results/compact_convergence_03.pdf",
+      "modified": 1796933130.0,
+      "bytes": 92760
+    },
+    {
+      "path": "tmp/srep_three_points_build/compressed_figures/coordinatewise_results/compact_convergence_03.pdf",
+      "modified": 1796933130.0,
+      "bytes": 92760
+    },
+    {
+      "path": "manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_02.pdf",
+      "modified": 1796933125.9808466,
+      "bytes": 145214
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_02.pdf",
+      "modified": 1796933124.0,
+      "bytes": 145214
+    },
+    {
+      "path": "output/revision_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_02.pdf",
+      "modified": 1796933124.0,
+      "bytes": 145214
+    },
+    {
+      "path": "output/revision_published_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_02.pdf",
+      "modified": 1796933124.0,
+      "bytes": 145214
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/compressed_figures/coordinatewise_results/compact_convergence_02.pdf",
+      "modified": 1796933124.0,
+      "bytes": 145214
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/compressed_figures/coordinatewise_results/compact_convergence_02.pdf",
+      "modified": 1796933124.0,
+      "bytes": 145214
+    },
+    {
+      "path": "tmp/srep_minor_final/compressed_figures/coordinatewise_results/compact_convergence_02.pdf",
+      "modified": 1796933124.0,
+      "bytes": 145214
+    },
+    {
+      "path": "tmp/srep_three_points_build/compressed_figures/coordinatewise_results/compact_convergence_02.pdf",
+      "modified": 1796933124.0,
+      "bytes": 145214
+    },
+    {
+      "path": "manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_01.pdf",
+      "modified": 1796933120.711987,
+      "bytes": 104481
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/compressed_figures/coordinatewise_results/compact_convergence_01.pdf",
+      "modified": 1796933120.0,
+      "bytes": 104481
+    },
+    {
+      "path": "output/revision_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_01.pdf",
+      "modified": 1796933120.0,
+      "bytes": 104481
+    },
+    {
+      "path": "output/revision_published_final/manuscript/compressed_figures/coordinatewise_results/compact_convergence_01.pdf",
+      "modified": 1796933120.0,
+      "bytes": 104481
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/compressed_figures/coordinatewise_results/compact_convergence_01.pdf",
+      "modified": 1796933120.0,
+      "bytes": 104481
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/compressed_figures/coordinatewise_results/compact_convergence_01.pdf",
+      "modified": 1796933120.0,
+      "bytes": 104481
+    },
+    {
+      "path": "tmp/srep_minor_final/compressed_figures/coordinatewise_results/compact_convergence_01.pdf",
+      "modified": 1796933120.0,
+      "bytes": 104481
+    },
+    {
+      "path": "tmp/srep_three_points_build/compressed_figures/coordinatewise_results/compact_convergence_01.pdf",
+      "modified": 1796933120.0,
+      "bytes": 104481
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/pre_compression.pdf",
+      "modified": 1796932450.4714372,
+      "bytes": 11759270
+    },
+    {
+      "path": "manuscript_r2/r2_figures/fig_r2_03_diversity_fair.pdf",
+      "modified": 1796931689.325127,
+      "bytes": 20926
+    },
+    {
+      "path": "manuscript_r2/r2_figures/fig_r2_08_nn_wallclock.pdf",
+      "modified": 1796931688.99482,
+      "bytes": 25082
+    },
+    {
+      "path": "manuscript_r2/r2_figures/fig_r2_07_nn_cv_and_tuning.pdf",
+      "modified": 1796931688.7728033,
+      "bytes": 23445
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/r2_figures/fig_r2_03_diversity_fair.pdf",
+      "modified": 1796931688.0,
+      "bytes": 20926
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/r2_figures/fig_r2_07_nn_cv_and_tuning.pdf",
+      "modified": 1796931688.0,
+      "bytes": 23445
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/r2_figures/fig_r2_08_nn_wallclock.pdf",
+      "modified": 1796931688.0,
+      "bytes": 25082
+    },
+    {
+      "path": "output/revision_final/manuscript/r2_figures/fig_r2_03_diversity_fair.pdf",
+      "modified": 1796931688.0,
+      "bytes": 20926
+    },
+    {
+      "path": "output/revision_final/manuscript/r2_figures/fig_r2_07_nn_cv_and_tuning.pdf",
+      "modified": 1796931688.0,
+      "bytes": 23445
+    },
+    {
+      "path": "output/revision_final/manuscript/r2_figures/fig_r2_08_nn_wallclock.pdf",
+      "modified": 1796931688.0,
+      "bytes": 25082
+    },
+    {
+      "path": "output/revision_published_final/manuscript/r2_figures/fig_r2_03_diversity_fair.pdf",
+      "modified": 1796931688.0,
+      "bytes": 20926
+    },
+    {
+      "path": "output/revision_published_final/manuscript/r2_figures/fig_r2_07_nn_cv_and_tuning.pdf",
+      "modified": 1796931688.0,
+      "bytes": 23445
+    },
+    {
+      "path": "output/revision_published_final/manuscript/r2_figures/fig_r2_08_nn_wallclock.pdf",
+      "modified": 1796931688.0,
+      "bytes": 25082
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/r2_figures/fig_r2_03_diversity_fair.pdf",
+      "modified": 1796931688.0,
+      "bytes": 20926
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/r2_figures/fig_r2_07_nn_cv_and_tuning.pdf",
+      "modified": 1796931688.0,
+      "bytes": 23445
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/r2_figures/fig_r2_08_nn_wallclock.pdf",
+      "modified": 1796931688.0,
+      "bytes": 25082
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/r2_figures/fig_r2_03_diversity_fair.pdf",
+      "modified": 1796931688.0,
+      "bytes": 20926
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/r2_figures/fig_r2_07_nn_cv_and_tuning.pdf",
+      "modified": 1796931688.0,
+      "bytes": 23445
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/r2_figures/fig_r2_08_nn_wallclock.pdf",
+      "modified": 1796931688.0,
+      "bytes": 25082
+    },
+    {
+      "path": "tmp/srep_minor_final/r2_figures/fig_r2_03_diversity_fair.pdf",
+      "modified": 1796931688.0,
+      "bytes": 20926
+    },
+    {
+      "path": "tmp/srep_minor_final/r2_figures/fig_r2_07_nn_cv_and_tuning.pdf",
+      "modified": 1796931688.0,
+      "bytes": 23445
+    },
+    {
+      "path": "tmp/srep_minor_final/r2_figures/fig_r2_08_nn_wallclock.pdf",
+      "modified": 1796931688.0,
+      "bytes": 25082
+    },
+    {
+      "path": "tmp/srep_three_points_build/r2_figures/fig_r2_03_diversity_fair.pdf",
+      "modified": 1796931688.0,
+      "bytes": 20926
+    },
+    {
+      "path": "tmp/srep_three_points_build/r2_figures/fig_r2_07_nn_cv_and_tuning.pdf",
+      "modified": 1796931688.0,
+      "bytes": 23445
+    },
+    {
+      "path": "tmp/srep_three_points_build/r2_figures/fig_r2_08_nn_wallclock.pdf",
+      "modified": 1796931688.0,
+      "bytes": 25082
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/time.pdf",
+      "modified": 1796930993.7306695,
+      "bytes": 16750
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/dimensions.pdf",
+      "modified": 1796930993.5999463,
+      "bytes": 18732
+    },
+    {
+      "path": "Revision/manuscript.pdf",
+      "modified": 1796869756.0703764,
+      "bytes": 385379
+    },
+    {
+      "path": "Revision/supplement.pdf",
+      "modified": 1796869755.251612,
+      "bytes": 497163
+    },
+    {
+      "path": "Revision/time.pdf",
+      "modified": 1796869398.2805395,
+      "bytes": 16750
+    },
+    {
+      "path": "Revision/dimensions.pdf",
+      "modified": 1796869398.0534227,
+      "bytes": 18732
+    },
+    {
+      "path": "manuscript_r2/backup_lightweight.pdf",
+      "modified": 1796822189.7422304,
+      "bytes": 4786332
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/backup.pdf",
+      "modified": 1796822189.7422304,
+      "bytes": 4786332
+    },
+    {
+      "path": "editorial_stage2/light_assets/figure9.pdf",
+      "modified": 1796822012.4155104,
+      "bytes": 683187
+    },
+    {
+      "path": "editorial_stage2/light_assets/figure8.pdf",
+      "modified": 1796822011.7614782,
+      "bytes": 750693
+    },
+    {
+      "path": "editorial_stage2/light_assets/figure7.pdf",
+      "modified": 1796822011.1255217,
+      "bytes": 703385
+    },
+    {
+      "path": "editorial_stage2/light_assets/figure6.pdf",
+      "modified": 1796822010.4942737,
+      "bytes": 673823
+    },
+    {
+      "path": "editorial_stage2/light_assets/figure5.pdf",
+      "modified": 1796822009.8888493,
+      "bytes": 724232
+    },
+    {
+      "path": "editorial_stage2/light_assets/figure4.pdf",
+      "modified": 1796822009.237631,
+      "bytes": 723216
+    },
+    {
+      "path": "editorial_stage2/light_assets/figure3.pdf",
+      "modified": 1796822008.5969386,
+      "bytes": 696581
+    },
+    {
+      "path": "editorial_stage2/light_assets/figure2.pdf",
+      "modified": 1796822008.0599234,
+      "bytes": 645658
+    },
+    {
+      "path": "editorial_stage2/light_assets/figure1.pdf",
+      "modified": 1796822007.407243,
+      "bytes": 763488
+    },
+    {
+      "path": "editorial_stage2/light_assets/figure0.pdf",
+      "modified": 1796822006.840596,
+      "bytes": 653869
+    },
+    {
+      "path": "editorial_stage2/backup_print_master.pdf",
+      "modified": 1796821930.00123,
+      "bytes": 11732932
+    },
+    {
+      "path": "editorial_stage2/under5mb.pdf",
+      "modified": 1796780562.9050713,
+      "bytes": 2726829
+    },
+    {
+      "path": "HPPSO-main/results_r2/phase3/figures/fig_r2_09_t18_t20_audit.pdf",
+      "modified": 1796758292.338131,
+      "bytes": 37768
+    },
+    {
+      "path": "manuscript_r2/r2_figures/fig_r2_09_t18_t20_audit.pdf",
+      "modified": 1796758292.338131,
+      "bytes": 37768
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/r2_figures/fig_r2_09_t18_t20_audit.pdf",
+      "modified": 1796758292.338131,
+      "bytes": 37768
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/r2_figures/fig_r2_09_t18_t20_audit.pdf",
+      "modified": 1796758292.0,
+      "bytes": 37768
+    },
+    {
+      "path": "output/revision_final/manuscript/r2_figures/fig_r2_09_t18_t20_audit.pdf",
+      "modified": 1796758292.0,
+      "bytes": 37768
+    },
+    {
+      "path": "output/revision_published_final/manuscript/r2_figures/fig_r2_09_t18_t20_audit.pdf",
+      "modified": 1796758292.0,
+      "bytes": 37768
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/r2_figures/fig_r2_09_t18_t20_audit.pdf",
+      "modified": 1796758292.0,
+      "bytes": 37768
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/r2_figures/fig_r2_09_t18_t20_audit.pdf",
+      "modified": 1796758292.0,
+      "bytes": 37768
+    },
+    {
+      "path": "tmp/srep_minor_final/r2_figures/fig_r2_09_t18_t20_audit.pdf",
+      "modified": 1796758292.0,
+      "bytes": 37768
+    },
+    {
+      "path": "tmp/srep_three_points_build/r2_figures/fig_r2_09_t18_t20_audit.pdf",
+      "modified": 1796758292.0,
+      "bytes": 37768
+    },
+    {
+      "path": "HPPSO-main/results_r2/phase3/figures/fig_r2_08_nn_wallclock.pdf",
+      "modified": 1796758291.9195287,
+      "bytes": 34558
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/r2_figures/fig_r2_08_nn_wallclock.pdf",
+      "modified": 1796758291.9195287,
+      "bytes": 34558
+    },
+    {
+      "path": "HPPSO-main/results_r2/phase3/figures/fig_r2_07_nn_cv_and_tuning.pdf",
+      "modified": 1796758291.5548165,
+      "bytes": 36410
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/r2_figures/fig_r2_07_nn_cv_and_tuning.pdf",
+      "modified": 1796758291.5548165,
+      "bytes": 36410
+    },
+    {
+      "path": "HPPSO-main/results_r2/phase3/figures/fig_r2_06_multi_instance_and_shift.pdf",
+      "modified": 1796758290.978532,
+      "bytes": 33585
+    },
+    {
+      "path": "manuscript_r2/r2_figures/fig_r2_06_multi_instance_and_shift.pdf",
+      "modified": 1796758290.978532,
+      "bytes": 33585
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/r2_figures/fig_r2_06_multi_instance_and_shift.pdf",
+      "modified": 1796758290.978532,
+      "bytes": 33585
+    },
+    {
+      "path": "HPPSO-main/results_r2/phase3/figures/fig_r2_05_scaling_controls.pdf",
+      "modified": 1796758290.4397902,
+      "bytes": 35112
+    },
+    {
+      "path": "manuscript_r2/r2_figures/fig_r2_05_scaling_controls.pdf",
+      "modified": 1796758290.4397902,
+      "bytes": 35112
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/r2_figures/fig_r2_05_scaling_controls.pdf",
+      "modified": 1796758290.4397902,
+      "bytes": 35112
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/r2_figures/fig_r2_05_scaling_controls.pdf",
+      "modified": 1796758290.0,
+      "bytes": 35112
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/r2_figures/fig_r2_06_multi_instance_and_shift.pdf",
+      "modified": 1796758290.0,
+      "bytes": 33585
+    },
+    {
+      "path": "output/revision_final/manuscript/r2_figures/fig_r2_05_scaling_controls.pdf",
+      "modified": 1796758290.0,
+      "bytes": 35112
+    },
+    {
+      "path": "output/revision_final/manuscript/r2_figures/fig_r2_06_multi_instance_and_shift.pdf",
+      "modified": 1796758290.0,
+      "bytes": 33585
+    },
+    {
+      "path": "output/revision_published_final/manuscript/r2_figures/fig_r2_05_scaling_controls.pdf",
+      "modified": 1796758290.0,
+      "bytes": 35112
+    },
+    {
+      "path": "output/revision_published_final/manuscript/r2_figures/fig_r2_06_multi_instance_and_shift.pdf",
+      "modified": 1796758290.0,
+      "bytes": 33585
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/r2_figures/fig_r2_05_scaling_controls.pdf",
+      "modified": 1796758290.0,
+      "bytes": 35112
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/r2_figures/fig_r2_06_multi_instance_and_shift.pdf",
+      "modified": 1796758290.0,
+      "bytes": 33585
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/r2_figures/fig_r2_05_scaling_controls.pdf",
+      "modified": 1796758290.0,
+      "bytes": 35112
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/r2_figures/fig_r2_06_multi_instance_and_shift.pdf",
+      "modified": 1796758290.0,
+      "bytes": 33585
+    },
+    {
+      "path": "tmp/srep_minor_final/r2_figures/fig_r2_05_scaling_controls.pdf",
+      "modified": 1796758290.0,
+      "bytes": 35112
+    },
+    {
+      "path": "tmp/srep_minor_final/r2_figures/fig_r2_06_multi_instance_and_shift.pdf",
+      "modified": 1796758290.0,
+      "bytes": 33585
+    },
+    {
+      "path": "tmp/srep_three_points_build/r2_figures/fig_r2_05_scaling_controls.pdf",
+      "modified": 1796758290.0,
+      "bytes": 35112
+    },
+    {
+      "path": "tmp/srep_three_points_build/r2_figures/fig_r2_06_multi_instance_and_shift.pdf",
+      "modified": 1796758290.0,
+      "bytes": 33585
+    },
+    {
+      "path": "HPPSO-main/results_r2/phase3/figures/fig_r2_04_cd_math_and_cec2011.pdf",
+      "modified": 1796758289.9416573,
+      "bytes": 37812
+    },
+    {
+      "path": "manuscript_r2/r2_figures/fig_r2_04_cd_math_and_cec2011.pdf",
+      "modified": 1796758289.9416573,
+      "bytes": 37812
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/r2_figures/fig_r2_04_cd_math_and_cec2011.pdf",
+      "modified": 1796758289.9416573,
+      "bytes": 37812
+    },
+    {
+      "path": "HPPSO-main/results_r2/phase3/figures/fig_r2_03_diversity_fair.pdf",
+      "modified": 1796758289.3083189,
+      "bytes": 30632
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/r2_figures/fig_r2_03_diversity_fair.pdf",
+      "modified": 1796758289.3083189,
+      "bytes": 30632
+    },
+    {
+      "path": "HPPSO-main/results_r2/phase3/figures/fig_r2_02_factorial_sensitivity.pdf",
+      "modified": 1796758288.9052808,
+      "bytes": 30933
+    },
+    {
+      "path": "manuscript_r2/r2_figures/fig_r2_02_factorial_sensitivity.pdf",
+      "modified": 1796758288.9052808,
+      "bytes": 30933
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/r2_figures/fig_r2_02_factorial_sensitivity.pdf",
+      "modified": 1796758288.9052808,
+      "bytes": 30933
+    },
+    {
+      "path": "HPPSO-main/results_r2/phase3/figures/fig_r2_01_mechanistic_controls.pdf",
+      "modified": 1796758288.483041,
+      "bytes": 35721
+    },
+    {
+      "path": "manuscript_r2/r2_figures/fig_r2_01_mechanistic_controls.pdf",
+      "modified": 1796758288.483041,
+      "bytes": 35721
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/r2_figures/fig_r2_01_mechanistic_controls.pdf",
+      "modified": 1796758288.483041,
+      "bytes": 35721
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/r2_figures/fig_r2_01_mechanistic_controls.pdf",
+      "modified": 1796758288.0,
+      "bytes": 35721
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/r2_figures/fig_r2_02_factorial_sensitivity.pdf",
+      "modified": 1796758288.0,
+      "bytes": 30933
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/r2_figures/fig_r2_04_cd_math_and_cec2011.pdf",
+      "modified": 1796758288.0,
+      "bytes": 37812
+    },
+    {
+      "path": "output/revision_final/manuscript/r2_figures/fig_r2_01_mechanistic_controls.pdf",
+      "modified": 1796758288.0,
+      "bytes": 35721
+    },
+    {
+      "path": "output/revision_final/manuscript/r2_figures/fig_r2_02_factorial_sensitivity.pdf",
+      "modified": 1796758288.0,
+      "bytes": 30933
+    },
+    {
+      "path": "output/revision_final/manuscript/r2_figures/fig_r2_04_cd_math_and_cec2011.pdf",
+      "modified": 1796758288.0,
+      "bytes": 37812
+    },
+    {
+      "path": "output/revision_published_final/manuscript/r2_figures/fig_r2_02_factorial_sensitivity.pdf",
+      "modified": 1796758288.0,
+      "bytes": 30933
+    },
+    {
+      "path": "output/revision_published_final/manuscript/r2_figures/fig_r2_04_cd_math_and_cec2011.pdf",
+      "modified": 1796758288.0,
+      "bytes": 37812
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/r2_figures/fig_r2_02_factorial_sensitivity.pdf",
+      "modified": 1796758288.0,
+      "bytes": 30933
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/r2_figures/fig_r2_04_cd_math_and_cec2011.pdf",
+      "modified": 1796758288.0,
+      "bytes": 37812
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/r2_figures/fig_r2_02_factorial_sensitivity.pdf",
+      "modified": 1796758288.0,
+      "bytes": 30933
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/r2_figures/fig_r2_04_cd_math_and_cec2011.pdf",
+      "modified": 1796758288.0,
+      "bytes": 37812
+    },
+    {
+      "path": "tmp/srep_minor_final/r2_figures/fig_r2_02_factorial_sensitivity.pdf",
+      "modified": 1796758288.0,
+      "bytes": 30933
+    },
+    {
+      "path": "tmp/srep_minor_final/r2_figures/fig_r2_04_cd_math_and_cec2011.pdf",
+      "modified": 1796758288.0,
+      "bytes": 37812
+    },
+    {
+      "path": "tmp/srep_three_points_build/r2_figures/fig_r2_02_factorial_sensitivity.pdf",
+      "modified": 1796758288.0,
+      "bytes": 30933
+    },
+    {
+      "path": "tmp/srep_three_points_build/r2_figures/fig_r2_04_cd_math_and_cec2011.pdf",
+      "modified": 1796758288.0,
+      "bytes": 37812
+    },
+    {
+      "path": "manuscript_r2/backup_highlighted_light.pdf",
+      "modified": 1796754879.6665428,
+      "bytes": 2922007
+    },
+    {
+      "path": "manuscript_r2/backup_light.pdf",
+      "modified": 1796754877.267096,
+      "bytes": 2911314
+    },
+    {
+      "path": "manuscript_r2/backup_highlighted.pdf",
+      "modified": 1796753663.9333596,
+      "bytes": 11754102
+    },
+    {
+      "path": "manuscript_r2/review comments PSO.pdf",
+      "modified": 1796747347.167477,
+      "bytes": 98164
+    },
+    {
+      "path": "manuscript_r2/coordinatewise_results/representative_convergence.pdf",
+      "modified": 1796747347.160075,
+      "bytes": 201423
+    },
+    {
+      "path": "manuscript_r2/coordinatewise_results/rank_by_dimension.pdf",
+      "modified": 1796747347.1546755,
+      "bytes": 16786
+    },
+    {
+      "path": "manuscript_r2/compressed_figures/peer_distance_and_coverage.pdf",
+      "modified": 1796747347.0528889,
+      "bytes": 36293
+    },
+    {
+      "path": "manuscript_r2/compressed_figures/coordinatewise_results/rank_by_dimension.pdf",
+      "modified": 1796747347.0284722,
+      "bytes": 16761
+    },
+    {
+      "path": "manuscript_r2/compressed_figures/coordinatewise_results/representative_convergence.pdf",
+      "modified": 1796747347.0284722,
+      "bytes": 197765
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/figure_assets/compressed_figures/coordinatewise_results/compact_convergence_10.pdf",
+      "modified": 1796747347.0284722,
+      "bytes": 683023
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/figure_assets/compressed_figures/coordinatewise_results/compact_convergence_09.pdf",
+      "modified": 1796747347.0241573,
+      "bytes": 750529
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/figure_assets/compressed_figures/coordinatewise_results/compact_convergence_06.pdf",
+      "modified": 1796747347.0080287,
+      "bytes": 724068
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/figure_assets/compressed_figures/coordinatewise_results/compact_convergence_07.pdf",
+      "modified": 1796747347.0080287,
+      "bytes": 673659
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/figure_assets/compressed_figures/coordinatewise_results/compact_convergence_08.pdf",
+      "modified": 1796747347.0080287,
+      "bytes": 703221
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/figure_assets/compressed_figures/coordinatewise_results/compact_convergence_05.pdf",
+      "modified": 1796747347.003802,
+      "bytes": 723052
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/figure_assets/compressed_figures/coordinatewise_results/compact_convergence_04.pdf",
+      "modified": 1796747347.0017974,
+      "bytes": 696417
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/figure_assets/compressed_figures/coordinatewise_results/compact_convergence_02.pdf",
+      "modified": 1796747346.992177,
+      "bytes": 763324
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/figure_assets/compressed_figures/coordinatewise_results/compact_convergence_03.pdf",
+      "modified": 1796747346.992177,
+      "bytes": 645494
+    },
+    {
+      "path": "manuscript_r2/review_2026-12-10/originals/figure_assets/compressed_figures/coordinatewise_results/compact_convergence_01.pdf",
+      "modified": 1796747346.989568,
+      "bytes": 653705
+    },
+    {
+      "path": "manuscript_r2/appendix_figures/trait-higher-order.pdf",
+      "modified": 1796747346.913013,
+      "bytes": 15115
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/compressed_figures/peer_distance_and_coverage.pdf",
+      "modified": 1796747346.0,
+      "bytes": 36293
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/compressed_figures/coordinatewise_results/rank_by_dimension.pdf",
+      "modified": 1796747346.0,
+      "bytes": 16761
+    },
+    {
+      "path": "output/handoff_revision/manuscript_r2/compressed_figures/coordinatewise_results/representative_convergence.pdf",
+      "modified": 1796747346.0,
+      "bytes": 197765
+    },
+    {
+      "path": "output/revision_final/manuscript/compressed_figures/peer_distance_and_coverage.pdf",
+      "modified": 1796747346.0,
+      "bytes": 36293
+    },
+    {
+      "path": "output/revision_final/manuscript/compressed_figures/coordinatewise_results/rank_by_dimension.pdf",
+      "modified": 1796747346.0,
+      "bytes": 16761
+    },
+    {
+      "path": "output/revision_final/manuscript/compressed_figures/coordinatewise_results/representative_convergence.pdf",
+      "modified": 1796747346.0,
+      "bytes": 197765
+    },
+    {
+      "path": "output/revision_published_final/manuscript/compressed_figures/peer_distance_and_coverage.pdf",
+      "modified": 1796747346.0,
+      "bytes": 36293
+    },
+    {
+      "path": "output/revision_published_final/manuscript/compressed_figures/coordinatewise_results/rank_by_dimension.pdf",
+      "modified": 1796747346.0,
+      "bytes": 16761
+    },
+    {
+      "path": "output/revision_published_final/manuscript/compressed_figures/coordinatewise_results/representative_convergence.pdf",
+      "modified": 1796747346.0,
+      "bytes": 197765
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/compressed_figures/peer_distance_and_coverage.pdf",
+      "modified": 1796747346.0,
+      "bytes": 36293
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/compressed_figures/coordinatewise_results/rank_by_dimension.pdf",
+      "modified": 1796747346.0,
+      "bytes": 16761
+    },
+    {
+      "path": "output/revision_submission_ready/manuscript/compressed_figures/coordinatewise_results/representative_convergence.pdf",
+      "modified": 1796747346.0,
+      "bytes": 197765
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/compressed_figures/peer_distance_and_coverage.pdf",
+      "modified": 1796747346.0,
+      "bytes": 36293
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/compressed_figures/coordinatewise_results/rank_by_dimension.pdf",
+      "modified": 1796747346.0,
+      "bytes": 16761
+    },
+    {
+      "path": "output/revision_submission_ready_v2/manuscript/compressed_figures/coordinatewise_results/representative_convergence.pdf",
+      "modified": 1796747346.0,
+      "bytes": 197765
+    },
+    {
+      "path": "tmp/srep_minor_final/compressed_figures/peer_distance_and_coverage.pdf",
+      "modified": 1796747346.0,
+      "bytes": 36293
+    },
+    {
+      "path": "tmp/srep_minor_final/compressed_figures/coordinatewise_results/rank_by_dimension.pdf",
+      "modified": 1796747346.0,
+      "bytes": 16761
+    },
+    {
+      "path": "tmp/srep_minor_final/compressed_figures/coordinatewise_results/representative_convergence.pdf",
+      "modified": 1796747346.0,
+      "bytes": 197765
+    },
+    {
+      "path": "tmp/srep_three_points_build/compressed_figures/peer_distance_and_coverage.pdf",
+      "modified": 1796747346.0,
+      "bytes": 36293
+    },
+    {
+      "path": "tmp/srep_three_points_build/compressed_figures/coordinatewise_results/rank_by_dimension.pdf",
+      "modified": 1796747346.0,
+      "bytes": 16761
+    },
+    {
+      "path": "tmp/srep_three_points_build/compressed_figures/coordinatewise_results/representative_convergence.pdf",
+      "modified": 1796747346.0,
+      "bytes": 197765
+    },
+    {
+      "path": "HPPSO-main/.venv/Lib/site-packages/matplotlib/mpl-data/images/zoom_to_rect.pdf",
+      "modified": 1796743046.7640054,
+      "bytes": 1609
+    },
+    {
+      "path": "HPPSO-main/.venv/Lib/site-packages/matplotlib/mpl-data/images/subplots.pdf",
+      "modified": 1796743046.7601995,
+      "bytes": 1714
+    },
+    {
+      "path": "HPPSO-main/.venv/Lib/site-packages/matplotlib/mpl-data/images/qt4_editor_options.pdf",
+      "modified": 1796743046.7582107,
+      "bytes": 1568
+    },
+    {
+      "path": "HPPSO-main/.venv/Lib/site-packages/matplotlib/mpl-data/images/move.pdf",
+      "modified": 1796743046.756185,
+      "bytes": 1867
+    },
+    {
+      "path": "HPPSO-main/.venv/Lib/site-packages/matplotlib/mpl-data/images/matplotlib.pdf",
+      "modified": 1796743046.7541418,
+      "bytes": 22852
+    },
+    {
+      "path": "HPPSO-main/.venv/Lib/site-packages/matplotlib/mpl-data/images/home.pdf",
+      "modified": 1796743046.7516313,
+      "bytes": 1737
+    },
+    {
+      "path": "HPPSO-main/.venv/Lib/site-packages/matplotlib/mpl-data/images/help.pdf",
+      "modified": 1796743046.7486324,
+      "bytes": 1813
+    },
+    {
+      "path": "HPPSO-main/.venv/Lib/site-packages/matplotlib/mpl-data/images/hand.pdf",
+      "modified": 1796743046.7466176,
+      "bytes": 4172
+    },
+    {
+      "path": "HPPSO-main/.venv/Lib/site-packages/matplotlib/mpl-data/images/forward.pdf",
+      "modified": 1796743046.7449257,
+      "bytes": 1630
+    },
+    {
+      "path": "HPPSO-main/.venv/Lib/site-packages/matplotlib/mpl-data/images/back.pdf",
+      "modified": 1796743046.735109,
+      "bytes": 1623
+    },
+    {
+      "path": "HPPSO-main/.venv/Lib/site-packages/matplotlib/mpl-data/images/filesave.pdf",
+      "modified": 1796743046.735109,
+      "bytes": 1734
+    },
+    {
+      "path": "HPPSO-main/manuscript_main_pdf.pdf",
+      "modified": 1796663538.7857904,
+      "bytes": 11345676
+    }
+  ]
+}

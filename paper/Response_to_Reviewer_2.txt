@@ -1,0 +1,179 @@
+HPPSO - Response to Reviewer 2
+12 December 2026
+We thank Reviewer 2 for the methodological review. This response documents the experimental controls, statistical analyses and qualifications in the revised manuscript. The latest amendments clarify attribution of the isolated inertia result, correct the descriptive profile-refresh count, document the global 80-test inertia sensitivity analysis, and qualify the engineering and neural-network summaries. The preceding revision also aligned the reflection specification with its implementation and redesigned the graphical abstract to explain the search mechanism. This consolidation preserves those corrections, updates the availability sections, and publishes one current manuscript and response with matching source and checksums. The 400 mutation-control runs described below belong to the preceding experimental revision. The latest amendments use existing evidence.
+
+COMMENT 1: Effective acceleration and conformity
+Concern: The same nominal c1 and c2 do not give the same combined attraction under conformity.
+
+Action: We define A = c1 + c2 for conventional PSO and A = (1 - conf_i)c1 + conf_i c2 under conformity. The existing controls include PSO with c1 = c2 = 1 and conformity variants matched at A = 2 and A = 4. We retain the reversal of the conformity effect with total acceleration.
+
+Evidence and verification: Existing acceleration-controlled experiments and mechanistic_controls.py support this distinction. The original min-max main effect changes from -0.1831 to +0.1225 under acceleration matching.
+
+Final locations: Sections 3.2.2 and 4.1, pp. 9 and 18-24; Table 2 (p. 20); Table 19 (p. 59)
+
+Residual limitation: A denotes the coefficient sum before random multipliers, not a realized force or a universal stability condition.
+
+COMMENT 2: Individual controls, persistence and mutation
+Concern: The earlier comparisons confounded sharing, persistence, perturbation scale and mutation granularity.
+
+Action: We retain the completed inertia controls and add both missing mutation-rate cells: shared persistent and individual iteration-resampled coordinate mutation. We update the abstract, Section 4.1, Table 3, Figure 3, conclusion and new Appendix I. Rate distribution U(0,0.05), Gaussian scale 0.001 of each coordinate width, inertia 0.65, c1=c2=2, 100 dimensions, population 50, 60,000 evaluations, the same ten functions and seeds 0-19 are matched. The shared persistent rate is sampled once before the first evaluation. The individual resampled arm draws one probability per particle per iteration. Frozen original results are preserved. The abstract and conclusion now locate the run-long inertia result explicitly in isolated PSO controls. They state that the contribution of inertia persistence within complete HPPSO remains unresolved. The joint profile-refresh comparison is described as favoring refresh on nine of ten functions by median final cost, with Levy favoring the fixed profile. Appendix I now specifies that coordinate-wise masks apply to the four rate-scheduling cells.
+
+Evidence and verification: The preceding experimental revision added 400 optimization runs, 24 million evaluations; this consolidation adds no optimization runs. Twenty full-budget legacy replays reproduce archived final objectives exactly; all 200 function-seed initial-population hashes agree across eight mutation arms. Dynamic checks confirm one shared-rate draw per run and 1,199 individual rate-vector draws. Before examining outcomes, we defined 70 tests (seven alternatives versus individual-persistent mutation on ten functions) as one global Holm family. Exact paired signed-rank p-values, paired Hodges-Lehmann differences, 5,000-resample seed-bootstrap intervals, rank-biserial correlations, A12 and seed win/tie/loss counts are supplied. Both new arms and shared iteration-resampled mutation are unresolved against individual-persistent mutation on all ten functions. Individual-persistent mutation beats PSO-m on nine functions, fixed-rate/no mutation on one each, and matched-scale particle mutation on none under the expanded correction. All six factorial cell-pair contrasts (global 60-test family) and three function-wise factorial contrasts (global 30-test family) are nonsignificant. These corrections supersede earlier mutation win counts, while retaining the original inertia and openness analyses and adding the global inertia sensitivity analysis described below. Rechecking the saved profile-refresh outcomes gives nine lower medians for joint refresh. As a sensitivity analysis, Holm correction across all 80 non-reference inertia contrasts retains eight wins against constant inertia at each acceleration total and five wins against shared-persistent inertia at each total, with zero significant losses.
+
+Final locations: Abstract, p. 1; Section 4.1, pp. 19-24; Table 3; Figure 3; Table 5 and Figure 15b; Appendix I, p. 123; Section 5, p. 39; paper/manuscript/inertia_sensitivity/ in the consolidated repository.
+
+Residual limitation: The missing schedule-matched controls are now completed. The evidence does not establish a general personalization advantage or equivalence. Results remain conditional on ten fixed instances, twenty seeds, isolated operators and finite budgets; they do not isolate interactions with full HPPSO profile refresh. Bootstrap intervals are pointwise, not simultaneous. New evidence is published in the unified release https://github.com/mohSakka/HPPSO/releases/tag/r2-final-2026-12-11-v2.
+
+COMMENT 3: Independent contribution of openness
+Concern: Worse-peer selection needs comparison with unrestricted and activation-rate-matched random historical learning.
+
+Action: We retain the existing unconditional and rate-matched controls, paired effects and uncertainty. We clarify that the reported attraction rates are conditional on peer attempts by eligible particles. We preserve the unfavorable finding that worse-peer gating has no established advantage.
+
+Evidence and verification: The 30-seed controls show unrestricted learning outperforming worse-peer gating on four functions in full HPPSO, with six unresolved comparisons. Rate-matched random learning has no significant losses against the proposed filter. The runner computes realized_fire_rate as open_fires/open_attempts.
+
+Final locations: Sections 3.2.4 and 4.1, pp. 10-11 and 20-21; Table 4 (p. 23); Figure 3 (p. 22); Table 18 (p. 55)
+
+Residual limitation: The historical-target decomposition is algebraic, and descriptive spatial coverage does not establish a causal escape mechanism.
+
+COMMENT 4: Tuning history and fairness
+Concern: Document candidate ranges, tasks, budgets, seeds, selection, tie rules and comparable tuning opportunities.
+
+Action: We separate original domain settings from later equal-size searches and explicitly identify unavailable original exploratory ranges, tasks, seeds, budgets, criteria, tie rules and comparator coverage. Original network configuration 01 has eta = 0.03; the later winner 02 has eta = 0.10. Repeated validation and timing use 01; equal-size network transfer uses 02. Engineering searches 16 settings for HPPSO, PSO, SHADE and HCLPSO on T2/T7/T15/T21 with seeds 100-102 and 200,000 calls. Networks search 12 settings for those methods plus Adam on four development datasets, three inner folds and seeds 0-1, at 3,000 calls. Lowest mean task rank wins; ties use list order. We additionally inspect reachable repository history and recover engineering grid/random-search specifications. The 32-setting grid uses theta {0.7,0.9}, alpha {0.05,0.1}, eta {0.001,0.01}, lambda {0.4,0.7}, threshold {10,30}, tuning seeds 3-5 and comparison seeds 0-2 at population 200 and 200,000 calls. The random-search source specifies seed 20261109 and wider ranges. These scripts consider final engineering tasks and do not demonstrate an independent development panel. The revised discussion emphasizes later equal-budget transfer as stronger evidence of tuning fairness, without asserting reconstructed historical fairness; an analogous new mathematical-suite tuning study is absent.
+
+Evidence and verification: We recomputed all nine winners and their ranks from the frozen tuning records: 768 engineering runs/153.6 million calls and 1,440 network runs/4.32 million calls agree with supplied verification. HISTORICAL_TUNING_AUDIT.txt records complete recovered source specifications, planned versus observed budgets, and missing selection links. No observed expenditure is inferred from the grid script's planned 2,112 trials.
+
+Final locations: Section 4.2, pp. 24-25; Table 6 (p. 25); Table 66 (p. 113); Table 67 (p. 113); Table 68 (p. 114); exact search records, p. 112; HISTORICAL_TUNING_AUDIT.txt
+
+Residual limitation: Historical independence from final tasks cannot be established. Equal later candidate counts do not equalize prior development effort; other comparators did not receive these searches.
+
+COMMENT 5: Comparator coverage and CSA implementation
+Concern: Include closely related adaptive PSO methods and distinguish modified CSA from its published form.
+
+Action: We preserve the expanded APSO, HCLPSO, CLPSO and RCI-PSO comparisons and the separate canonical/modified CSA panels. Earlier CSA row and column labels now explicitly say Modified CSA. Coverage and differing comparator sets remain explicit.
+
+Evidence and verification: The frozen mathematical and engineering records and the coverage table document the expanded panels. No absent results were imputed or new comparator study run in the preceding evidence audit.
+
+Final locations: Section 4.5, pp. 26-38; Table 8 (p. 27); Table 11 (p. 31); Table 13 (p. 35); Tables 9-10 (p. 29)
+
+Residual limitation: CLPSO, APSO and RCI-PSO lack repeated-validation network records. Rank comparisons across panels with different configurations, tasks or budgets are not interchangeable.
+
+COMMENT 6: Translations and benchmark variability
+Concern: Jointly translating the objective and feasible box need not increase difficulty; test instance variability.
+
+Action: Immediately after Equation 25 we explain preservation of relative boundary/landscape geometry under joint translation and correspondingly translated initialization. It can test origin sensitivity, but need not increase difficulty for translation-invariant algorithms. Fixed-box shifts can change optimum-to-boundary relationships. We remove the claim of eliminating origin bias and distinguish rotations and compositions.
+
+Evidence and verification: The existing five-instance robustness experiment and fixed-box versus joint-shift diagnostic are preserved, including the increase in HPPSO median cost under fixed bounds on all five diagnostic functions.
+
+Final locations: Introduction, p. 3; Equation 25 (p. 28); Figure 7 (p. 33); Table 25 (p. 69)
+
+Residual limitation: These selected functions and instances do not establish robustness to all transformations or all forms of structural bias.
+
+COMMENT 7: Dimension and evaluation-budget effects
+Concern: Separate dimension, population, evaluation budget and covariance-adaptation changes.
+
+Action: We retain the controls with population 100 and Sep-CMA-ES throughout 30D-600D under 1,000d and fixed 300,000-evaluation budgets. The abstract and conclusion qualify the lowest observed 600D mean rank: the lead remains below the post hoc threshold. The 1000D extension is explicitly limited to four functions.
+
+Evidence and verification: Existing fixed-population scaling records and the four-function extension are retained without changing any ranks or significance thresholds.
+
+Final locations: Section 4.5.1, pp. 27-33; Table 12 (p. 31); Figure 6 (p. 33); Table 24 (p. 68); Section 5 (p. 39)
+
+Residual limitation: The earlier nine-method scaling panel changes both budget and population and uses CMA-ES at 30D. The 1000D comparator set also differs; neither panel supports universal dimensional superiority.
+
+COMMENT 8: Duplicated T18/T20 records and evaluator provenance
+Concern: Explain the duplicated profiles and verify any affected evaluator before treating a rerun as canonical.
+
+Action: We retain the audit of the inactive valve-point term and zero prohibited-zone weight. The primary panel excludes T20. The locally modified T20 remains only in the 22-task sensitivity analysis; the manuscript identifies the modification as a sensitivity analysis. The abstract now describes SHADE as achieving the lowest mean rank on the engineering suite. This follow-up corrects the SHADE comparison: the engineering-tuned HPPSO rank gap 5.095 exceeds CD 5.034, while the default HPPSO gap 4.619 does not. We qualify the sensitivity interpretation separately.
+
+Evidence and verification: The frozen source audit and scalar/batch/bounds records remain supplied. In the preceding evidence audit, all 480 matched T18/local-T20 cost pairs were compared and none were identical. Existing original records are preserved; the local variant was not rerun here. A new read-only check verifies 32 T18/T20 checkpoint files and all 960 rows against aggregate IDs, algorithms, seeds, hashes and dimension 96. Metadata matches exactly; the largest relative numeric discrepancy is 2.56e-16 from CSV serialization. None of 480 matched T18/T20 final costs is identical. Source inspection confirms ID 20 alone selects the local evaluator, common data layout, distinct checkpoint filenames and atomic saves. Canonical benchmark intent remains unverified.
+
+Final locations: Section 4.5.2, pp. 34-35; Table 13 (p. 35); Table 44 (p. 96); Table 45 (p. 97); Figure 31 (p. 97); evaluator provenance and Tables 60-65, pp. 107-111
+
+Residual limitation: Historical canonical intent remains unresolved. The local valve-point modification retains zero prohibited-zone weight and must not substitute for a verified canonical T20 implementation.
+
+COMMENT 9: Pairing, power and paired effect sizes
+Concern: Seed identifiers alone do not justify pairing; report effect magnitudes and uncertainty with adequate replication.
+
+Action: We preserve common-source initialization, separate algorithm random streams, the 30-seed engineering panel and existing paired confidence intervals. We add a direct pointer beside the engineering discussion to HPPSO-main/results_r2/phase3/stats/exp08_cec2011_per_problem.csv relative to the extracted evidence ZIP, with the T20 sensitivity qualification.
+
+Evidence and verification: We recomputed all 352 paired Hodges-Lehmann estimates from 10,560 frozen runs; maximum absolute discrepancy is 2.33e-10. All 660 problem-seed blocks share a source-array hash across methods. The supplied interval endpoints are retained and ordered. For the new mutation supplement, tests and intervals are freshly computed and three exact signed-rank p-values are independently checked by brute-force enumeration.
+
+Final locations: Section 4, pp. 17-18; Table 3 (p. 21); Appendix I (p. 123); Table 74 (p. 123); Section 4.5.2, pp. 34-35; Appendix H, pp. 96-122
+
+Residual limitation: Initialization matching does not imply identical random trajectories or eliminate small-sample uncertainty. Confidence-interval coverage and all test p-values were not re-estimated in the preceding evidence audit; nonsignificance does not establish equivalence.
+
+COMMENT 10: Factorial normalization and interaction uncertainty
+Concern: Relative improvement and min-max normalization can distort interactions; report function-specific and shift-invariant analyses.
+
+Action: We retain function-specific interactions under min-max, z-score and rank normalization for the original and acceleration-controlled blocks. Sign reversals remain reported, and bootstrap uncertainty is limited to seed variation conditional on the tested functions.
+
+Evidence and verification: Existing Table 19 and Tables 69-71 provide pointwise effects and intervals, including unfavorable or normalization-sensitive interactions. The numerical rows remain unchanged.
+
+Final locations: Section 4.1, pp. 23-24; Table 19 (p. 59); Table 69 (p. 115); Table 70 (p. 117); Table 71 (p. 119)
+
+Residual limitation: Pointwise bootstrap intervals are not simultaneous multiplicity-adjusted tests. These functions are not a random sample supporting generalization to all optimization problems.
+
+COMMENT 11: Comparable behavioral diversity
+Concern: Different operator-state spaces can inflate HPPSO entropy; use a common state space on multiple landscapes and dimensions.
+
+Action: We preserve the common five-category movement classifier, SVD directional span, stationary category and normalized entropy across seven algorithms, four landscapes and 30D/100D. Spatial dispersion and stationarity accompany entropy; the manuscript limits interpretation to directional distribution.
+
+Evidence and verification: Existing 20-seed measurements distinguish compact spatial concentration from high movement entropy. All values and figures are retained.
+
+Final locations: Section 4.4, p. 26; Table 7 (p. 26); Figure 12 (p. 51); Appendix C, pp. 47-51
+
+Residual limitation: Entropy does not measure explored volume or establish a causal performance benefit. The earlier operator-state comparison is descriptive because attainable categories differ.
+
+COMMENT 12: Network partitioning, validation and Linnerud scoring
+Concern: Separate data-partition uncertainty, validation selection and tuning from outer testing; account for multi-target units.
+
+Action: We correct the false statement that the 80% development pool excluded the seed-100 outer test set. Tuning used a separate single 80/20 split; evaluation used a 60/40 split then halved the remainder. All four affected datasets are excluded post hoc from primary 16-dataset transfer ranks, including timing; all 20 are sensitivity only. We retain validation checkpoint selection, five holdouts with five optimizer seeds, and Linnerud five repeats of five-fold CV with one seed per fold. Linnerud averages three RMSEs standardized by training-set target standard deviations. Table 8 now explicitly defines 5 x 5 as five outer partitions with five optimizer seeds per partition, separately states Linnerud's five repeats of five-fold CV with one seed per fold, and distinguishes five wall-clock runs.
+
+Evidence and verification: All 20 development/test intersections were recomputed from supplied row IDs and agree with Table 53, including 186/360 for Digits split 0. Runner and partition-loader code corroborate the distinct split procedures.
+
+Final locations: Sections 4.2 and 4.5.3, pp. 24-25 and 35-38; Table 8 (p. 27); Table 14 (p. 36); Table 53 (p. 100); Table 54 (p. 101); exact search records, p. 112
+
+Residual limitation: The 16-dataset exclusion is post hoc, not prospective validation. No leakage into the remaining 16 is established by this finding. Overlapping holdouts are repeated measurements; Linnerud still has only 20 observations. Timing uses five split-level measurements, not all 25 validation runs.
+
+COMMENT 13: Computational comparability of gradient methods
+Concern: One loss call and one loss-plus-gradient call have different computational costs; report measured time and trajectories.
+
+Action: We retain separate matched-call and sequential matched-time analyses, machine/thread details, observed timing deviations and actual seconds. HPPSO timing uses the original network setting, configuration 01. The abstract and conclusion identify MAGD as having the lowest classification rank under the training-call budget. Under wall-clock limits, its overall rank advantage over HPPSO is 1.563, just above the critical difference of 1.525. Tuned Adam has a lower mean rank than HPPSO with a gap of 1.281, below that threshold. The conclusion reports that only four of 16 leave-one-dataset-out panels retain the MAGD threshold crossing. Representative train/validation/test trajectories remain labeled as a separate replay.
+
+Evidence and verification: Existing single-thread Python 3.12 timing on Intel Core i7-14650HX (15.7 GB RAM) reports median absolute deviation 1.97%, 95th percentile 12.53%, maximum 23.34%. MAGD/HPPSO mean ranks are 1.906/3.469 on the 16-dataset panel; significance depends on task inclusion and target scoring.
+
+Final locations: Section 4.5.3, pp. 34-38; Table 15 (p. 37); Figure 9 (p. 38); Table 72 (p. 121); Figure 32 (p. 122)
+
+Residual limitation: Timing excludes loading, partition setup and final test scoring; deadlines are approximate. The replay does not replace frozen primary runs. Results are conditional on the tested hardware, networks and budgets.
+
+COMMENT 14: Scope of the convergence guarantee
+Concern: The proof relies on persistent exploration and elitist retention rather than all four mechanisms; distinguish asymptotic and finite-budget behavior.
+
+Action: We retain explicit attribution to persistent Gaussian exploration and archived best-so-far retention. The other mechanisms are unnecessary for the visitation argument under the stated conditions. The discussion quantifies rapid dimension-dependent decay in simultaneous mutation probability and disclaims finite-budget rates or particle-trajectory convergence.
+
+Evidence and verification: The existing theorem, assumptions and probability-scaling table remain unchanged. No claim of a new convergence mechanism or practical rate is added.
+
+Final locations: Section 3.5, p. 17; Appendix B, pp. 43-47; Table 16 (p. 47); Section 5 (p. 39)
+
+Residual limitation: The guarantee assumes ideal sampling and bounded states and does not predict attainable high-dimensional performance within the reported budgets.
+
+COMMENT 15: Frozen code, evidence and reproduction paths
+Concern: Provide a fixed version corresponding to the experiments, with complete records and reproduction instructions.
+
+Action: We preserve code commit 8aec03f022d5e08893b86c0037d227cdb83cb1d7 and frozen evidence commit 19c23958154bbcee3022df4548f5b1be3c8fe3fe. The unified public release r2-final-2026-12-11-v2 supplies the historical evidence and the additional mutation-control supplement, including source, protocol, raw runs, analysis, environment and checksums. Reproduction paths HPPSO-main/REPRODUCE_R2.md and manuscript_r2/revision_2026-12-11/README.md are relative to the extracted historical evidence ZIP. The additional supplement has its own reproduction instructions. Code availability and Data availability now distinguish the consolidated snapshot (manuscript-2026-12-12) from the historical experimental release cited in Appendix I. The current manuscript, source, response, analysis and checksums are under paper/; paper/README.md provides the current paths. The current repository contains paper/manuscript/inertia_sensitivity/exp02_paired.csv, analyze_global80.py and inertia_global80_results.csv. Running analyze_global80.py with Python reproduces the global Holm adjustment of the 80 inertia contrasts. These analysis files are now included in the consolidated public snapshot https://github.com/mohSakka/HPPSO/tree/manuscript-2026-12-12; the earlier experimental release remains unchanged.
+
+Evidence and verification: The locally supplied publication archive matches SHA-256 ce38a10617cc942c521aec0d0366b833d3e90145648cfd15203994ff78803d3f. All 2,836 internal manifest entries verified in the preceding evidence audit; selected handoff records also match their frozen originals. This consolidation checks source identity, preserves scientific text outside the availability sections, rebuilds the manuscript and updates response locations from the compiled source. Historical verification counts below describe the preceding evidence audit. The preceding evidence audit rechecked all 2,836 manifest entries, nine later tuning winners, 352 engineering HL estimates and 660 common-initialization blocks. The new supplement includes 400 raw runs, 20 archived-run replay checks, two schedule verification runs and checksum manifests. Anonymous access to both historical commit records was confirmed on 11 December 2026. The published Git archive-blob hash matches the preserved local evidence ZIP, whose SHA-256 and internal manifest were verified. A full anonymous ZIP download exceeded the check timeout; the integrity check therefore uses published Git blob identity. Anonymous release API access returned HTTP 200; the published asset size and GitHub SHA-256 digest agree exactly with the approved 52,520,946-byte ZIP. A public asset access check and the verification receipt accompany the updated submission. Release URL: https://github.com/mohSakka/HPPSO/releases/tag/r2-final-2026-12-11-v2
+
+Final locations: Code availability, pp. 39-40; Data availability, p. 40; Appendix I (p. 123); historical release: REPRODUCE_ADDITIONAL_EXPERIMENTS.md and Additional_Experimental_Evidence.zip; current snapshot: paper/README.md and paper/SHA256SUMS.txt
+
+Residual limitation: The historical experimental evidence is preserved in its original release. The current manuscript and the December 12 inertia analysis are separately fixed by tag manuscript-2026-12-12 and paper/SHA256SUMS.txt. No Zenodo DOI is claimed. Historical tuning and canonical T20 limitations remain; anonymous verification uses release metadata and asset access rather than a completed independent 52 MB re-download.
+
+COMMENT 16: Algorithmic interpretation and graphical abstract
+Concern: Keep human-inspired labels tied to controls and align headline claims with primary evidence.
+
+Action: We redesigned the graphical abstract as a conceptual infographic in a three-panel sequence. Individual search profiles links the four human-inspired labels to inertia, personal-swarm attraction, coordinate mutation and conditional peer learning. Search and remember illustrates distinct particle trajectories, personal-best and swarm-best records, and attraction to a currently worse peer’s remembered best. Refresh after stagnation shows all four controls being redrawn while retaining position, velocity and personal best. A return arrow indicates continued search. The accepted layout uses a white background, rounded shapes, thin outlines and concise labels. Equation 18 and its explanation now specify the velocity-reversal parity implemented by the archived code, including the endpoint example u = 2. This clarifies exact boundary multiples while preserving the recorded experiments.
+
+Evidence and verification: The infographic was checked against Algorithms 1-6 and the final manuscript. The image contains conceptual mechanisms and illustrative trajectories. The manuscript abstract and conclusion report the quantitative findings with their stated experimental scope. The accepted artwork is supplied as Graphical_Abstract.png and Graphical_Abstract.pdf. The PDF has an exact 16:9 canvas. 
+
+Final locations: Abstract, p. 1; Section 2.6; Section 3, Algorithms 1-6 and Equations 18-20 (p. 14); Section 4.1; Section 5, p. 39; separate graphical abstract PNG and PDF.
+
+Residual limitation: The trajectories and slider values are schematic. Human-inspired labels designate algorithmic controls. The infographic makes no claim of psychological validation or universal optimization superiority.

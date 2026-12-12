@@ -1,0 +1,6 @@
+# Preserve deliverable and evidence bytes so published checksums are portable.
+paper/** -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary

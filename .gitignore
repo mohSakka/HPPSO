@@ -51,3 +51,12 @@ Thumbs.db
 results_r2/**/checkpoints*/
 results_r2/**/_smoke*/
 results_r2/phase1/exp10_diversity_trajectories.csv
+
+# Manuscript build intermediates; keep source and canonical deliverables
+/paper/manuscript/*.aux
+/paper/manuscript/*.log
+/paper/manuscript/*.out
+/paper/manuscript/*.blg
+/paper/manuscript/*.fls
+/paper/manuscript/*.fdb_latexmk
+/paper/manuscript/manuscript.pdf
