@@ -2114,12 +2114,12 @@ On the 16 post hoc neural-network transfer datasets, the original network settin
 Our theoretical analysis establishes asymptotic global convergence of the best-so-far objective under ideal continuous sampling and the stated assumptions of Theorem~1, without providing a finite-budget convergence rate. Future work should address two priorities: (i) a targeted factorial study crossing inertia persistence with stagnation-triggered profile refresh while holding other controls fixed, and (ii) prospective evaluations on unseen datasets and broader high-dimensional comparator suites to test whether the observed gains generalize beyond the evaluated benchmarks.
 
 \section*{Code availability}
-The current submission is available in the GitHub snapshot \href{https://github.com/mohSakka/HPPSO/tree/manuscript-2026-12-12}{\path{manuscript-2026-12-12}}. The current manuscript source is \path{paper/manuscript/manuscript.tex}; \path{paper/README.md} gives build and reproduction instructions. The global 80-test inertia analysis is in \path{paper/manuscript/inertia_sensitivity/}, including inputs, \path{analyze_global80.py} and results.
+The current submission is available in the GitHub snapshot \href{https://github.com/mohSakka/HPPSO/tree/manuscript-2026-12-12-v2}{\path{manuscript-2026-12-12-v2}}. The current manuscript source is \path{paper/manuscript/manuscript.tex}; \path{paper/README.md} gives build and reproduction instructions. The global 80-test inertia analysis is in \path{paper/manuscript/inertia_sensitivity/}, including inputs, \path{analyze_global80.py} and results.
 
 Original experimental code and pinned reproduction files remain fixed at \href{https://github.com/mohSakka/HPPSO/tree/8aec03f022d5e08893b86c0037d227cdb83cb1d7}{commit \texttt{8aec03f022d5}}. Historical Reviewer~2 evidence is preserved at \href{https://github.com/mohSakka/HPPSO/tree/19c23958154bbcee3022df4548f5b1be3c8fe3fe}{commit \texttt{19c23958154b}}. The mutation-control source, protocol, raw records, analysis and checksums accompany the historical evidence in release \href{https://github.com/mohSakka/HPPSO/releases/tag/r2-final-2026-12-11-v2}{\path{r2-final-2026-12-11-v2}}. These historical commits and release remain unchanged. Within the extracted historical evidence ZIP, reproduction instructions are \path{HPPSO-main/REPRODUCE_R2.md} and \path{manuscript_r2/revision_2026-12-11/README.md}; the additional mutation supplement has its own instructions. The locally modified T20 remains a sensitivity analysis; canonical intent is unverified.
 
 \section*{Data availability}
-The historical optimization records and the 400 additional mutation-control runs are available in the unified public release \href{https://github.com/mohSakka/HPPSO/releases/tag/r2-final-2026-12-11-v2}{\path{r2-final-2026-12-11-v2}}, with external checksums and nested manifests. The December~12 inertia sensitivity inputs and adjusted results are supplied in \path{paper/manuscript/inertia_sensitivity/} in the consolidated snapshot \href{https://github.com/mohSakka/HPPSO/tree/manuscript-2026-12-12}{\path{manuscript-2026-12-12}}. The snapshot's \path{paper/SHA256SUMS.txt} identifies the current manuscript, response, source and analysis files.
+The historical optimization records and the 400 additional mutation-control runs are available in the unified public release \href{https://github.com/mohSakka/HPPSO/releases/tag/r2-final-2026-12-11-v2}{\path{r2-final-2026-12-11-v2}}, with external checksums and nested manifests. The December~12 inertia sensitivity inputs and adjusted results are supplied in \path{paper/manuscript/inertia_sensitivity/} in the consolidated snapshot \href{https://github.com/mohSakka/HPPSO/tree/manuscript-2026-12-12-v2}{\path{manuscript-2026-12-12-v2}}. The snapshot's \path{paper/SHA256SUMS.txt} identifies the current manuscript, response, source and analysis files.
 
 The fixed commits preserve definitions, transformations, splits, configuration-selection records, outcomes, and table and figure data. The corrected network summaries distinguish the 16-dataset post hoc transfer analysis from the 20-dataset sensitivity analysis. Development row IDs, test-set intersections, split-level paired summaries, Linnerud out-of-fold results and file hashes are under \path{manuscript_r2/review_2026-12-10/results/} within the historical evidence ZIP. Its expanded deposit includes both \texttt{paper\_results} and \texttt{results\_r2}. Dataset source identifiers are listed in Table~\ref{tab:dataset_summary}.
 
@@ -6109,7 +6109,8 @@ The additional study completes the individual/shared by persistent/iteration-res
 Before outcomes were examined, the analysis family was specified as all seven alternatives to the individual-persistent reference on all ten functions (70 two-sided exact paired signed-rank tests, one global Holm adjustment). The earlier five-alternative, within-function mutation corrections are superseded here, while inertia and openness families are unchanged. A separate exploratory family contains all six pairs of the four design cells across ten functions (60 tests), and a separate exploratory family contains three paired factorial contrasts per function (30 tests). No pairwise design-cell comparison and no factorial contrast is significant after its respective global correction. The latter contrasts are individual minus shared, persistent minus iteration-resampled (each averaged over the other factor), and their difference of differences. Negative values favor the first factor level; interaction signs have no universal favorable direction. These are effects on final objective values, conditional on these problems and random streams, rather than a universal mechanism claim.
 
 Paired Hodges--Lehmann estimates are medians of Walsh averages of seed differences. Percentile 95\% intervals resample 20 matched seed blocks 5,000 times (bootstrap seed 2026); these intervals are pointwise and not simultaneous. Signed-rank tests discard zero differences and enumerate the exact conditional sign distribution, retaining average ranks for ties. Rank-biserial correlations are negative when the alternative improves; $\hat A_{12}=P(A<B)+\tfrac12P(A=B)$ uses all cross-seed pairs and is descriptive, not a paired test. Tables report seed wins/ties/losses using exact objective equality. Table~\ref{tab:r2_02_inertia_mutation_controls} instead counts functions by Holm-adjusted decisions; ``tie'' there means unresolved, not equivalence. Medians of effects and confidence endpoints across heterogeneous function scales are descriptive only. Complete full-precision raw data, shared probability values, initialization hashes, both exploratory analyses, and code are supplied in the separately versioned additional evidence archive within the unified public release \href{https://github.com/mohSakka/HPPSO/releases/tag/r2-final-2026-12-11-v2}{\path{r2-final-2026-12-11-v2}}. The 400 new raw runs and associated source and analysis scripts are publicly supplied.
-\begin{table}[htbp]\centering\scriptsize
+\clearpage
+\begin{table}[H]\centering\footnotesize
 \caption{Median final objectives in the completed mutation-rate design. IP/SP: individual/shared persistent; IR/SR: individual/shared iteration-resampled. Twenty matched seeds per cell.}\label{tab:additional_medians}
 \begin{tabular}{lrrrr}\toprule Function & IP & SP & IR & SR\\\midrule
 $f_{10}$ & 35.6 & 33.6 & 39.1 & 33.2\\
@@ -6123,81 +6124,86 @@ $f_{29}$ & 36.4 & 35 & 33.4 & 36.7\\
 $f_{4}$ & 1.11e+05 & 9.81e+04 & 9.11e+04 & 9.08e+04\\
 $f_{7}$ & 6.12 & 5.56 & 5.78 & 6.06\\
 \bottomrule\end{tabular}\end{table}
-\begingroup\scriptsize\setlength{\tabcolsep}{3pt}\begin{longtable}{llrrrrr}
+\begingroup\footnotesize\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}llrrrrr@{}}
 \caption{Paired differences against individual-persistent coordinate mutation. SP, IR, SR as above; None: no mutation; Fixed: fixed-rate coordinate; Particle: matched-scale particle mutation. HL [95\% CI], global-70 Holm $p$, paired rank-biserial $r$, descriptive $A_{12}$, and seed W/T/L.}\label{tab:additional_paired}\\
 \toprule Function & Arm & HL [95\% CI] & $p_H$ & $r$ & $A_{12}$ & W/T/L\\\midrule\endfirsthead
+\multicolumn{7}{l}{\tablename~\thetable\ (continued)}\\
 \toprule Function & Arm & HL [95\% CI] & $p_H$ & $r$ & $A_{12}$ & W/T/L\\\midrule\endhead
-$f_{10}$ & None & 5.26 [-1.21, 12.7] & 1 & 0.40 & 0.34 & 7/0/13 \\
-$f_{10}$ & Fixed & 1.74 [-3.99, 8.13] & 1 & 0.19 & 0.45 & 9/0/11 \\
-$f_{10}$ & SR & -1.12 [-5.76, 4.6] & 1 & -0.12 & 0.55 & 12/0/8 \\
-$f_{10}$ & SP & -0.859 [-5.96, 3.73] & 1 & -0.12 & 0.55 & 10/0/10 \\
-$f_{10}$ & IR & 3.27 [-1.79, 9.56] & 1 & 0.30 & 0.41 & 8/0/12 \\
-$f_{10}$ & Particle & 10.9 [4, 17.7] & 0.236 & 0.70 & 0.24 & 5/0/15 \\
+\midrule\multicolumn{7}{r}{\textit{Continued on next page}}\\\endfoot
+\bottomrule\endlastfoot
+$f_{10}$ & None & 5.26 [-1.21, 12.7] & 1 & 0.40 & 0.34 & 7/0/13 \\*
+$f_{10}$ & Fixed & 1.74 [-3.99, 8.13] & 1 & 0.19 & 0.45 & 9/0/11 \\*
+$f_{10}$ & SR & -1.12 [-5.76, 4.6] & 1 & -0.12 & 0.55 & 12/0/8 \\*
+$f_{10}$ & SP & -0.859 [-5.96, 3.73] & 1 & -0.12 & 0.55 & 10/0/10 \\*
+$f_{10}$ & IR & 3.27 [-1.79, 9.56] & 1 & 0.30 & 0.41 & 8/0/12 \\*
+$f_{10}$ & Particle & 10.9 [4, 17.7] & 0.236 & 0.70 & 0.24 & 5/0/15 \\*
 $f_{10}$ & PSO-m & 22 [13.5, 30.3] & 0.00036 & 0.98 & 0.10 & 1/0/19 \\
-$f_{13}$ & None & -4 [-7.45, 0.739] & 1 & -0.41 & 0.63 & 12/0/8 \\
-$f_{13}$ & Fixed & 4.44 [2.15, 6.75] & 0.029 & 0.83 & 0.21 & 4/0/16 \\
-$f_{13}$ & SR & 3.1 [1.04, 5.41] & 0.457 & 0.66 & 0.28 & 5/0/15 \\
-$f_{13}$ & SP & 4.05 [-0.942, 7.38] & 1 & 0.30 & 0.33 & 6/0/14 \\
-$f_{13}$ & IR & 4.26 [1.68, 6.96] & 0.183 & 0.72 & 0.21 & 5/0/15 \\
-$f_{13}$ & Particle & 2.8 [0.491, 5.04] & 1 & 0.56 & 0.34 & 6/0/14 \\
+$f_{13}$ & None & -4 [-7.45, 0.739] & 1 & -0.41 & 0.63 & 12/0/8 \\*
+$f_{13}$ & Fixed & 4.44 [2.15, 6.75] & 0.029 & 0.83 & 0.21 & 4/0/16 \\*
+$f_{13}$ & SR & 3.1 [1.04, 5.41] & 0.457 & 0.66 & 0.28 & 5/0/15 \\*
+$f_{13}$ & SP & 4.05 [-0.942, 7.38] & 1 & 0.30 & 0.33 & 6/0/14 \\*
+$f_{13}$ & IR & 4.26 [1.68, 6.96] & 0.183 & 0.72 & 0.21 & 5/0/15 \\*
+$f_{13}$ & Particle & 2.8 [0.491, 5.04] & 1 & 0.56 & 0.34 & 6/0/14 \\*
 $f_{13}$ & PSO-m & 18.2 [15.5, 20.5] & 0.000134 & 1.00 & 0.00 & 0/0/20 \\
-$f_{1}$ & None & 181 [16.8, 307] & 1 & 0.54 & 0.28 & 6/0/14 \\
-$f_{1}$ & Fixed & -126 [-286, -26.4] & 1 & -0.54 & 0.69 & 13/0/7 \\
-$f_{1}$ & SR & -142 [-229, -16.6] & 1 & -0.51 & 0.66 & 14/0/6 \\
-$f_{1}$ & SP & 56.9 [-121, 240] & 1 & 0.18 & 0.45 & 8/0/12 \\
-$f_{1}$ & IR & -82.1 [-233, 81.3] & 1 & -0.30 & 0.57 & 12/0/8 \\
-$f_{1}$ & Particle & 189 [-33.2, 321] & 1 & 0.40 & 0.34 & 6/0/14 \\
+$f_{1}$ & None & 181 [16.8, 307] & 1 & 0.54 & 0.28 & 6/0/14 \\*
+$f_{1}$ & Fixed & -126 [-286, -26.4] & 1 & -0.54 & 0.69 & 13/0/7 \\*
+$f_{1}$ & SR & -142 [-229, -16.6] & 1 & -0.51 & 0.66 & 14/0/6 \\*
+$f_{1}$ & SP & 56.9 [-121, 240] & 1 & 0.18 & 0.45 & 8/0/12 \\*
+$f_{1}$ & IR & -82.1 [-233, 81.3] & 1 & -0.30 & 0.57 & 12/0/8 \\*
+$f_{1}$ & Particle & 189 [-33.2, 321] & 1 & 0.40 & 0.34 & 6/0/14 \\*
 $f_{1}$ & PSO-m & 3.94e+03 [3.31e+03, 4.44e+03] & 0.000134 & 1.00 & 0.00 & 0/0/20 \\
-$f_{22}$ & None & 1.1e+07 [-4.46e+06, 2.82e+07] & 1 & 0.31 & 0.36 & 8/0/12 \\
-$f_{22}$ & Fixed & -4.81e+06 [-2.14e+07, 2.07e+07] & 1 & -0.15 & 0.51 & 12/0/8 \\
-$f_{22}$ & SR & -1.83e+06 [-2.08e+07, 1.5e+07] & 1 & -0.07 & 0.53 & 10/0/10 \\
-$f_{22}$ & SP & -1.62e+07 [-2.69e+07, 4.46e+06] & 1 & -0.38 & 0.63 & 15/0/5 \\
-$f_{22}$ & IR & -1.4e+06 [-1.88e+07, 1.49e+07] & 1 & -0.07 & 0.51 & 9/0/11 \\
-$f_{22}$ & Particle & 1.48e+07 [1.48e+06, 3.52e+07] & 1 & 0.53 & 0.33 & 6/0/14 \\
+$f_{22}$ & None & 1.1e+07 [-4.46e+06, 2.82e+07] & 1 & 0.31 & 0.36 & 8/0/12 \\*
+$f_{22}$ & Fixed & -4.81e+06 [-2.14e+07, 2.07e+07] & 1 & -0.15 & 0.51 & 12/0/8 \\*
+$f_{22}$ & SR & -1.83e+06 [-2.08e+07, 1.5e+07] & 1 & -0.07 & 0.53 & 10/0/10 \\*
+$f_{22}$ & SP & -1.62e+07 [-2.69e+07, 4.46e+06] & 1 & -0.38 & 0.63 & 15/0/5 \\*
+$f_{22}$ & IR & -1.4e+06 [-1.88e+07, 1.49e+07] & 1 & -0.07 & 0.51 & 9/0/11 \\*
+$f_{22}$ & Particle & 1.48e+07 [1.48e+06, 3.52e+07] & 1 & 0.53 & 0.33 & 6/0/14 \\*
 $f_{22}$ & PSO-m & 1.39e+08 [1.13e+08, 1.63e+08] & 0.000134 & 1.00 & 0.01 & 0/0/20 \\
-$f_{25}$ & None & 7.47e+03 [-2.31e+04, 3.49e+04] & 1 & 0.18 & 0.49 & 7/0/13 \\
-$f_{25}$ & Fixed & 2.41e+03 [-2.96e+04, 3.84e+04] & 1 & 0.07 & 0.47 & 9/0/11 \\
-$f_{25}$ & SR & -2.77e+04 [-7.79e+04, 1.9e+04] & 1 & -0.30 & 0.63 & 11/0/9 \\
-$f_{25}$ & SP & -1.38e+04 [-5.34e+04, 2.55e+04] & 1 & -0.16 & 0.56 & 10/0/10 \\
-$f_{25}$ & IR & 7.55e+03 [-3.58e+04, 5.06e+04] & 1 & 0.12 & 0.50 & 9/0/11 \\
-$f_{25}$ & Particle & 3.4e+03 [-3.76e+04, 4.7e+04] & 1 & 0.05 & 0.50 & 8/0/12 \\
+$f_{25}$ & None & 7.47e+03 [-2.31e+04, 3.49e+04] & 1 & 0.18 & 0.49 & 7/0/13 \\*
+$f_{25}$ & Fixed & 2.41e+03 [-2.96e+04, 3.84e+04] & 1 & 0.07 & 0.47 & 9/0/11 \\*
+$f_{25}$ & SR & -2.77e+04 [-7.79e+04, 1.9e+04] & 1 & -0.30 & 0.63 & 11/0/9 \\*
+$f_{25}$ & SP & -1.38e+04 [-5.34e+04, 2.55e+04] & 1 & -0.16 & 0.56 & 10/0/10 \\*
+$f_{25}$ & IR & 7.55e+03 [-3.58e+04, 5.06e+04] & 1 & 0.12 & 0.50 & 9/0/11 \\*
+$f_{25}$ & Particle & 3.4e+03 [-3.76e+04, 4.7e+04] & 1 & 0.05 & 0.50 & 8/0/12 \\*
 $f_{25}$ & PSO-m & 2.66e+05 [2.12e+05, 3.4e+05] & 0.000134 & 1.00 & 0.02 & 0/0/20 \\
-$f_{26}$ & None & 2.15 [0.872, 3.47] & 0.51 & 0.65 & 0.23 & 3/0/17 \\
-$f_{26}$ & Fixed & -0.704 [-1.92, 0.246] & 1 & -0.36 & 0.65 & 12/0/8 \\
-$f_{26}$ & SR & -0.401 [-1.43, 0.852] & 1 & -0.18 & 0.51 & 13/0/7 \\
-$f_{26}$ & SP & 0.282 [-0.851, 1.33] & 1 & 0.13 & 0.44 & 9/0/11 \\
-$f_{26}$ & IR & -0.875 [-1.97, 0.108] & 1 & -0.44 & 0.61 & 12/0/8 \\
-$f_{26}$ & Particle & 2.36 [1.03, 3.26] & 0.208 & 0.71 & 0.21 & 3/0/17 \\
+$f_{26}$ & None & 2.15 [0.872, 3.47] & 0.51 & 0.65 & 0.23 & 3/0/17 \\*
+$f_{26}$ & Fixed & -0.704 [-1.92, 0.246] & 1 & -0.36 & 0.65 & 12/0/8 \\*
+$f_{26}$ & SR & -0.401 [-1.43, 0.852] & 1 & -0.18 & 0.51 & 13/0/7 \\*
+$f_{26}$ & SP & 0.282 [-0.851, 1.33] & 1 & 0.13 & 0.44 & 9/0/11 \\*
+$f_{26}$ & IR & -0.875 [-1.97, 0.108] & 1 & -0.44 & 0.61 & 12/0/8 \\*
+$f_{26}$ & Particle & 2.36 [1.03, 3.26] & 0.208 & 0.71 & 0.21 & 3/0/17 \\*
 $f_{26}$ & PSO-m & 39.5 [35.4, 43.9] & 0.000134 & 1.00 & 0.00 & 0/0/20 \\
-$f_{28}$ & None & 7.67e+03 [110, 1.34e+04] & 1 & 0.50 & 0.29 & 5/0/15 \\
-$f_{28}$ & Fixed & 1.97e+03 [-7.93e+03, 8.57e+03] & 1 & 0.10 & 0.46 & 8/0/12 \\
-$f_{28}$ & SR & -2.55e+03 [-7.77e+03, 2.89e+03] & 1 & -0.22 & 0.57 & 11/0/9 \\
-$f_{28}$ & SP & -728 [-8.37e+03, 4.86e+03] & 1 & -0.05 & 0.50 & 11/0/9 \\
-$f_{28}$ & IR & -3.18e+03 [-1.04e+04, 3.46e+03] & 1 & -0.20 & 0.59 & 10/0/10 \\
-$f_{28}$ & Particle & 4.37e+03 [-2.85e+03, 1.08e+04] & 1 & 0.28 & 0.33 & 7/0/13 \\
+$f_{28}$ & None & 7.67e+03 [110, 1.34e+04] & 1 & 0.50 & 0.29 & 5/0/15 \\*
+$f_{28}$ & Fixed & 1.97e+03 [-7.93e+03, 8.57e+03] & 1 & 0.10 & 0.46 & 8/0/12 \\*
+$f_{28}$ & SR & -2.55e+03 [-7.77e+03, 2.89e+03] & 1 & -0.22 & 0.57 & 11/0/9 \\*
+$f_{28}$ & SP & -728 [-8.37e+03, 4.86e+03] & 1 & -0.05 & 0.50 & 11/0/9 \\*
+$f_{28}$ & IR & -3.18e+03 [-1.04e+04, 3.46e+03] & 1 & -0.20 & 0.59 & 10/0/10 \\*
+$f_{28}$ & Particle & 4.37e+03 [-2.85e+03, 1.08e+04] & 1 & 0.28 & 0.33 & 7/0/13 \\*
 $f_{28}$ & PSO-m & 1.69e+04 [1.14e+04, 2.41e+04] & 0.0102 & 0.88 & 0.12 & 2/0/18 \\
-$f_{29}$ & None & 2.44 [-1.33, 6.81] & 1 & 0.32 & 0.39 & 8/0/12 \\
-$f_{29}$ & Fixed & -3.78 [-5.91, -1.11] & 0.567 & -0.64 & 0.68 & 16/0/4 \\
-$f_{29}$ & SR & -1.29 [-5.07, 2.3] & 1 & -0.16 & 0.56 & 10/0/10 \\
-$f_{29}$ & SP & -1.57 [-5.96, 0.623] & 1 & -0.38 & 0.62 & 13/0/7 \\
-$f_{29}$ & IR & -2.15 [-5.41, 1.8] & 1 & -0.17 & 0.59 & 10/0/10 \\
-$f_{29}$ & Particle & -2.08 [-5.24, 0.848] & 1 & -0.32 & 0.60 & 13/0/7 \\
+$f_{29}$ & None & 2.44 [-1.33, 6.81] & 1 & 0.32 & 0.39 & 8/0/12 \\*
+$f_{29}$ & Fixed & -3.78 [-5.91, -1.11] & 0.567 & -0.64 & 0.68 & 16/0/4 \\*
+$f_{29}$ & SR & -1.29 [-5.07, 2.3] & 1 & -0.16 & 0.56 & 10/0/10 \\*
+$f_{29}$ & SP & -1.57 [-5.96, 0.623] & 1 & -0.38 & 0.62 & 13/0/7 \\*
+$f_{29}$ & IR & -2.15 [-5.41, 1.8] & 1 & -0.17 & 0.59 & 10/0/10 \\*
+$f_{29}$ & Particle & -2.08 [-5.24, 0.848] & 1 & -0.32 & 0.60 & 13/0/7 \\*
 $f_{29}$ & PSO-m & 2.32 [-0.783, 4.45] & 1 & 0.38 & 0.36 & 6/0/14 \\
-$f_{4}$ & None & 1.04e+05 [7.5e+04, 1.35e+05] & 0.00036 & 0.98 & 0.05 & 1/0/19 \\
-$f_{4}$ & Fixed & 1.54e+04 [-5.26e+03, 4.52e+04] & 1 & 0.30 & 0.41 & 8/0/12 \\
-$f_{4}$ & SR & -5.29e+03 [-2.58e+04, 1.51e+04] & 1 & -0.13 & 0.55 & 10/0/10 \\
-$f_{4}$ & SP & 1.42e+04 [-1.6e+04, 4.89e+04] & 1 & 0.18 & 0.47 & 7/0/13 \\
-$f_{4}$ & IR & -1.22e+04 [-3.93e+04, 2.06e+04] & 1 & -0.15 & 0.60 & 13/0/7 \\
-$f_{4}$ & Particle & 6.28e+04 [2.71e+04, 1.08e+05] & 0.137 & 0.74 & 0.20 & 6/0/14 \\
+$f_{4}$ & None & 1.04e+05 [7.5e+04, 1.35e+05] & 0.00036 & 0.98 & 0.05 & 1/0/19 \\*
+$f_{4}$ & Fixed & 1.54e+04 [-5.26e+03, 4.52e+04] & 1 & 0.30 & 0.41 & 8/0/12 \\*
+$f_{4}$ & SR & -5.29e+03 [-2.58e+04, 1.51e+04] & 1 & -0.13 & 0.55 & 10/0/10 \\*
+$f_{4}$ & SP & 1.42e+04 [-1.6e+04, 4.89e+04] & 1 & 0.18 & 0.47 & 7/0/13 \\*
+$f_{4}$ & IR & -1.22e+04 [-3.93e+04, 2.06e+04] & 1 & -0.15 & 0.60 & 13/0/7 \\*
+$f_{4}$ & Particle & 6.28e+04 [2.71e+04, 1.08e+05] & 0.137 & 0.74 & 0.20 & 6/0/14 \\*
 $f_{4}$ & PSO-m & 1.24e+06 [1.07e+06, 1.42e+06] & 0.000134 & 1.00 & 0.00 & 0/0/20 \\
-$f_{7}$ & None & -0.139 [-0.554, 0.225] & 1 & -0.15 & 0.56 & 10/0/10 \\
-$f_{7}$ & Fixed & -0.28 [-0.483, -0.00527] & 1 & -0.48 & 0.68 & 12/0/8 \\
-$f_{7}$ & SR & -0.11 [-0.279, 0.129] & 1 & -0.17 & 0.58 & 13/0/7 \\
-$f_{7}$ & SP & -0.447 [-0.719, -0.0708] & 1 & -0.55 & 0.75 & 16/0/4 \\
-$f_{7}$ & IR & -0.277 [-0.566, 0.0817] & 1 & -0.38 & 0.65 & 13/0/7 \\
-$f_{7}$ & Particle & -0.273 [-0.618, 0.0635] & 1 & -0.44 & 0.68 & 14/0/6 \\
+$f_{7}$ & None & -0.139 [-0.554, 0.225] & 1 & -0.15 & 0.56 & 10/0/10 \\*
+$f_{7}$ & Fixed & -0.28 [-0.483, -0.00527] & 1 & -0.48 & 0.68 & 12/0/8 \\*
+$f_{7}$ & SR & -0.11 [-0.279, 0.129] & 1 & -0.17 & 0.58 & 13/0/7 \\*
+$f_{7}$ & SP & -0.447 [-0.719, -0.0708] & 1 & -0.55 & 0.75 & 16/0/4 \\*
+$f_{7}$ & IR & -0.277 [-0.566, 0.0817] & 1 & -0.38 & 0.65 & 13/0/7 \\*
+$f_{7}$ & Particle & -0.273 [-0.618, 0.0635] & 1 & -0.44 & 0.68 & 14/0/6 \\*
 $f_{7}$ & PSO-m & 3.25 [2.98, 3.56] & 0.000134 & 1.00 & 0.00 & 0/0/20 \\
-\bottomrule\end{longtable}\endgroup
+\end{longtable}\endgroup
 \end{appendices}
 
 \clearpage

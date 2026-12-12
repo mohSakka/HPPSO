@@ -1,24 +1,51 @@
 {
-  "manuscript_pages": 130,
-  "changed_pdf_text_pages": [
-    39,
-    40
-  ],
-  "other_128_pages_text_identical": true,
-  "scientific_source_unchanged": true,
-  "all_208_latex_labels_and_pages_unchanged": true,
-  "manuscript_compiled": true,
-  "latex_warnings": false,
-  "global80_results_reproduced_byte_for_byte": true,
-  "response_comments": 16,
-  "response_pages": 16,
-  "new_optimization_runs": 0,
-  "rendered_pages_inspected": {
-    "manuscript": 130,
-    "response": 16,
-    "availability_full_size": [
+  "initial_consolidation": {
+    "manuscript_pages": 130,
+    "changed_pdf_text_pages": [
       39,
       40
-    ]
-  }
+    ],
+    "other_128_pages_text_identical": true,
+    "scientific_source_unchanged": true,
+    "all_208_latex_labels_and_pages_unchanged": true,
+    "manuscript_compiled": true,
+    "latex_warnings": false,
+    "global80_results_reproduced_byte_for_byte": true,
+    "response_comments": 16,
+    "response_pages": 16,
+    "new_optimization_runs": 0,
+    "rendered_pages_inspected": {
+      "manuscript": 130,
+      "response": 16,
+      "availability_full_size": [
+        39,
+        40
+      ]
+    }
+  },
+  "latest_correction": "Table 74 continuation layout; Tables 73-74 now on pages 124-125",
+  "manuscript_pages": 130,
+  "paired_comparison_rows_preserved": 70,
+  "function_groups_kept_together": 10,
+  "table_73_page": 124,
+  "table_74_pages": [
+    124,
+    125
+  ],
+  "table_numbers_unchanged": true,
+  "scientific_results_unchanged": true,
+  "latex_warnings": false,
+  "rendered_table_pages_inspected": [
+    124,
+    125
+  ],
+  "new_optimization_runs": 0,
+  "changed_pdf_text_pages_vs_previous": [
+    39,
+    40,
+    123,
+    124,
+    125
+  ],
+  "all_other_125_pages_text_identical": true
 }

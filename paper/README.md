@@ -8,7 +8,7 @@ Use only these submission documents:
 - [LaTeX source](manuscript/manuscript.tex), bibliography and referenced assets.
 - [Checksums](SHA256SUMS.txt) and [verification record](provenance/verification.json).
 
-Fixed snapshot: [manuscript-2026-12-12](https://github.com/mohSakka/HPPSO/tree/manuscript-2026-12-12). The selection inventory records the original PDF's modification time and SHA-256. It was the latest manuscript PDF in the workspace, not the latest response or figure PDF. Scientific text, tables, equations and results were preserved; only Code availability and Data availability were edited in this consolidation.
+Fixed snapshot: [manuscript-2026-12-12-v2](https://github.com/mohSakka/HPPSO/tree/manuscript-2026-12-12-v2). The selection inventory records the original PDF's modification time and SHA-256. It was the latest manuscript PDF in the workspace, not the latest response or figure PDF. Scientific results and numerical rows were preserved. Code availability and Data availability were updated during consolidation. The follow-up layout correction places Tables 73 and 74 in order on pages 124-125, enlarges their text, keeps function groups together, and marks the continued table explicitly.
 
 ## Build the manuscript
 

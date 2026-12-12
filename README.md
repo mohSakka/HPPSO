@@ -2,7 +2,7 @@
 
 ## Current manuscript and reviewer response
 
-The current submission is in [paper/](paper/README.md), fixed at tag `manuscript-2026-12-12`. Start with [the manuscript](paper/HPPSO_Manuscript.pdf) and [the response to Reviewer 2](paper/Response_to_Reviewer_2.pdf). The source, graphical abstract, new inertia sensitivity analysis, provenance and checksums are kept together there. Historical evidence remains in its original fixed release.
+The current submission is in [paper/](paper/README.md), fixed at tag `manuscript-2026-12-12-v2`. Start with [the manuscript](paper/HPPSO_Manuscript.pdf) and [the response to Reviewer 2](paper/Response_to_Reviewer_2.pdf). The source, graphical abstract, new inertia sensitivity analysis, provenance and checksums are kept together there. Historical evidence remains in its original fixed release.
 
 Human Personality based Particle Swarm Optimization — a PSO variant driven by
 four personality traits (curiosity, conformity, aggressiveness, openness),
